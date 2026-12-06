@@ -17,8 +17,8 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt28756872.jpg",
       "description": "Across three generations and three countries, six couples discover how love, and the wounds it leaves behind, pass from one generation to the next.",
       "releaseInfo": "2026",
-      "imdbRating": "8.8",
-      "background": "https://image.tmdb.org/t/p/w500/i48guVmXv43Ki3c4bIRwhomBWZm.jpg"
+      "imdbRating": "9.3",
+      "background": "https://image.tmdb.org/t/p/w500/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg"
     },
     {
       "id": "tt43613803",
@@ -27,7 +27,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43613803.jpg",
       "description": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation \u2014 and unearths a deep-rooted conspiracy.",
       "releaseInfo": "2026",
-      "imdbRating": "8.5",
+      "imdbRating": "8.3",
       "background": "https://image.tmdb.org/t/p/w500/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg"
     },
     {
@@ -41,14 +41,24 @@
       "background": "https://image.tmdb.org/t/p/w500/1vqJ8kNCz91C2fUpXSma7oAWCc5.jpg"
     },
     {
-      "id": "tt39749939",
+      "id": "tt41939482",
       "type": "series",
-      "name": "Empress of Flames",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39749939.jpg",
-      "description": "Born of royal blood, a fallen princess weaves through treachery and betrayal, trading her virtue for vengeance in a bid to reclaim her throne.",
+      "name": "Sacred Jewel",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt41939482.jpg",
+      "description": "In 1258, with defeat looming after nearly three decades of war against the Mongols, Goryeo's emperor orders the Sacred Jewel of Avalokitesvara retrieved. An elite Yabyeolcho unit leaves Gangdo to find this last hope, crossing ravaged lands and the Baekdu-daegan while evading Mongol forces. Reaching the mainland, they find Goryeo devastated and are soon pursued by the Mongols' deadliest unit.",
       "releaseInfo": "2026",
-      "imdbRating": "7.0",
-      "background": "https://image.tmdb.org/t/p/w500/azy2P8gZm3SefQq3s88T3NH1dgu.jpg"
+      "imdbRating": "7.3",
+      "background": "https://image.tmdb.org/t/p/w500/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg"
+    },
+    {
+      "id": "tt39444596",
+      "type": "series",
+      "name": "The December Breeze",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39444596.jpg",
+      "description": "This is a love story: the love between friends. Four women from Colombian high society defy norms and discover that to desire is to shape their destiny.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "background": "https://image.tmdb.org/t/p/w500/zQja6C0VzMnzJdjgKCVBMe0PAuK.jpg"
     },
     {
       "id": "tt38336631",
@@ -87,7 +97,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38681811.jpg",
       "description": "1982. When the matriarch of a Dutch hotel empire is kidnapped for ransom, her family launches a desperate effort to free her.",
       "releaseInfo": "2026",
-      "imdbRating": "7.4",
+      "imdbRating": "7.2",
       "background": "https://image.tmdb.org/t/p/w500/wVMnb4zWFeLGUJF7y6SqNbXSgV6.jpg"
     },
     {
@@ -97,18 +107,8 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38961437.jpg",
       "description": "Follow the aftermath of a brutal Christmas Eve crime and its impact on a rural Polish community.",
       "releaseInfo": "2026",
-      "imdbRating": "7.9",
+      "imdbRating": "7.4",
       "background": "https://image.tmdb.org/t/p/w500/qRf44yrp9BkhNLREi2mU3ikx4dG.jpg"
-    },
-    {
-      "id": "tt39444596",
-      "type": "series",
-      "name": "The December Breeze",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39444596.jpg",
-      "description": "This is a love story: the love between friends. Four women from Colombian high society defy norms and discover that to desire is to shape their destiny.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "background": "https://image.tmdb.org/t/p/w500/tczZnjpluajsheBCBdRNkk4akk2.jpg"
     },
     {
       "id": "tt41054228",
@@ -131,16 +131,6 @@
       "background": "https://image.tmdb.org/t/p/w500/oQUJId55qF6YZ3bhPZ12WP1c5m4.jpg"
     },
     {
-      "id": "tt39494650",
-      "type": "series",
-      "name": "Miracles of the ER",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39494650.jpg",
-      "description": "A bold decision brings an average med student to an elite ER team, where he encounters medical crises, ethical dilemmas, and personal growth.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.5",
-      "background": "https://image.tmdb.org/t/p/w500/AaeU5NdIyoRl3qXy1z2sT5hDyio.jpg"
-    },
-    {
       "id": "tt41559886",
       "type": "series",
       "name": "Gordon",
@@ -149,6 +139,16 @@
       "releaseInfo": "2026",
       "imdbRating": "7.2",
       "background": "https://image.tmdb.org/t/p/w500/dEykwTpRHnjr8pmIznShs2YIBTC.jpg"
+    },
+    {
+      "id": "tt39494650",
+      "type": "series",
+      "name": "Miracles of the ER",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39494650.jpg",
+      "description": "A bold decision brings an average med student to an elite ER team, where he encounters medical crises, ethical dilemmas, and personal growth.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "background": "https://image.tmdb.org/t/p/w500/AaeU5NdIyoRl3qXy1z2sT5hDyio.jpg"
     },
     {
       "id": "tt45114341",
@@ -161,14 +161,14 @@
       "background": "https://image.tmdb.org/t/p/w500/6hNf9che0KvninHhKDuniNa2OWQ.jpg"
     },
     {
-      "id": "tt50366235",
+      "id": "tt37214564",
       "type": "series",
-      "name": "Salish's 12 Games of Christmas",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50366235.jpg",
-      "description": "Salish Matter and seven of her closest friends compete in 12 epic holiday challenges for a mountain of Christmas presents, hosted by her dad, Jordan. But there's a twist: a Christmas imposter is hiding among them, out to sabotage the games and swipe the gifts. Can they unwrap the culprit before it\u2019s too late?",
+      "name": "ChiaroScuro",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37214564.jpg",
+      "description": "After a body is found in a Roman museum, an art expert must apply his instincts and skills to help police solve a mystery connected to his own past.",
       "releaseInfo": "2026",
-      "imdbRating": "10.0",
-      "background": "https://image.tmdb.org/t/p/w500/qDasTvECXJIDtfTG45s7caEKYGG.jpg"
+      "imdbRating": "7.9",
+      "background": "https://image.tmdb.org/t/p/w500/h4dM4FjqSJihwGpo3x0llMvNSfg.jpg"
     },
     {
       "id": "tt39161219",
@@ -181,14 +181,24 @@
       "background": "https://image.tmdb.org/t/p/w500/ihjonCRR5gEUEH8RG2Qbk4Fy3HB.jpg"
     },
     {
-      "id": "tt37214564",
+      "id": "tt50366235",
       "type": "series",
-      "name": "ChiaroScuro",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37214564.jpg",
-      "description": "After a body is found in a Roman museum, an art expert must apply his instincts and skills to help police solve a mystery connected to his own past.",
+      "name": "Salish's 12 Games of Christmas",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50366235.jpg",
+      "description": "Salish Matter and seven of her closest friends compete in 12 epic holiday challenges for a mountain of Christmas presents, hosted by her dad, Jordan. But there's a twist: a Christmas imposter is hiding among them, out to sabotage the games and swipe the gifts. Can they unwrap the culprit before it\u2019s too late?",
       "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "background": "https://image.tmdb.org/t/p/w500/h4dM4FjqSJihwGpo3x0llMvNSfg.jpg"
+      "imdbRating": "10.0",
+      "background": "https://image.tmdb.org/t/p/w500/qDasTvECXJIDtfTG45s7caEKYGG.jpg"
+    },
+    {
+      "id": "tt50963428",
+      "type": "series",
+      "name": "The Tupac Tapes with Angie Martinez",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50963428.jpg",
+      "description": "For 30 years, Angie Martinez kept an unreleased Tupac Shakur interview she recorded months before his death. Now she's finally sharing it with the world.",
+      "releaseInfo": "2026",
+      "imdbRating": "10.0",
+      "background": "https://image.tmdb.org/t/p/w500/sCwts8VoLeFRJgTWFh7ByqGP05m.jpg"
     },
     {
       "id": "tt44914557",
@@ -211,16 +221,6 @@
       "background": "https://image.tmdb.org/t/p/w500/bhFbiSXg7KrwfXkpZfiLDq4QFCt.jpg"
     },
     {
-      "id": "tt31844371",
-      "type": "series",
-      "name": "Vienna Game",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt31844371.jpg",
-      "description": "While Napoleon Bonaparte is exiled on Elba, kings and crown princes, ministers and spies, noblewomen and mistresses, adventurers, inventors, artists, and concubines gather in Vienna to celebrate and negotiate. Here, the fate of Europe is decided on the dance floor and in the boudoir.",
-      "releaseInfo": "2026",
-      "imdbRating": "9.2",
-      "background": "https://image.tmdb.org/t/p/w500/eX6E7u6AicwNsMAZ2lm8zFM8lz2.jpg"
-    },
-    {
       "id": "tt37762350",
       "type": "series",
       "name": "Under Siege",
@@ -231,14 +231,14 @@
       "background": "https://image.tmdb.org/t/p/w500/ikJ62NkEVyCwwar4UFrdyc0gMlq.jpg"
     },
     {
-      "id": "tt39741417",
+      "id": "tt31844371",
       "type": "series",
-      "name": "A Filipino Christmas",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39741417.jpg",
-      "description": "Discover the true meaning of the season in this touching anthology featuring estranged friends, a snowy Christmas, office rivals, and clashing sisters.",
+      "name": "Vienna Game",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt31844371.jpg",
+      "description": "While Napoleon Bonaparte is exiled on Elba, kings and crown princes, ministers and spies, noblewomen and mistresses, adventurers, inventors, artists, and concubines gather in Vienna to celebrate and negotiate. Here, the fate of Europe is decided on the dance floor and in the boudoir.",
       "releaseInfo": "2026",
-      "imdbRating": "7.5",
-      "background": "https://image.tmdb.org/t/p/w500/zYUsYASG6gLiSnddKEj2fNRS4R3.jpg"
+      "imdbRating": "9.2",
+      "background": "https://image.tmdb.org/t/p/w500/eX6E7u6AicwNsMAZ2lm8zFM8lz2.jpg"
     },
     {
       "id": "tt52592145",
@@ -247,8 +247,18 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52592145.jpg",
       "description": "In 1990s Madrid, an abandoned palace becomes the center of a media firestorm amid reports of unexplainable paranormal phenomena.",
       "releaseInfo": "2026",
-      "imdbRating": "8.0",
+      "imdbRating": "7.7",
       "background": "https://image.tmdb.org/t/p/w500/svjOXVcW5K7z4jDxXHCqkiPBwqP.jpg"
+    },
+    {
+      "id": "tt39741417",
+      "type": "series",
+      "name": "A Filipino Christmas",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39741417.jpg",
+      "description": "Discover the true meaning of the season in this touching anthology featuring estranged friends, a snowy Christmas, office rivals, and clashing sisters.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "background": "https://image.tmdb.org/t/p/w500/zYUsYASG6gLiSnddKEj2fNRS4R3.jpg"
     },
     {
       "id": "tt52573030",
