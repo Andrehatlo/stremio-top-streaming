@@ -31,16 +31,6 @@
       "background": "https://image.tmdb.org/t/p/w500/vqcyrYS72RVy4AVATbaiOvwR8G1.jpg"
     },
     {
-      "id": "tt36823912",
-      "type": "movie",
-      "name": "The Child",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt36823912.jpg",
-      "description": "After a gas explosion at a Basque school in the 1980s, a mother tries to rebuild her life while a grandfather lives in denial.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.8",
-      "background": "https://image.tmdb.org/t/p/w500/OnWBxkc0QVVhrFbIrfSQsZfuyr.jpg"
-    },
-    {
       "id": "tt18351090",
       "type": "movie",
       "name": "Perfect Liars",
@@ -51,14 +41,44 @@
       "background": "https://image.tmdb.org/t/p/w500/kej8EipJOvfHUHFg5wtT7gQ6bNb.jpg"
     },
     {
+      "id": "tt36823912",
+      "type": "movie",
+      "name": "The Child",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt36823912.jpg",
+      "description": "After a gas explosion at a Basque school in the 1980s, a mother tries to rebuild her life while a grandfather lives in denial.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "background": "https://image.tmdb.org/t/p/w500/OnWBxkc0QVVhrFbIrfSQsZfuyr.jpg"
+    },
+    {
       "id": "tt50016818",
       "type": "movie",
       "name": "Last Meal",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50016818.jpg",
       "description": "The passionate love between pianist Sebahat and Bekir is cut short when he vanishes without a trace. Years later, when fate reunites them, they realize that neither time, distance, nor the life Sebahat has built could ever break their bond. Together, they embark on a journey that pushes the very limits of love, loyalty, and sacrifice because some loves are worth fighting for, no matter what.",
       "releaseInfo": "2026",
-      "imdbRating": "8.0",
+      "imdbRating": "8.1",
       "background": "https://image.tmdb.org/t/p/w500/kdz0fHndmpFKb0iwJvauyPHRAh7.jpg"
+    },
+    {
+      "id": "tt50901529",
+      "type": "movie",
+      "name": "Fraggle Rock: A Holiday Gift",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50901529.jpg",
+      "description": "It's the holiday season in Fraggle Rock, and Wembley can't wait to spread cheer as the Spirit Captain. But when the festive spirit starts fading, Wembley sets out to discover what truly makes the season special.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.3",
+      "background": "https://image.tmdb.org/t/p/w500/5u4JvPjA7Uv4ArGtVQ5XiOGBAoq.jpg"
+    },
+    {
+      "id": "tt47791876",
+      "type": "movie",
+      "name": "Snoopy Presents: 12 Days of Snoopy",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt47791876.jpg",
+      "description": "Eager to get off Santa's naughty list, Snoopy goes all out to be the nicest beagle in town.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.8",
+      "background": "https://image.tmdb.org/t/p/w500/9wZAvvAZgwp2Lxbhjkp9N6HHJBm.jpg"
     },
     {
       "id": "tt43589736",
@@ -71,34 +91,14 @@
       "background": "https://image.tmdb.org/t/p/w500/tqep7mO0VRatflWDmYLTh8iYawy.jpg"
     },
     {
-      "id": "tt50901529",
-      "type": "movie",
-      "name": "Fraggle Rock: A Holiday Gift",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50901529.jpg",
-      "description": "It's the holiday season in Fraggle Rock, and Wembley can't wait to spread cheer as the Spirit Captain. But when the festive spirit starts fading, Wembley sets out to discover what truly makes the season special.",
-      "releaseInfo": "2026",
-      "imdbRating": "10.0",
-      "background": "https://image.tmdb.org/t/p/w500/5u4JvPjA7Uv4ArGtVQ5XiOGBAoq.jpg"
-    },
-    {
       "id": "tt43677787",
       "type": "movie",
       "name": "Family Guy The Peter Clause",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43677787.jpg",
       "description": "Peter and his friends compete to become Quahog's official town Santa. When Peter loses the competition, he decides to create a memorable spectacle instead of accepting it maturely.",
       "releaseInfo": "2026",
-      "imdbRating": "9.2",
+      "imdbRating": "8.0",
       "background": "https://image.tmdb.org/t/p/w500/rlpYUS3wS75R05z3Mf1J6h3RJR1.jpg"
-    },
-    {
-      "id": "tt47791876",
-      "type": "movie",
-      "name": "Snoopy Presents: 12 Days of Snoopy",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt47791876.jpg",
-      "description": "Eager to get off Santa's naughty list, Snoopy goes all out to be the nicest beagle in town.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.8",
-      "background": "https://image.tmdb.org/t/p/w500/9wZAvvAZgwp2Lxbhjkp9N6HHJBm.jpg"
     },
     {
       "id": "tt38420997",
@@ -117,7 +117,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50986427.jpg",
       "description": "For centuries, Indigenous peoples were sidelined. When the Zapatistas rose up for justice and democracy, they stunned the world and changed Mexico.",
       "releaseInfo": "2026",
-      "imdbRating": "8.7",
+      "imdbRating": "8.5",
       "background": "https://image.tmdb.org/t/p/w500/s0hU0nhbCKbTYZDDrhwzfbcrg1M.jpg"
     },
     {
@@ -127,18 +127,18 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43732472.jpg",
       "description": "Surrounded by his closest friends, family and pets, J\u00e3o prepares for his return to the stage after a long break and the loss of his father.",
       "releaseInfo": "2026",
-      "imdbRating": "10.0",
+      "imdbRating": "9.5",
       "background": "https://image.tmdb.org/t/p/w500/zlFKybFTTuQJVHClDfvX4BLbypi.jpg"
     },
     {
-      "id": "tt49241977",
+      "id": "tt37333639",
       "type": "movie",
-      "name": "Wolves Up Close with Bertie Gregory",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt49241977.jpg",
-      "description": "Reconnecting with a pack of wolves he has followed for seven years, Bertie sets out to capture one of the Arctic's most dangerous and rarely filmed hunts: wolves taking on a bull moose, prey roughly ten times their size. Led by Kona, a striking white breeding male, the pack faces a critical winter as dwindling food supplies, an encroaching rival wolf and an aging leader threaten its survival.",
+      "name": "Melt My Heart This Christmas",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37333639.jpg",
+      "description": "Holly, a passionate glassblower, has big dreams of showcasing her art at the local fair, but keeps getting rejected. So, she jumps at the opportunity to help a legendary glassblower while also helping Jack, the man who oversees the entries. Things get complicated when Holly starts secretly displaying her own art under a pseudonym \u2014 and it becomes a hit \u2014 but she also starts getting closer to Jack.",
       "releaseInfo": "2026",
-      "imdbRating": "7.1",
-      "background": "https://image.tmdb.org/t/p/w500/fopmDU345HPkMC9iUaNQEY0uRkk.jpg"
+      "imdbRating": "7.0",
+      "background": "https://image.tmdb.org/t/p/w500/10RrWFTCWL01PG2cDOQBEY0GojR.jpg"
     },
     {
       "id": "tt50828463",
@@ -161,23 +161,13 @@
       "background": "https://image.tmdb.org/t/p/w500/gvDT4GGE04bknYuT4dcni9TrLi4.jpg"
     },
     {
-      "id": "tt37333639",
-      "type": "movie",
-      "name": "Melt My Heart This Christmas",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37333639.jpg",
-      "description": "Holly, a passionate glassblower, has big dreams of showcasing her art at the local fair, but keeps getting rejected. So, she jumps at the opportunity to help a legendary glassblower while also helping Jack, the man who oversees the entries. Things get complicated when Holly starts secretly displaying her own art under a pseudonym \u2014 and it becomes a hit \u2014 but she also starts getting closer to Jack.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "background": "https://image.tmdb.org/t/p/w500/10RrWFTCWL01PG2cDOQBEY0GojR.jpg"
-    },
-    {
       "id": "tt44866108",
       "type": "movie",
       "name": "SpongeBob SquarePants: Merry Christmas, Mr. Plankton",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt44866108.jpg",
       "description": "When Plankton takes over the North Pole, SpongeBob, Mr. Krabs, and a group of misfits team up to save Christmas.",
       "releaseInfo": "2026",
-      "imdbRating": "9.5",
+      "imdbRating": "8.2",
       "background": "https://image.tmdb.org/t/p/w500/x0aKCcBg68QE7iPIarMT6916zel.jpg"
     },
     {
@@ -187,28 +177,8 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52219324.jpg",
       "description": "In the aftermath of Ogundiji's death, the fragile balance of power begins to collapse. Long-standing rivalries resurface, rival factions seize the opportunity to advance their ambitions, and alliances once thought unbreakable are pushed to their limits. While some seek to resurrect the fallen warrior, believing his return could restore order, others are determined to ensure he remains gone, fearing the destruction his return could unleash. As revenge, loyalty, and ambition collide, warriors are forced to choose where they stand in a conflict that threatens to reshape their world. With old enemies emerging and new battles taking shape, the struggle for power becomes a fight for survival, and the war is far from over.",
       "releaseInfo": "2026",
-      "imdbRating": "9.5",
+      "imdbRating": "9.0",
       "background": "https://image.tmdb.org/t/p/w500/6UFLqNmlHZMYeYWq3dyGEBbJIUf.jpg"
-    },
-    {
-      "id": "tt19499670",
-      "type": "movie",
-      "name": "Merry Christmas Aubrey Flint",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt19499670.jpg",
-      "description": "An amateur production of A Christmas Carol at a retirement home is reluctantly directed by a reclusive man on community service.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0",
-      "background": "https://image.tmdb.org/t/p/w500/taVz0AaGDTKIZ8GWYvbsLW5ueWW.jpg"
-    },
-    {
-      "id": "tt36303063",
-      "type": "movie",
-      "name": "Unbearable Christmas",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt36303063.jpg",
-      "description": "Out-of-work weatherman Troy Tipton has one Christmas mission: retrieve the beloved teddy bear he pawned for holiday cash. With wife Becca, mother-in-law Dawn, and the kids in tow, Troy hits the road from Ohio to Florida in his old news van. But the family road trip gets even wilder when they discover the cherished bear is actually a priceless Teddy Roosevelt antique worth millions.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.1",
-      "background": "https://image.tmdb.org/t/p/w500/8GFwwkwj4X7a5ejPlsRGuWSZ6PU.jpg"
     },
     {
       "id": "tt8710116",
@@ -221,14 +191,14 @@
       "background": "https://image.tmdb.org/t/p/w500/ysRgGnsEhzCLjV9bBNtDxQU1lze.jpg"
     },
     {
-      "id": "tt34446639",
+      "id": "tt51875522",
       "type": "movie",
-      "name": "The One",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt34446639.jpg",
-      "description": "Hawk, a Native American ex-foster youth, who visits Enid, Oklahoma for the tallest Christmas tree lighting. He bonds with locals and runaway teen Alexis while dealing with PTSD, anxiety, and self-discovery concerning his faith.",
+      "name": "Heal with The Princess of Wales",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt51875522.jpg",
+      "description": "Follow Catherine, Princess of Wales on a personal journey through some of Britain's most spectacular landscapes as she undertakes the National Three Peaks Challenge, climbing the highest mountains in Scotland, England and Wales within 24 hours in support of The Royal Marsden Cancer Charity",
       "releaseInfo": "2026",
-      "imdbRating": "10.0",
-      "background": "https://image.tmdb.org/t/p/w500/e0SXDQnGwmQjSxTr2nViPsEfQJC.jpg"
+      "imdbRating": "8.0",
+      "background": "https://image.tmdb.org/t/p/w500/mE9pd1tHBh9oLDGdqa211US8NA0.jpg"
     }
   ],
   "cacheMaxAge": 3600
