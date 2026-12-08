@@ -11,24 +11,14 @@
       "background": "https://image.tmdb.org/t/p/w500/195kCuy2RqGaEAZDDpGTx7gBUBZ.jpg"
     },
     {
-      "id": "tt41939482",
-      "type": "series",
-      "name": "Sacred Jewel",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt41939482.jpg",
-      "description": "In 1258, with defeat looming after nearly three decades of war against the Mongols, Goryeo's emperor orders the Sacred Jewel of Avalokitesvara retrieved. An elite Yabyeolcho unit leaves Gangdo to find this last hope, crossing ravaged lands and the Baekdu-daegan while evading Mongol forces. Reaching the mainland, they find Goryeo devastated and are soon pursued by the Mongols' deadliest unit.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "background": "https://image.tmdb.org/t/p/w500/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg"
-    },
-    {
       "id": "tt28756872",
       "type": "series",
-      "name": "Jo Bachay Hain Sang Samait Lo",
+      "name": "All the Love Our Hearts Carry",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt28756872.jpg",
       "description": "Story follows a group of interconnected people whose lives are shaped by love, friendship, family ties, and past wounds. As their stories come together, they face emotional struggles, difficult choices, and unexpected challenges\u2014without revealing what lies ahead.",
       "releaseInfo": "2026",
       "imdbRating": "9.3",
-      "background": "https://image.tmdb.org/t/p/w500/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg"
+      "background": "https://image.tmdb.org/t/p/w500/i48guVmXv43Ki3c4bIRwhomBWZm.jpg"
     },
     {
       "id": "tt43613803",
@@ -81,16 +71,6 @@
       "background": "https://image.tmdb.org/t/p/w500/zrrRRvavkLQupkC6aEkdA8sX4E8.jpg"
     },
     {
-      "id": "tt38681811",
-      "type": "series",
-      "name": "Toos: The Van der Valk Kidnapping",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38681811.jpg",
-      "description": "1982. When the matriarch of a Dutch hotel empire is kidnapped for ransom, her family launches a desperate effort to free her.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.6",
-      "background": "https://image.tmdb.org/t/p/w500/wVMnb4zWFeLGUJF7y6SqNbXSgV6.jpg"
-    },
-    {
       "id": "tt38961437",
       "type": "series",
       "name": "Silent Night",
@@ -99,6 +79,16 @@
       "releaseInfo": "2026",
       "imdbRating": "7.6",
       "background": "https://image.tmdb.org/t/p/w500/qRf44yrp9BkhNLREi2mU3ikx4dG.jpg"
+    },
+    {
+      "id": "tt38681811",
+      "type": "series",
+      "name": "Toos: The Van der Valk Kidnapping",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38681811.jpg",
+      "description": "1982. When the matriarch of a Dutch hotel empire is kidnapped for ransom, her family launches a desperate effort to free her.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "background": "https://image.tmdb.org/t/p/w500/wVMnb4zWFeLGUJF7y6SqNbXSgV6.jpg"
     },
     {
       "id": "tt36951910",
@@ -141,14 +131,24 @@
       "background": "https://image.tmdb.org/t/p/w500/h4dM4FjqSJihwGpo3x0llMvNSfg.jpg"
     },
     {
-      "id": "tt44914557",
+      "id": "tt39161219",
       "type": "series",
-      "name": "Rock, Paper, Landmines",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt44914557.jpg",
-      "description": "Glico, Daruma-san ga Koronda... A game everyone knows\u2014transformed into the ultimate battle of wits!?",
+      "name": "Valentina and the 12 Signs",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39161219.jpg",
+      "description": "After a devastating breakup, Valentina decides to date one man from every zodiac sign. But the universe has other plans.",
       "releaseInfo": "2026",
-      "imdbRating": "8.5",
-      "background": "https://image.tmdb.org/t/p/w500/kK5p5DJTS2rAzOVrvjhLMg7rsmm.jpg"
+      "imdbRating": "8.0",
+      "background": "https://image.tmdb.org/t/p/w500/ihjonCRR5gEUEH8RG2Qbk4Fy3HB.jpg"
+    },
+    {
+      "id": "tt50366235",
+      "type": "series",
+      "name": "Salish's 12 Games of Christmas",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50366235.jpg",
+      "description": "Salish Matter and seven of her closest friends compete in 12 epic holiday challenges for a mountain of Christmas presents, hosted by her dad, Jordan. But there's a twist: a Christmas imposter is hiding among them, out to sabotage the games and swipe the gifts. Can they unwrap the culprit before it\u2019s too late?",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2",
+      "background": "https://image.tmdb.org/t/p/w500/qDasTvECXJIDtfTG45s7caEKYGG.jpg"
     },
     {
       "id": "tt47596905",
@@ -161,34 +161,14 @@
       "background": "https://image.tmdb.org/t/p/w500/bhFbiSXg7KrwfXkpZfiLDq4QFCt.jpg"
     },
     {
-      "id": "tt39161219",
+      "id": "tt44914557",
       "type": "series",
-      "name": "Valentina and the 12 Signs",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39161219.jpg",
-      "description": "After a devastating breakup, Valentina decides to date one man from every zodiac sign. But the universe has other plans.",
+      "name": "Rock, Paper, Landmines",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt44914557.jpg",
+      "description": "Glico, Daruma-san ga Koronda... A game everyone knows\u2014transformed into the ultimate battle of wits!?",
       "releaseInfo": "2026",
-      "imdbRating": "7.8",
-      "background": "https://image.tmdb.org/t/p/w500/ihjonCRR5gEUEH8RG2Qbk4Fy3HB.jpg"
-    },
-    {
-      "id": "tt50366235",
-      "type": "series",
-      "name": "Salish's 12 Games of Christmas",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50366235.jpg",
-      "description": "Salish Matter and seven of her closest friends compete in 12 epic holiday challenges for a mountain of Christmas presents, hosted by her dad, Jordan. But there's a twist: a Christmas imposter is hiding among them, out to sabotage the games and swipe the gifts. Can they unwrap the culprit before it\u2019s too late?",
-      "releaseInfo": "2026",
-      "imdbRating": "10.0",
-      "background": "https://image.tmdb.org/t/p/w500/qDasTvECXJIDtfTG45s7caEKYGG.jpg"
-    },
-    {
-      "id": "tt50963428",
-      "type": "series",
-      "name": "The Tupac Tapes with Angie Martinez",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50963428.jpg",
-      "description": "For 30 years, Angie Martinez kept an unreleased Tupac Shakur interview she recorded months before his death. Now she's finally sharing it with the world.",
-      "releaseInfo": "2026",
-      "imdbRating": "10.0",
-      "background": "https://image.tmdb.org/t/p/w500/sCwts8VoLeFRJgTWFh7ByqGP05m.jpg"
+      "imdbRating": "8.5",
+      "background": "https://image.tmdb.org/t/p/w500/kK5p5DJTS2rAzOVrvjhLMg7rsmm.jpg"
     },
     {
       "id": "tt31844371",
@@ -201,14 +181,14 @@
       "background": "https://image.tmdb.org/t/p/w500/eX6E7u6AicwNsMAZ2lm8zFM8lz2.jpg"
     },
     {
-      "id": "tt39741417",
+      "id": "tt50963428",
       "type": "series",
-      "name": "A Filipino Christmas",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39741417.jpg",
-      "description": "Discover the true meaning of the season in this touching anthology featuring estranged friends, a snowy Christmas, office rivals, and clashing sisters.",
+      "name": "The Tupac Tapes with Angie Martinez",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50963428.jpg",
+      "description": "For 30 years, Angie Martinez kept an unreleased Tupac Shakur interview she recorded months before his death. Now she's finally sharing it with the world.",
       "releaseInfo": "2026",
-      "imdbRating": "7.5",
-      "background": "https://image.tmdb.org/t/p/w500/zYUsYASG6gLiSnddKEj2fNRS4R3.jpg"
+      "imdbRating": "10.0",
+      "background": "https://image.tmdb.org/t/p/w500/sCwts8VoLeFRJgTWFh7ByqGP05m.jpg"
     },
     {
       "id": "tt52573030",
@@ -219,6 +199,16 @@
       "releaseInfo": "2026",
       "imdbRating": "7.0",
       "background": "https://image.tmdb.org/t/p/w500/i3lBw0349jo5TDkYnbJjSG1HW6e.jpg"
+    },
+    {
+      "id": "tt39741417",
+      "type": "series",
+      "name": "A Filipino Christmas",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39741417.jpg",
+      "description": "Discover the true meaning of the season in this touching anthology featuring estranged friends, a snowy Christmas, office rivals, and clashing sisters.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "background": "https://image.tmdb.org/t/p/w500/zYUsYASG6gLiSnddKEj2fNRS4R3.jpg"
     },
     {
       "id": "tt52592145",
@@ -257,7 +247,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt26658447.jpg",
       "description": "A traumatized artifact restorer opens her heart to an undercover cop battling drug traffickers, whose ultimate sacrifice helps her overcome past wounds and embrace life courageously.",
       "releaseInfo": "2026",
-      "imdbRating": "9.0",
+      "imdbRating": "9.2",
       "background": "https://image.tmdb.org/t/p/w500/a5Ee6X9jIXnRqcLttXq7hNFJw4J.jpg"
     },
     {
@@ -269,16 +259,6 @@
       "releaseInfo": "2026",
       "imdbRating": "10.0",
       "background": "https://image.tmdb.org/t/p/w500/5ARBcafMlo1UKBRxuKpJxLbkIEb.jpg"
-    },
-    {
-      "id": "tt39044730",
-      "type": "series",
-      "name": "Oxytoxin",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39044730.jpg",
-      "description": "The elite, popular girls known as Toxxxxin rule the school, but an unexpected bond with a scholarship student could unravel their carefully kept secrets.",
-      "releaseInfo": "2026",
-      "imdbRating": "10.0",
-      "background": "https://image.tmdb.org/t/p/w500/mcjgiKrhHldOqRs7bmfIyCc3cfJ.jpg"
     },
     {
       "id": "tt51314202",
