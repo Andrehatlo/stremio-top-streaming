@@ -31,26 +31,6 @@
       "background": "https://image.tmdb.org/t/p/w500/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg"
     },
     {
-      "id": "tt39444596",
-      "type": "series",
-      "name": "The December Breeze",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39444596.jpg",
-      "description": "This is a love story: the love between friends. Four women from Colombian high society defy norms and discover that to desire is to shape their destiny.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "background": "https://image.tmdb.org/t/p/w500/zQja6C0VzMnzJdjgKCVBMe0PAuK.jpg"
-    },
-    {
-      "id": "tt31842126",
-      "type": "series",
-      "name": "The Good Daughter",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt31842126.jpg",
-      "description": "Sisters Charlotte and Samantha Quinn have spent the last twenty-eight years trying to piece together the lives that were fractured by a single night of violence. When another attack splinters the small town of Pikeville, Charlotte is the first witness on the scene. Now a lawyer like her father, she\u2019s forced to confront her own demons as the case twists through one shocking revelation after another. In the end, both she and Samantha find themselves wondering if the price of being the good daughter was worth it after all.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.7",
-      "background": "https://image.tmdb.org/t/p/w500/qJPvyo9Pxz3MQndd3tKSocLz1Nt.jpg"
-    },
-    {
       "id": "tt47021035",
       "type": "series",
       "name": "Cunk on Cinema",
@@ -61,13 +41,33 @@
       "background": "https://image.tmdb.org/t/p/w500/zrrRRvavkLQupkC6aEkdA8sX4E8.jpg"
     },
     {
+      "id": "tt39444596",
+      "type": "series",
+      "name": "The December Breeze",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39444596.jpg",
+      "description": "This is a love story: the love between friends. Four women from Colombian high society defy norms and discover that to desire is to shape their destiny.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "background": "https://image.tmdb.org/t/p/w500/tczZnjpluajsheBCBdRNkk4akk2.jpg"
+    },
+    {
+      "id": "tt31842126",
+      "type": "series",
+      "name": "The Good Daughter",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt31842126.jpg",
+      "description": "Sisters Charlotte and Samantha Quinn have spent the last twenty-eight years trying to piece together the lives that were fractured by a single night of violence. When another attack splinters the small town of Pikeville, Charlotte is the first witness on the scene. Now a lawyer like her father, she\u2019s forced to confront her own demons as the case twists through one shocking revelation after another. In the end, both she and Samantha find themselves wondering if the price of being the good daughter was worth it after all.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "background": "https://image.tmdb.org/t/p/w500/qJPvyo9Pxz3MQndd3tKSocLz1Nt.jpg"
+    },
+    {
       "id": "tt38336631",
       "type": "series",
       "name": "The Blue Road",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38336631.jpg",
       "description": "Two detectives join forces when brutal murders and cryptic messages surface across borders \u2014 but the deadly truth lurks dangerously close.",
       "releaseInfo": "2026",
-      "imdbRating": "7.9",
+      "imdbRating": "7.8",
       "background": "https://image.tmdb.org/t/p/w500/cVbilrgtgKi7gN74KK4voyV7iDR.jpg"
     },
     {
@@ -87,7 +87,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38681811.jpg",
       "description": "1982. When the matriarch of a Dutch hotel empire is kidnapped for ransom, her family launches a desperate effort to free her.",
       "releaseInfo": "2026",
-      "imdbRating": "7.6",
+      "imdbRating": "7.5",
       "background": "https://image.tmdb.org/t/p/w500/wVMnb4zWFeLGUJF7y6SqNbXSgV6.jpg"
     },
     {
@@ -101,6 +101,16 @@
       "background": "https://image.tmdb.org/t/p/w500/oQUJId55qF6YZ3bhPZ12WP1c5m4.jpg"
     },
     {
+      "id": "tt43728785",
+      "type": "series",
+      "name": "Collect & Praise",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43728785.jpg",
+      "description": "Faith comes second to fortune as a money-hungry pastor and his unpredictable deacon scheme their way through scandal, chaos and controversy.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "background": "https://image.tmdb.org/t/p/w500/xUoJkZ4zNYdMD8XrAAnSnTKYTv3.jpg"
+    },
+    {
       "id": "tt41559886",
       "type": "series",
       "name": "Gordon",
@@ -109,16 +119,6 @@
       "releaseInfo": "2026",
       "imdbRating": "7.2",
       "background": "https://image.tmdb.org/t/p/w500/dEykwTpRHnjr8pmIznShs2YIBTC.jpg"
-    },
-    {
-      "id": "tt37214564",
-      "type": "series",
-      "name": "ChiaroScuro",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37214564.jpg",
-      "description": "After a body is found in a Roman museum, an art expert must apply his instincts and skills to help police solve a mystery connected to his own past.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.9",
-      "background": "https://image.tmdb.org/t/p/w500/h4dM4FjqSJihwGpo3x0llMvNSfg.jpg"
     },
     {
       "id": "tt39494650",
@@ -131,14 +131,14 @@
       "background": "https://image.tmdb.org/t/p/w500/AaeU5NdIyoRl3qXy1z2sT5hDyio.jpg"
     },
     {
-      "id": "tt47596905",
+      "id": "tt37214564",
       "type": "series",
-      "name": "Doozie's Doghouse",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt47596905.jpg",
-      "description": "Dog-loving Doozie uses her creativity and imagination during playtime with her puppy pals.",
+      "name": "ChiaroScuro",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37214564.jpg",
+      "description": "After a body is found in a Roman museum, an art expert must apply his instincts and skills to help police solve a mystery connected to his own past.",
       "releaseInfo": "2026",
-      "imdbRating": "9.0",
-      "background": "https://image.tmdb.org/t/p/w500/bhFbiSXg7KrwfXkpZfiLDq4QFCt.jpg"
+      "imdbRating": "7.9",
+      "background": "https://image.tmdb.org/t/p/w500/h4dM4FjqSJihwGpo3x0llMvNSfg.jpg"
     },
     {
       "id": "tt44914557",
@@ -167,7 +167,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50366235.jpg",
       "description": "Salish Matter and seven of her closest friends compete in 12 epic holiday challenges for a mountain of Christmas presents, hosted by her dad, Jordan. But there's a twist: a Christmas imposter is hiding among them, out to sabotage the games and swipe the gifts. Can they unwrap the culprit before it\u2019s too late?",
       "releaseInfo": "2026",
-      "imdbRating": "8.2",
+      "imdbRating": "7.8",
       "background": "https://image.tmdb.org/t/p/w500/qDasTvECXJIDtfTG45s7caEKYGG.jpg"
     },
     {
@@ -191,26 +191,6 @@
       "background": "https://image.tmdb.org/t/p/w500/sCwts8VoLeFRJgTWFh7ByqGP05m.jpg"
     },
     {
-      "id": "tt52573030",
-      "type": "series",
-      "name": "The Art of Deception",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52573030.jpg",
-      "description": "The series tells the extraordinary story of Joanna Segelstr\u00f6m, a key figure in one of the biggest art market scandals. The influential art dealer is accused of orchestrating one of Europe\u2019s most extensive art-related Ponzi schemes and causing massive financial losses for hundreds of people.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0",
-      "background": "https://image.tmdb.org/t/p/w500/i3lBw0349jo5TDkYnbJjSG1HW6e.jpg"
-    },
-    {
-      "id": "tt52592145",
-      "type": "series",
-      "name": "The Linares Files",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52592145.jpg",
-      "description": "In 1990s Madrid, an abandoned palace becomes the center of a media firestorm amid reports of unexplainable paranormal phenomena.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.7",
-      "background": "https://image.tmdb.org/t/p/w500/svjOXVcW5K7z4jDxXHCqkiPBwqP.jpg"
-    },
-    {
       "id": "tt39741417",
       "type": "series",
       "name": "A Filipino Christmas",
@@ -221,14 +201,14 @@
       "background": "https://image.tmdb.org/t/p/w500/zYUsYASG6gLiSnddKEj2fNRS4R3.jpg"
     },
     {
-      "id": "tt50986266",
+      "id": "tt52573030",
       "type": "series",
-      "name": "Maniacs of the Truth",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50986266.jpg",
-      "description": "Former detectives revisit Hungary's most notorious post-communist crimes through candid memories and untold stories.",
+      "name": "The Art of Deception",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52573030.jpg",
+      "description": "The series tells the extraordinary story of Joanna Segelstr\u00f6m, a key figure in one of the biggest art market scandals. The influential art dealer is accused of orchestrating one of Europe\u2019s most extensive art-related Ponzi schemes and causing massive financial losses for hundreds of people.",
       "releaseInfo": "2026",
-      "imdbRating": "8.5",
-      "background": "https://image.tmdb.org/t/p/w500/kseV4cI5bRnNfKrgOEKsJ1WKoFr.jpg"
+      "imdbRating": "7.0",
+      "background": "https://image.tmdb.org/t/p/w500/i3lBw0349jo5TDkYnbJjSG1HW6e.jpg"
     },
     {
       "id": "tt45643443",
@@ -239,6 +219,16 @@
       "releaseInfo": "2026",
       "imdbRating": "8.5",
       "background": "https://image.tmdb.org/t/p/w500/9Y8DXNSG0NfTL98S9b9qiqaIzzw.jpg"
+    },
+    {
+      "id": "tt50986266",
+      "type": "series",
+      "name": "Maniacs of the Truth",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50986266.jpg",
+      "description": "Former detectives revisit Hungary's most notorious post-communist crimes through candid memories and untold stories.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.5",
+      "background": "https://image.tmdb.org/t/p/w500/kseV4cI5bRnNfKrgOEKsJ1WKoFr.jpg"
     },
     {
       "id": "tt26658447",
@@ -261,6 +251,26 @@
       "background": "https://image.tmdb.org/t/p/w500/5ARBcafMlo1UKBRxuKpJxLbkIEb.jpg"
     },
     {
+      "id": "tt47596904",
+      "type": "series",
+      "name": "Quiz from God",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt47596904.jpg",
+      "description": "Having left surgery behind for deeply personal reasons, genius forensic pathologist and former neurosurgeon Haruto Hatsushima has dedicated himself to reading the silent cries of the dead, taking a position at the National Forensic Autopsy Center. Each day, the center receives the bodies of those who have met mysterious deaths, behind which lies a rare disease undetectable by conventional means - a riddle concealed within death itself, a \"Quiz from God\" that Haruto is determined to solve.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "background": "https://image.tmdb.org/t/p/w500/2AOFnbXFzqOFhf9Hi8WPSEeRgym.jpg"
+    },
+    {
+      "id": "tt28450216",
+      "type": "series",
+      "name": "Student of the Year: After Dark",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt28450216.jpg",
+      "description": "Student of the Year: After Dark reimagines the St. Teresa's campus as the setting of a murder mystery after the school's queen bee, Aayesha Malik, is found dead in a frozen lake. Refusing to believe it was an accident, her introverted twin sister Aditi goes undercover at the elite institution to investigate her death.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7",
+      "background": "https://image.tmdb.org/t/p/w500/qhIGdVcH2eSIRckuPTrjryJJxvv.jpg"
+    },
+    {
       "id": "tt51314202",
       "type": "series",
       "name": "HONEY TRAP",
@@ -271,16 +281,6 @@
       "background": "https://image.tmdb.org/t/p/w500/vhH8lY3BTCt8r4QhsfIZSmGIct2.jpg"
     },
     {
-      "id": "tt52456115",
-      "type": "series",
-      "name": "Picturelogue \uff5eEscape From Oogiri Labyrinth\uff5e",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52456115.jpg",
-      "description": "Contestants race to escape a mind-bending maze in 90 minutes, using their wit to caption photos and teaming up with partners for physical challenges.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "background": "https://image.tmdb.org/t/p/w500/1y5QobUcGzCZuaEk4iAf06C8wXW.jpg"
-    },
-    {
       "id": "tt49909449",
       "type": "series",
       "name": "Small Town Trouble: Texas",
@@ -289,6 +289,16 @@
       "releaseInfo": "2026",
       "imdbRating": "9.0",
       "background": "https://image.tmdb.org/t/p/w500/vZ7UAWBmSxSaBtk8weABX0oqC01.jpg"
+    },
+    {
+      "id": "tt52456115",
+      "type": "series",
+      "name": "Picturelogue \uff5eEscape From Oogiri Labyrinth\uff5e",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52456115.jpg",
+      "description": "Contestants race to escape a mind-bending maze in 90 minutes, using their wit to caption photos and teaming up with partners for physical challenges.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "background": "https://image.tmdb.org/t/p/w500/1y5QobUcGzCZuaEk4iAf06C8wXW.jpg"
     },
     {
       "id": "tt40939600",

@@ -7,7 +7,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt14413964.jpg",
       "description": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team up with Cinderella and an unlikely ally to save the kingdom and rewrite their fairytale ending.",
       "releaseInfo": "2026",
-      "imdbRating": "7.3",
+      "imdbRating": "7.4",
       "background": "https://image.tmdb.org/t/p/w500/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg"
     },
     {
@@ -29,16 +29,6 @@
       "releaseInfo": "2026",
       "imdbRating": "7.4",
       "background": "https://image.tmdb.org/t/p/w500/vqcyrYS72RVy4AVATbaiOvwR8G1.jpg"
-    },
-    {
-      "id": "tt18351090",
-      "type": "movie",
-      "name": "Perfect Liars",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt18351090.jpg",
-      "description": "Jude Derry arrives at the exclusive Tagus university with a hidden mission: to infiltrate the circle of the Cash brothers and uncover the truth about her brother's death. What begins as revenge turns into a dangerous triangle of seduction, forbidden attraction and lies, drawing her toward a truth she may not be ready to face.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0",
-      "background": "https://image.tmdb.org/t/p/w500/kej8EipJOvfHUHFg5wtT7gQ6bNb.jpg"
     },
     {
       "id": "tt50016818",
@@ -77,7 +67,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43589736.jpg",
       "description": "Looking forward to spending Christmas at home, Mickey's plans take a turn when Minnie surprises him and the gang with tickets to spend Christmas at a world-famous Ice Palace. In the morning rush to make it out the door, Mickey and Pluto are left behind and home alone. They find themselves protecting their home from two feisty villains, a raccoon and a weasel, who are after their Christmas dinner, while Minnie and the gang desperately try to make their way back home.",
       "releaseInfo": "2026",
-      "imdbRating": "7.6",
+      "imdbRating": "7.7",
       "background": "https://image.tmdb.org/t/p/w500/tqep7mO0VRatflWDmYLTh8iYawy.jpg"
     },
     {
@@ -99,6 +89,16 @@
       "releaseInfo": "2026",
       "imdbRating": "8.1",
       "background": "https://image.tmdb.org/t/p/w500/rlpYUS3wS75R05z3Mf1J6h3RJR1.jpg"
+    },
+    {
+      "id": "tt50307351",
+      "type": "movie",
+      "name": "Tyson Fury",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50307351.jpg",
+      "description": "Discover the man beneath the Fury in this feature length documentary from Lucy Wilcox. With exclusive access to Paris, Tyson and John Fury, this film charts the rise, fall and redemption of the one and only Gypsy King.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "background": "https://image.tmdb.org/t/p/w500/1EfhxWfgf5y1xEjzUcQYfpWLb0g.jpg"
     },
     {
       "id": "tt50986427",
@@ -141,6 +141,16 @@
       "background": "https://image.tmdb.org/t/p/w500/aqm45GsPV9G2tKJJivOaNOPYxIi.jpg"
     },
     {
+      "id": "tt52219324",
+      "type": "movie",
+      "name": "Jagun Jagun 2 (War of Warriors)",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52219324.jpg",
+      "description": "In the aftermath of Ogundiji's death, the fragile balance of power begins to collapse. Long-standing rivalries resurface, rival factions seize the opportunity to advance their ambitions, and alliances once thought unbreakable are pushed to their limits. While some seek to resurrect the fallen warrior, believing his return could restore order, others are determined to ensure he remains gone, fearing the destruction his return could unleash. As revenge, loyalty, and ambition collide, warriors are forced to choose where they stand in a conflict that threatens to reshape their world. With old enemies emerging and new battles taking shape, the struggle for power becomes a fight for survival, and the war is far from over.",
+      "releaseInfo": "2026",
+      "imdbRating": "9.5",
+      "background": "https://image.tmdb.org/t/p/w500/6UFLqNmlHZMYeYWq3dyGEBbJIUf.jpg"
+    },
+    {
       "id": "tt44866108",
       "type": "movie",
       "name": "SpongeBob SquarePants: Merry Christmas, Mr. Plankton",
@@ -179,6 +189,16 @@
       "releaseInfo": "2026",
       "imdbRating": "8.0",
       "background": "https://image.tmdb.org/t/p/w500/mE9pd1tHBh9oLDGdqa211US8NA0.jpg"
+    },
+    {
+      "id": "tt49042398",
+      "type": "movie",
+      "name": "Tapping into Christmas",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt49042398.jpg",
+      "description": "After her New York theater career stalls, Jeni Walker returns home to Memphis for the holidays, only to discover that Heritage House\u2014the beloved community theater where she grew up dancing\u2014is on the verge of closing. Determined to keep its legacy alive, Jeni teams up with her sisters, Cora and Mable, to organize a dazzling holiday tap showcase. Along the way, she finds unexpected inspiration, reconnects with her roots, and sparks a romance with a soulful local musician.",
+      "releaseInfo": "2026",
+      "imdbRating": "9.0",
+      "background": "https://image.tmdb.org/t/p/w500/wdcyncF2A9GZZXQ3wv4RVt7ZmaC.jpg"
     }
   ],
   "cacheMaxAge": 3600
