@@ -1,16 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt8014982",
-      "type": "series",
-      "name": "The Body",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt8014982.jpg",
-      "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "background": "https://image.tmdb.org/t/p/w500/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg"
-    },
-    {
       "id": "tt43613803",
       "type": "series",
       "name": "Fool Night",
@@ -21,14 +11,44 @@
       "background": "https://image.tmdb.org/t/p/w500/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg"
     },
     {
+      "id": "tt35685457",
+      "type": "series",
+      "name": "Tantara",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt35685457.jpg",
+      "description": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive \u2014 fighting for a stage where grit could turn to glory.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "background": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg"
+    },
+    {
+      "id": "tt31614143",
+      "type": "series",
+      "name": "The Murder of JonBen\u00e9t Ramsey",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt31614143.jpg",
+      "description": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder \u2014 while a flawed investigation unravels amid conflict and media frenzy.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "background": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg"
+    },
+    {
       "id": "tt28756872",
       "type": "series",
       "name": "All the Love Our Hearts Carry",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt28756872.jpg",
       "description": "Story follows a group of interconnected people whose lives are shaped by love, friendship, family ties, and past wounds. As their stories come together, they face emotional struggles, difficult choices, and unexpected challenges\u2014without revealing what lies ahead.",
       "releaseInfo": "2026",
-      "imdbRating": "9.1",
+      "imdbRating": "8.8",
       "background": "https://image.tmdb.org/t/p/w500/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg"
+    },
+    {
+      "id": "tt38681839",
+      "type": "series",
+      "name": "The Riot",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38681839.jpg",
+      "description": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "background": "https://image.tmdb.org/t/p/w500/dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg"
     },
     {
       "id": "tt47021035",
@@ -51,6 +71,16 @@
       "background": "https://image.tmdb.org/t/p/w500/tczZnjpluajsheBCBdRNkk4akk2.jpg"
     },
     {
+      "id": "tt38961437",
+      "type": "series",
+      "name": "Silent Night",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38961437.jpg",
+      "description": "Follow the aftermath of a brutal Christmas Eve crime and its impact on a rural Polish community.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "background": "https://image.tmdb.org/t/p/w500/qRf44yrp9BkhNLREi2mU3ikx4dG.jpg"
+    },
+    {
       "id": "tt31842126",
       "type": "series",
       "name": "The Good Daughter",
@@ -67,18 +97,8 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38336631.jpg",
       "description": "Two detectives join forces when brutal murders and cryptic messages surface across borders \u2014 but the deadly truth lurks dangerously close.",
       "releaseInfo": "2026",
-      "imdbRating": "7.8",
+      "imdbRating": "7.9",
       "background": "https://image.tmdb.org/t/p/w500/cVbilrgtgKi7gN74KK4voyV7iDR.jpg"
-    },
-    {
-      "id": "tt38961437",
-      "type": "series",
-      "name": "Silent Night",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38961437.jpg",
-      "description": "Follow the aftermath of a brutal Christmas Eve crime and its impact on a rural Polish community.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.1",
-      "background": "https://image.tmdb.org/t/p/w500/qRf44yrp9BkhNLREi2mU3ikx4dG.jpg"
     },
     {
       "id": "tt38681811",
@@ -111,16 +131,6 @@
       "background": "https://image.tmdb.org/t/p/w500/dEykwTpRHnjr8pmIznShs2YIBTC.jpg"
     },
     {
-      "id": "tt43728785",
-      "type": "series",
-      "name": "Collect & Praise",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43728785.jpg",
-      "description": "Faith comes second to fortune as a money-hungry pastor and his unpredictable deacon scheme their way through scandal, chaos and controversy.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "background": "https://image.tmdb.org/t/p/w500/sv6XxYblK99shoVkPI3uMa3bA4.jpg"
-    },
-    {
       "id": "tt39494650",
       "type": "series",
       "name": "Miracles of the ER",
@@ -131,14 +141,14 @@
       "background": "https://image.tmdb.org/t/p/w500/AaeU5NdIyoRl3qXy1z2sT5hDyio.jpg"
     },
     {
-      "id": "tt37214564",
+      "id": "tt43728785",
       "type": "series",
-      "name": "ChiaroScuro",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37214564.jpg",
-      "description": "After a body is found in a Roman museum, an art expert must apply his instincts and skills to help police solve a mystery connected to his own past.",
+      "name": "Collect & Praise",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43728785.jpg",
+      "description": "Faith comes second to fortune as a money-hungry pastor and his unpredictable deacon scheme their way through scandal, chaos and controversy.",
       "releaseInfo": "2026",
-      "imdbRating": "7.9",
-      "background": "https://image.tmdb.org/t/p/w500/h4dM4FjqSJihwGpo3x0llMvNSfg.jpg"
+      "imdbRating": "7.3",
+      "background": "https://image.tmdb.org/t/p/w500/sv6XxYblK99shoVkPI3uMa3bA4.jpg"
     },
     {
       "id": "tt44914557",
@@ -149,16 +159,6 @@
       "releaseInfo": "2026",
       "imdbRating": "8.5",
       "background": "https://image.tmdb.org/t/p/w500/kK5p5DJTS2rAzOVrvjhLMg7rsmm.jpg"
-    },
-    {
-      "id": "tt31844371",
-      "type": "series",
-      "name": "Vienna Game",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt31844371.jpg",
-      "description": "While Napoleon Bonaparte is exiled on Elba, kings and crown princes, ministers and spies, noblewomen and mistresses, adventurers, inventors, artists, and concubines gather in Vienna to celebrate and negotiate. Here, the fate of Europe is decided on the dance floor and in the boudoir.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.8",
-      "background": "https://image.tmdb.org/t/p/w500/eX6E7u6AicwNsMAZ2lm8zFM8lz2.jpg"
     },
     {
       "id": "tt50366235",
@@ -237,18 +237,18 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt44082819.jpg",
       "description": "Inspired by an industrious fraudster, and the group of victims who eventually decided they had had enough of him, the charming and cultured Hamish sets his sights on Bec, a recently divorced single mother with three sons and access to a significant family trust. When Bec notices gaps in his story and some odd behaviour, what starts as private unease widens into something far larger: a pattern of deception spanning continents and suspected of leaving more than $70 million in its wake.",
       "releaseInfo": "2026",
-      "imdbRating": "7.8",
+      "imdbRating": "8.2",
       "background": "https://image.tmdb.org/t/p/w500/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg"
     },
     {
-      "id": "tt39443954",
+      "id": "tt40476444",
       "type": "series",
-      "name": "The Grim Lover",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39443954.jpg",
-      "description": "Framed for murder following his partner's untimely death, a man finds an unlikely ally in the Grim Reaper, who looks eerily familiar to the man he lost.",
+      "name": "Garfield",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt40476444.jpg",
+      "description": "Follows Garfield, the lasagna-loving orange cat, along with his owner Jon Arbuckle and Odie the dog, as they navigate daily life and various adventures.",
       "releaseInfo": "2026",
       "imdbRating": "10.0",
-      "background": "https://image.tmdb.org/t/p/w500/5ARBcafMlo1UKBRxuKpJxLbkIEb.jpg"
+      "background": "https://image.tmdb.org/t/p/w500/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg"
     },
     {
       "id": "tt47596904",
@@ -259,6 +259,16 @@
       "releaseInfo": "2026",
       "imdbRating": "7.0",
       "background": "https://image.tmdb.org/t/p/w500/2AOFnbXFzqOFhf9Hi8WPSEeRgym.jpg"
+    },
+    {
+      "id": "tt39443954",
+      "type": "series",
+      "name": "The Grim Lover",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39443954.jpg",
+      "description": "Framed for murder following his partner's untimely death, a man finds an unlikely ally in the Grim Reaper, who looks eerily familiar to the man he lost.",
+      "releaseInfo": "2026",
+      "imdbRating": "10.0",
+      "background": "https://image.tmdb.org/t/p/w500/5ARBcafMlo1UKBRxuKpJxLbkIEb.jpg"
     },
     {
       "id": "tt51314202",

@@ -11,6 +11,16 @@
       "background": "https://image.tmdb.org/t/p/w500/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg"
     },
     {
+      "id": "tt38973703",
+      "type": "movie",
+      "name": "Proxies",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38973703.jpg",
+      "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.3",
+      "background": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg"
+    },
+    {
       "id": "tt32213169",
       "type": "movie",
       "name": "Way of the Warrior Kid",
@@ -21,23 +31,13 @@
       "background": "https://image.tmdb.org/t/p/w500/atI81xXKNVah7PJFBo3aXqQKtnG.jpg"
     },
     {
-      "id": "tt39396318",
-      "type": "movie",
-      "name": "Permafrost",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39396318.jpg",
-      "description": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremony.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.2",
-      "background": "https://image.tmdb.org/t/p/w500/c71BpBKqHB8eu3aUG2R48SSGYQq.jpg"
-    },
-    {
       "id": "tt39370903",
       "type": "movie",
       "name": "Secrets",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39370903.jpg",
       "description": "A single mother\u2019s carefully rebuilt life with her daughter is threatened when her dark, violent past resurfaces, forcing her to confront old wounds and hidden truths that could unravel everything she has fought for.",
       "releaseInfo": "2026",
-      "imdbRating": "7.2",
+      "imdbRating": "7.1",
       "background": "https://image.tmdb.org/t/p/w500/pyfRUmKa0m74Te86Cem5tJk1GM6.jpg"
     },
     {
@@ -101,16 +101,6 @@
       "background": "https://image.tmdb.org/t/p/w500/tqep7mO0VRatflWDmYLTh8iYawy.jpg"
     },
     {
-      "id": "tt38420997",
-      "type": "movie",
-      "name": "The Gospel of Christmas",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38420997.jpg",
-      "description": "A struggling pastor moves his family to a troubled New York neighborhood, where they must save a neglected church from foreclosure before Christmas.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0",
-      "background": "https://image.tmdb.org/t/p/w500/ihbN6lNDXKe6w9xE6IBFMVF2Rkr.jpg"
-    },
-    {
       "id": "tt43677787",
       "type": "movie",
       "name": "Family Guy The Peter Clause",
@@ -171,16 +161,6 @@
       "background": "https://image.tmdb.org/t/p/w500/aqm45GsPV9G2tKJJivOaNOPYxIi.jpg"
     },
     {
-      "id": "tt52219324",
-      "type": "movie",
-      "name": "Jagun Jagun 2 (War of Warriors)",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52219324.jpg",
-      "description": "In the aftermath of Ogundiji's death, the fragile balance of power begins to collapse. Long-standing rivalries resurface, rival factions seize the opportunity to advance their ambitions, and alliances once thought unbreakable are pushed to their limits. While some seek to resurrect the fallen warrior, believing his return could restore order, others are determined to ensure he remains gone, fearing the destruction his return could unleash. As revenge, loyalty, and ambition collide, warriors are forced to choose where they stand in a conflict that threatens to reshape their world. With old enemies emerging and new battles taking shape, the struggle for power becomes a fight for survival, and the war is far from over.",
-      "releaseInfo": "2026",
-      "imdbRating": "9.5",
-      "background": "https://image.tmdb.org/t/p/w500/6UFLqNmlHZMYeYWq3dyGEBbJIUf.jpg"
-    },
-    {
       "id": "tt43738410",
       "type": "movie",
       "name": "DNK",
@@ -189,6 +169,26 @@
       "releaseInfo": "2026",
       "imdbRating": "7.0",
       "background": "https://image.tmdb.org/t/p/w500/3KrtkdQJa8QHnydwBOaaQ9oW3Lk.jpg"
+    },
+    {
+      "id": "tt49855692",
+      "type": "movie",
+      "name": "John Doe",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt49855692.jpg",
+      "description": "A police officer investigates a young boy's disappearance and uncovers a serial murder case involving 17 other missing children in a Tamil Nadu town.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7",
+      "background": "https://image.tmdb.org/t/p/w500/rplUk1YBmMOYFQD1caNyTmY1F0u.jpg"
+    },
+    {
+      "id": "tt52219324",
+      "type": "movie",
+      "name": "Jagun Jagun 2 (War of Warriors)",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52219324.jpg",
+      "description": "In the aftermath of Ogundiji's death, the fragile balance of power begins to collapse. Long-standing rivalries resurface, rival factions seize the opportunity to advance their ambitions, and alliances once thought unbreakable are pushed to their limits. While some seek to resurrect the fallen warrior, believing his return could restore order, others are determined to ensure he remains gone, fearing the destruction his return could unleash. As revenge, loyalty, and ambition collide, warriors are forced to choose where they stand in a conflict that threatens to reshape their world. With old enemies emerging and new battles taking shape, the struggle for power becomes a fight for survival, and the war is far from over.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.3",
+      "background": "https://image.tmdb.org/t/p/w500/6UFLqNmlHZMYeYWq3dyGEBbJIUf.jpg"
     },
     {
       "id": "tt44866108",
@@ -201,24 +201,14 @@
       "background": "https://image.tmdb.org/t/p/w500/x0aKCcBg68QE7iPIarMT6916zel.jpg"
     },
     {
-      "id": "tt36303063",
+      "id": "tt52316149",
       "type": "movie",
-      "name": "Unbearable Christmas",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt36303063.jpg",
-      "description": "Out-of-work weatherman Troy Tipton has one Christmas mission: retrieve the beloved teddy bear he pawned for holiday cash. With wife Becca, mother-in-law Dawn, and the kids in tow, Troy hits the road from Ohio to Florida in his old news van. But the family road trip gets even wilder when they discover the cherished bear is actually a priceless Teddy Roosevelt antique worth millions.",
+      "name": "the eternal sunshine diaries: the making of the tour",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52316149.jpg",
+      "description": "The documentary follows Ariana Grande during the 30 days before the opening of her sold-out tour, capturing the intense preparations as she and her team work to bring the ambitious production to life. Alongside the tour preparations, Ariana is completing her eighth studio album, offering an intimate glimpse into her creative process during an important chapter of her career.",
       "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "background": "https://image.tmdb.org/t/p/w500/8GFwwkwj4X7a5ejPlsRGuWSZ6PU.jpg"
-    },
-    {
-      "id": "tt49855692",
-      "type": "movie",
-      "name": "John Doe",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt49855692.jpg",
-      "description": "A police officer investigates a young boy's disappearance and uncovers a serial murder case involving 17 other missing children in a Tamil Nadu town.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.5",
-      "background": "https://image.tmdb.org/t/p/w500/rplUk1YBmMOYFQD1caNyTmY1F0u.jpg"
+      "imdbRating": "9.2",
+      "background": "https://image.tmdb.org/t/p/w500/1axfahrNnrMKjDRzhPFPFwPlorv.jpg"
     },
     {
       "id": "tt8710116",
@@ -231,16 +221,6 @@
       "background": "https://image.tmdb.org/t/p/w500/ysRgGnsEhzCLjV9bBNtDxQU1lze.jpg"
     },
     {
-      "id": "tt51875522",
-      "type": "movie",
-      "name": "Heal with The Princess of Wales",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt51875522.jpg",
-      "description": "Follow Catherine, Princess of Wales on a personal journey through some of Britain's most spectacular landscapes as she undertakes the National Three Peaks Challenge, climbing the highest mountains in Scotland, England and Wales within 24 hours in support of The Royal Marsden Cancer Charity",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "background": "https://image.tmdb.org/t/p/w500/trwkpbet6KuWatq60DF0gkNP43Q.jpg"
-    },
-    {
       "id": "tt49042398",
       "type": "movie",
       "name": "Tapping into Christmas",
@@ -249,6 +229,16 @@
       "releaseInfo": "2026",
       "imdbRating": "9.0",
       "background": "https://image.tmdb.org/t/p/w500/wdcyncF2A9GZZXQ3wv4RVt7ZmaC.jpg"
+    },
+    {
+      "id": "tt51875522",
+      "type": "movie",
+      "name": "Heal with The Princess of Wales",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt51875522.jpg",
+      "description": "Follow Catherine, Princess of Wales on a personal journey through some of Britain's most spectacular landscapes as she undertakes the National Three Peaks Challenge, climbing the highest mountains in Scotland, England and Wales within 24 hours in support of The Royal Marsden Cancer Charity",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "background": "https://image.tmdb.org/t/p/w500/trwkpbet6KuWatq60DF0gkNP43Q.jpg"
     }
   ],
   "cacheMaxAge": 3600
