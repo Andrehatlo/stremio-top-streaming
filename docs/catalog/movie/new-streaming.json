@@ -1,6 +1,16 @@
 {
   "metas": [
     {
+      "id": "tt38973703",
+      "type": "movie",
+      "name": "Proxies",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38973703.jpg",
+      "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "background": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg"
+    },
+    {
       "id": "tt14413964",
       "type": "movie",
       "name": "Steps",
@@ -9,16 +19,6 @@
       "releaseInfo": "2026",
       "imdbRating": "7.4",
       "background": "https://image.tmdb.org/t/p/w500/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg"
-    },
-    {
-      "id": "tt38973703",
-      "type": "movie",
-      "name": "Proxies",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38973703.jpg",
-      "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.3",
-      "background": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg"
     },
     {
       "id": "tt32213169",
@@ -37,8 +37,18 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39370903.jpg",
       "description": "A single mother\u2019s carefully rebuilt life with her daughter is threatened when her dark, violent past resurfaces, forcing her to confront old wounds and hidden truths that could unravel everything she has fought for.",
       "releaseInfo": "2026",
-      "imdbRating": "7.1",
+      "imdbRating": "7.5",
       "background": "https://image.tmdb.org/t/p/w500/pyfRUmKa0m74Te86Cem5tJk1GM6.jpg"
+    },
+    {
+      "id": "tt50016818",
+      "type": "movie",
+      "name": "Last Meal",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50016818.jpg",
+      "description": "The passionate love between pianist Sebahat and Bekir is cut short when he vanishes without a trace. Years later, when fate reunites them, they realize that neither time, distance, nor the life Sebahat has built could ever break their bond. Together, they embark on a journey that pushes the very limits of love, loyalty, and sacrifice because some loves are worth fighting for, no matter what.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7",
+      "background": "https://image.tmdb.org/t/p/w500/kdz0fHndmpFKb0iwJvauyPHRAh7.jpg"
     },
     {
       "id": "tt39126701",
@@ -51,14 +61,14 @@
       "background": "https://image.tmdb.org/t/p/w500/vqcyrYS72RVy4AVATbaiOvwR8G1.jpg"
     },
     {
-      "id": "tt50016818",
+      "id": "tt36823912",
       "type": "movie",
-      "name": "Last Meal",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50016818.jpg",
-      "description": "The passionate love between pianist Sebahat and Bekir is cut short when he vanishes without a trace. Years later, when fate reunites them, they realize that neither time, distance, nor the life Sebahat has built could ever break their bond. Together, they embark on a journey that pushes the very limits of love, loyalty, and sacrifice because some loves are worth fighting for, no matter what.",
+      "name": "The Child",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt36823912.jpg",
+      "description": "After a gas explosion at a Basque school in the 1980s, a mother tries to rebuild her life while a grandfather lives in denial.",
       "releaseInfo": "2026",
-      "imdbRating": "7.9",
-      "background": "https://image.tmdb.org/t/p/w500/kdz0fHndmpFKb0iwJvauyPHRAh7.jpg"
+      "imdbRating": "7.6",
+      "background": "https://image.tmdb.org/t/p/w500/OnWBxkc0QVVhrFbIrfSQsZfuyr.jpg"
     },
     {
       "id": "tt50901529",
@@ -71,24 +81,14 @@
       "background": "https://image.tmdb.org/t/p/w500/5u4JvPjA7Uv4ArGtVQ5XiOGBAoq.jpg"
     },
     {
-      "id": "tt36823912",
+      "id": "tt49855692",
       "type": "movie",
-      "name": "The Child",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt36823912.jpg",
-      "description": "After a gas explosion at a Basque school in the 1980s, a mother tries to rebuild her life while a grandfather lives in denial.",
+      "name": "John Doe",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt49855692.jpg",
+      "description": "A police officer investigates a young boy's disappearance and uncovers a serial murder case involving 17 other missing children in a Tamil Nadu town.",
       "releaseInfo": "2026",
-      "imdbRating": "7.6",
-      "background": "https://image.tmdb.org/t/p/w500/OnWBxkc0QVVhrFbIrfSQsZfuyr.jpg"
-    },
-    {
-      "id": "tt47791876",
-      "type": "movie",
-      "name": "Snoopy Presents: 12 Days of Snoopy",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt47791876.jpg",
-      "description": "Eager to get off Santa's naughty list, Snoopy goes all out to be the nicest beagle in town.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.9",
-      "background": "https://image.tmdb.org/t/p/w500/9wZAvvAZgwp2Lxbhjkp9N6HHJBm.jpg"
+      "imdbRating": "8.0",
+      "background": "https://image.tmdb.org/t/p/w500/rplUk1YBmMOYFQD1caNyTmY1F0u.jpg"
     },
     {
       "id": "tt43589736",
@@ -107,7 +107,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43677787.jpg",
       "description": "Peter and his friends compete to become Quahog's official town Santa. When Peter loses the competition, he decides to create a memorable spectacle instead of accepting it maturely.",
       "releaseInfo": "2026",
-      "imdbRating": "8.1",
+      "imdbRating": "7.7",
       "background": "https://image.tmdb.org/t/p/w500/rlpYUS3wS75R05z3Mf1J6h3RJR1.jpg"
     },
     {
@@ -141,16 +141,6 @@
       "background": "https://image.tmdb.org/t/p/w500/zlFKybFTTuQJVHClDfvX4BLbypi.jpg"
     },
     {
-      "id": "tt49065977",
-      "type": "movie",
-      "name": "Expedition: Saving Our Seas",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt49065977.jpg",
-      "description": "Follows National Geographic Explorers investigating the global Ocean from seashore to seafloor as they chase discoveries and solutions needed to protect the seas amid rapid environmental change.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "background": "https://image.tmdb.org/t/p/w500/gvDT4GGE04bknYuT4dcni9TrLi4.jpg"
-    },
-    {
       "id": "tt50828463",
       "type": "movie",
       "name": "Nate Bargatze: Good for Nathan",
@@ -161,24 +151,24 @@
       "background": "https://image.tmdb.org/t/p/w500/aqm45GsPV9G2tKJJivOaNOPYxIi.jpg"
     },
     {
-      "id": "tt43738410",
+      "id": "tt49065977",
       "type": "movie",
-      "name": "DNK",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43738410.jpg",
-      "description": "A young man with a compulsive stealing habit brings trouble upon his family, who must deal with the consequences of his actions.",
+      "name": "Expedition: Saving Our Seas",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt49065977.jpg",
+      "description": "Follows National Geographic Explorers investigating the global Ocean from seashore to seafloor as they chase discoveries and solutions needed to protect the seas amid rapid environmental change.",
       "releaseInfo": "2026",
-      "imdbRating": "7.0",
-      "background": "https://image.tmdb.org/t/p/w500/3KrtkdQJa8QHnydwBOaaQ9oW3Lk.jpg"
+      "imdbRating": "8.0",
+      "background": "https://image.tmdb.org/t/p/w500/gvDT4GGE04bknYuT4dcni9TrLi4.jpg"
     },
     {
-      "id": "tt49855692",
+      "id": "tt52316149",
       "type": "movie",
-      "name": "John Doe",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt49855692.jpg",
-      "description": "A police officer investigates a young boy's disappearance and uncovers a serial murder case involving 17 other missing children in a Tamil Nadu town.",
+      "name": "the eternal sunshine diaries: the making of the tour",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52316149.jpg",
+      "description": "The documentary follows Ariana Grande during the 30 days before the opening of her sold-out tour, capturing the intense preparations as she and her team work to bring the ambitious production to life. Alongside the tour preparations, Ariana is completing her eighth studio album, offering an intimate glimpse into her creative process during an important chapter of her career.",
       "releaseInfo": "2026",
-      "imdbRating": "7.7",
-      "background": "https://image.tmdb.org/t/p/w500/rplUk1YBmMOYFQD1caNyTmY1F0u.jpg"
+      "imdbRating": "9.2",
+      "background": "https://image.tmdb.org/t/p/w500/1axfahrNnrMKjDRzhPFPFwPlorv.jpg"
     },
     {
       "id": "tt52219324",
@@ -199,16 +189,6 @@
       "releaseInfo": "2026",
       "imdbRating": "9.6",
       "background": "https://image.tmdb.org/t/p/w500/x0aKCcBg68QE7iPIarMT6916zel.jpg"
-    },
-    {
-      "id": "tt52316149",
-      "type": "movie",
-      "name": "the eternal sunshine diaries: the making of the tour",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52316149.jpg",
-      "description": "The documentary follows Ariana Grande during the 30 days before the opening of her sold-out tour, capturing the intense preparations as she and her team work to bring the ambitious production to life. Alongside the tour preparations, Ariana is completing her eighth studio album, offering an intimate glimpse into her creative process during an important chapter of her career.",
-      "releaseInfo": "2026",
-      "imdbRating": "9.2",
-      "background": "https://image.tmdb.org/t/p/w500/1axfahrNnrMKjDRzhPFPFwPlorv.jpg"
     },
     {
       "id": "tt8710116",
@@ -239,6 +219,16 @@
       "releaseInfo": "2026",
       "imdbRating": "8.0",
       "background": "https://image.tmdb.org/t/p/w500/trwkpbet6KuWatq60DF0gkNP43Q.jpg"
+    },
+    {
+      "id": "tt40887169",
+      "type": "movie",
+      "name": "Jupiter: A Dreamy Summers Christmas",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt40887169.jpg",
+      "description": "When her carefully ordered holiday routine is disrupted by her free-spirited sister's sudden return and wedding plans, a guarded woman must navigate tangled emotions, family chaos, and unexpected connection in the lead-up to Christmas Eve.",
+      "releaseInfo": "2026",
+      "imdbRating": "10.0",
+      "background": "https://image.tmdb.org/t/p/w500/5kjurRm0vnuuNSS89wcmayxEbXr.jpg"
     }
   ],
   "cacheMaxAge": 3600
