@@ -37,7 +37,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39370903.jpg",
       "description": "A single mother\u2019s carefully rebuilt life with her daughter is threatened when her dark, violent past resurfaces, forcing her to confront old wounds and hidden truths that could unravel everything she has fought for.",
       "releaseInfo": "2026",
-      "imdbRating": "7.5",
+      "imdbRating": "7.6",
       "background": "https://image.tmdb.org/t/p/w500/pyfRUmKa0m74Te86Cem5tJk1GM6.jpg"
     },
     {
@@ -61,14 +61,14 @@
       "background": "https://image.tmdb.org/t/p/w500/vqcyrYS72RVy4AVATbaiOvwR8G1.jpg"
     },
     {
-      "id": "tt36823912",
+      "id": "tt53142050",
       "type": "movie",
-      "name": "The Child",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt36823912.jpg",
-      "description": "After a gas explosion at a Basque school in the 1980s, a mother tries to rebuild her life while a grandfather lives in denial.",
+      "name": "Sing: Holiday Dance-Off",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt53142050.jpg",
+      "description": "Teenage Buster Moon directs a spectacular high school holiday concert, then works tirelessly to take the girl of his dreams and the star of his show to an exclusive dance-off. But an evening he imagined as a perfect first date turns into a painful public humiliation.",
       "releaseInfo": "2026",
-      "imdbRating": "7.6",
-      "background": "https://image.tmdb.org/t/p/w500/OnWBxkc0QVVhrFbIrfSQsZfuyr.jpg"
+      "imdbRating": "7.5",
+      "background": "https://image.tmdb.org/t/p/w500/kDSK6gv47Z4WbZNqyZ5gSsM9lvb.jpg"
     },
     {
       "id": "tt50901529",
@@ -79,16 +79,6 @@
       "releaseInfo": "2026",
       "imdbRating": "7.1",
       "background": "https://image.tmdb.org/t/p/w500/5u4JvPjA7Uv4ArGtVQ5XiOGBAoq.jpg"
-    },
-    {
-      "id": "tt49855692",
-      "type": "movie",
-      "name": "John Doe",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt49855692.jpg",
-      "description": "A police officer investigates a young boy's disappearance and uncovers a serial murder case involving 17 other missing children in a Tamil Nadu town.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "background": "https://image.tmdb.org/t/p/w500/rplUk1YBmMOYFQD1caNyTmY1F0u.jpg"
     },
     {
       "id": "tt43589736",
@@ -119,6 +109,16 @@
       "releaseInfo": "2026",
       "imdbRating": "7.3",
       "background": "https://image.tmdb.org/t/p/w500/1EfhxWfgf5y1xEjzUcQYfpWLb0g.jpg"
+    },
+    {
+      "id": "tt43711668",
+      "type": "movie",
+      "name": "On the Fort Day of Christmas: A Bob's Burgers Holiday Short",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43711668.jpg",
+      "description": "A record-breaking Christmas snowstorm means one thing to the Belcher kids \u2014 a record-breaking Christmas snow fort.",
+      "releaseInfo": "2026",
+      "imdbRating": "9.0",
+      "background": "https://image.tmdb.org/t/p/w500/6BAqdf1uruwlLPm1uu2xkR608V4.jpg"
     },
     {
       "id": "tt50986427",
@@ -161,13 +161,23 @@
       "background": "https://image.tmdb.org/t/p/w500/gvDT4GGE04bknYuT4dcni9TrLi4.jpg"
     },
     {
+      "id": "tt42694116",
+      "type": "movie",
+      "name": "the eternal sunshine tour",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt42694116.jpg",
+      "description": "In Ariana Grande's long-awaited return to the stage, she journeys through the collapse of her reality, a cosmic rebirth, a reconnection with her inner child, and the memories that shaped her. She transforms the Eternal Sunshine Tour into a cinematic celebration of healing, connection, and the music that has defined her life.",
+      "releaseInfo": "2026",
+      "imdbRating": "9.4",
+      "background": "https://image.tmdb.org/t/p/w500/bAOTzlBHygp7pw2XyyT6rEtMe74.jpg"
+    },
+    {
       "id": "tt52316149",
       "type": "movie",
       "name": "the eternal sunshine diaries: the making of the tour",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52316149.jpg",
       "description": "The documentary follows Ariana Grande during the 30 days before the opening of her sold-out tour, capturing the intense preparations as she and her team work to bring the ambitious production to life. Alongside the tour preparations, Ariana is completing her eighth studio album, offering an intimate glimpse into her creative process during an important chapter of her career.",
       "releaseInfo": "2026",
-      "imdbRating": "9.2",
+      "imdbRating": "9.4",
       "background": "https://image.tmdb.org/t/p/w500/1axfahrNnrMKjDRzhPFPFwPlorv.jpg"
     },
     {
@@ -177,7 +187,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52219324.jpg",
       "description": "In the aftermath of Ogundiji's death, the fragile balance of power begins to collapse. Long-standing rivalries resurface, rival factions seize the opportunity to advance their ambitions, and alliances once thought unbreakable are pushed to their limits. While some seek to resurrect the fallen warrior, believing his return could restore order, others are determined to ensure he remains gone, fearing the destruction his return could unleash. As revenge, loyalty, and ambition collide, warriors are forced to choose where they stand in a conflict that threatens to reshape their world. With old enemies emerging and new battles taking shape, the struggle for power becomes a fight for survival, and the war is far from over.",
       "releaseInfo": "2026",
-      "imdbRating": "8.3",
+      "imdbRating": "7.0",
       "background": "https://image.tmdb.org/t/p/w500/6UFLqNmlHZMYeYWq3dyGEBbJIUf.jpg"
     },
     {
@@ -189,6 +199,16 @@
       "releaseInfo": "2026",
       "imdbRating": "9.6",
       "background": "https://image.tmdb.org/t/p/w500/x0aKCcBg68QE7iPIarMT6916zel.jpg"
+    },
+    {
+      "id": "tt51201267",
+      "type": "movie",
+      "name": "NBC100: The Live Celebration",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt51201267.jpg",
+      "description": "Spanning generations of entertainment, news and sports, \"NBC100: The Live Celebration\" will bring together the stars and casts that have helped make NBC a part of American culture for the past century.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "background": "https://image.tmdb.org/t/p/w500/21c1eKzfZxtx5Q5Lp8M2L4fR9U8.jpg"
     },
     {
       "id": "tt8710116",
