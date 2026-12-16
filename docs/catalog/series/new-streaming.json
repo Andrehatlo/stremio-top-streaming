@@ -1,6 +1,16 @@
 {
   "metas": [
     {
+      "id": "tt35685457",
+      "type": "series",
+      "name": "Tantara",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt35685457.jpg",
+      "description": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive \u2014 fighting for a stage where grit could turn to glory.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.8",
+      "background": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg"
+    },
+    {
       "id": "tt43613803",
       "type": "series",
       "name": "Fool Night",
@@ -17,7 +27,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt31614143.jpg",
       "description": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder \u2014 while a flawed investigation unravels amid conflict and media frenzy.",
       "releaseInfo": "2026",
-      "imdbRating": "7.4",
+      "imdbRating": "7.2",
       "background": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg"
     },
     {
@@ -27,8 +37,18 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38681839.jpg",
       "description": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard.",
       "releaseInfo": "2026",
-      "imdbRating": "7.4",
+      "imdbRating": "7.5",
       "background": "https://image.tmdb.org/t/p/w500/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg"
+    },
+    {
+      "id": "tt47963072",
+      "type": "series",
+      "name": "Gift",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt47963072.jpg",
+      "description": "When a struggling coach becomes strangely gifted at predicting baseball talent, he takes on the task of guiding a failing high school team to victory.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "background": "https://image.tmdb.org/t/p/w500/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg"
     },
     {
       "id": "tt28756872",
@@ -111,16 +131,6 @@
       "background": "https://image.tmdb.org/t/p/w500/z2xdFVVu1ispNt1xGpCOBA7Il04.jpg"
     },
     {
-      "id": "tt50366235",
-      "type": "series",
-      "name": "Salish's 12 Games of Christmas",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50366235.jpg",
-      "description": "Salish Matter and seven of her closest friends compete in 12 epic holiday challenges for a mountain of Christmas presents, hosted by her dad, Jordan. But there's a twist: a Christmas imposter is hiding among them, out to sabotage the games and swipe the gifts. Can they unwrap the culprit before it\u2019s too late?",
-      "releaseInfo": "2026",
-      "imdbRating": "7.8",
-      "background": "https://image.tmdb.org/t/p/w500/qDasTvECXJIDtfTG45s7caEKYGG.jpg"
-    },
-    {
       "id": "tt50963428",
       "type": "series",
       "name": "The Tupac Tapes with Angie Martinez",
@@ -129,6 +139,16 @@
       "releaseInfo": "2026",
       "imdbRating": "10.0",
       "background": "https://image.tmdb.org/t/p/w500/sCwts8VoLeFRJgTWFh7ByqGP05m.jpg"
+    },
+    {
+      "id": "tt50366235",
+      "type": "series",
+      "name": "Salish's 12 Games of Christmas",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50366235.jpg",
+      "description": "Salish Matter and seven of her closest friends compete in 12 epic holiday challenges for a mountain of Christmas presents, hosted by her dad, Jordan. But there's a twist: a Christmas imposter is hiding among them, out to sabotage the games and swipe the gifts. Can they unwrap the culprit before it\u2019s too late?",
+      "releaseInfo": "2026",
+      "imdbRating": "7.8",
+      "background": "https://image.tmdb.org/t/p/w500/qDasTvECXJIDtfTG45s7caEKYGG.jpg"
     },
     {
       "id": "tt52573030",
@@ -157,18 +177,8 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt40476444.jpg",
       "description": "Follows Garfield, the lasagna-loving orange cat, along with his owner Jon Arbuckle and Odie the dog, as they navigate daily life and various adventures.",
       "releaseInfo": "2026",
-      "imdbRating": "8.5",
+      "imdbRating": "8.8",
       "background": "https://image.tmdb.org/t/p/w500/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg"
-    },
-    {
-      "id": "tt26658447",
-      "type": "series",
-      "name": "The Story Untold",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt26658447.jpg",
-      "description": "A traumatized artifact restorer opens her heart to an undercover cop battling drug traffickers, whose ultimate sacrifice helps her overcome past wounds and embrace life courageously.",
-      "releaseInfo": "2026",
-      "imdbRating": "9.2",
-      "background": "https://image.tmdb.org/t/p/w500/vq4bNiDaWt4ikusrEBi4wWJwzFy.jpg"
     },
     {
       "id": "tt44082819",
@@ -179,6 +189,16 @@
       "releaseInfo": "2026",
       "imdbRating": "8.2",
       "background": "https://image.tmdb.org/t/p/w500/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg"
+    },
+    {
+      "id": "tt26658447",
+      "type": "series",
+      "name": "The Story Untold",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt26658447.jpg",
+      "description": "A traumatized artifact restorer opens her heart to an undercover cop battling drug traffickers, whose ultimate sacrifice helps her overcome past wounds and embrace life courageously.",
+      "releaseInfo": "2026",
+      "imdbRating": "9.2",
+      "background": "https://image.tmdb.org/t/p/w500/vq4bNiDaWt4ikusrEBi4wWJwzFy.jpg"
     },
     {
       "id": "tt39443954",
@@ -221,16 +241,6 @@
       "background": "https://image.tmdb.org/t/p/w500/vZ7UAWBmSxSaBtk8weABX0oqC01.jpg"
     },
     {
-      "id": "tt40939600",
-      "type": "series",
-      "name": "Crime and Punishment in America",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt40939600.jpg",
-      "description": "The story of criminal justice in America from the colonial era to today, and how Americans have wrestled with the problem of crime, the purpose of punishment and the meaning of justice for more than 250 years.",
-      "releaseInfo": "2026",
-      "imdbRating": "9.0",
-      "background": "https://image.tmdb.org/t/p/w500/acfpMRRWRgVrsyA2Rb2gxV3BDgQ.jpg"
-    },
-    {
       "id": "tt50614077",
       "type": "series",
       "name": "Lucy Worsley's Keys to the Castle",
@@ -249,6 +259,16 @@
       "releaseInfo": "2026",
       "imdbRating": "8.0",
       "background": "https://image.tmdb.org/t/p/w500/1y5QobUcGzCZuaEk4iAf06C8wXW.jpg"
+    },
+    {
+      "id": "tt40939600",
+      "type": "series",
+      "name": "Crime and Punishment in America",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt40939600.jpg",
+      "description": "The story of criminal justice in America from the colonial era to today, and how Americans have wrestled with the problem of crime, the purpose of punishment and the meaning of justice for more than 250 years.",
+      "releaseInfo": "2026",
+      "imdbRating": "9.0",
+      "background": "https://image.tmdb.org/t/p/w500/acfpMRRWRgVrsyA2Rb2gxV3BDgQ.jpg"
     }
   ],
   "cacheMaxAge": 3600
