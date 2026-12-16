@@ -71,16 +71,6 @@
       "background": "https://image.tmdb.org/t/p/w500/tczZnjpluajsheBCBdRNkk4akk2.jpg"
     },
     {
-      "id": "tt38336631",
-      "type": "series",
-      "name": "The Blue Road",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38336631.jpg",
-      "description": "Two detectives join forces when brutal murders and cryptic messages surface across borders \u2014 but the deadly truth lurks dangerously close.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.9",
-      "background": "https://image.tmdb.org/t/p/w500/cVbilrgtgKi7gN74KK4voyV7iDR.jpg"
-    },
-    {
       "id": "tt36951910",
       "type": "series",
       "name": "Always on Call",
@@ -91,14 +81,14 @@
       "background": "https://image.tmdb.org/t/p/w500/oQUJId55qF6YZ3bhPZ12WP1c5m4.jpg"
     },
     {
-      "id": "tt38681811",
+      "id": "tt38336631",
       "type": "series",
-      "name": "Toos: The Van der Valk Kidnapping",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38681811.jpg",
-      "description": "1982. When the matriarch of a Dutch hotel empire is kidnapped for ransom, her family launches a desperate effort to free her.",
+      "name": "The Blue Road",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38336631.jpg",
+      "description": "Two detectives join forces when brutal murders and cryptic messages surface across borders \u2014 but the deadly truth lurks dangerously close.",
       "releaseInfo": "2026",
-      "imdbRating": "7.4",
-      "background": "https://image.tmdb.org/t/p/w500/rewkMAsPWi7VzCKTWtadA0IidSY.jpg"
+      "imdbRating": "7.9",
+      "background": "https://image.tmdb.org/t/p/w500/cVbilrgtgKi7gN74KK4voyV7iDR.jpg"
     },
     {
       "id": "tt41559886",
@@ -109,6 +99,16 @@
       "releaseInfo": "2026",
       "imdbRating": "7.2",
       "background": "https://image.tmdb.org/t/p/w500/dEykwTpRHnjr8pmIznShs2YIBTC.jpg"
+    },
+    {
+      "id": "tt38681811",
+      "type": "series",
+      "name": "Toos: The Van der Valk Kidnapping",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38681811.jpg",
+      "description": "1982. When the matriarch of a Dutch hotel empire is kidnapped for ransom, her family launches a desperate effort to free her.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "background": "https://image.tmdb.org/t/p/w500/rewkMAsPWi7VzCKTWtadA0IidSY.jpg"
     },
     {
       "id": "tt43728785",
@@ -191,24 +191,14 @@
       "background": "https://image.tmdb.org/t/p/w500/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg"
     },
     {
-      "id": "tt26658447",
+      "id": "tt44230388",
       "type": "series",
-      "name": "The Story Untold",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt26658447.jpg",
-      "description": "A traumatized artifact restorer opens her heart to an undercover cop battling drug traffickers, whose ultimate sacrifice helps her overcome past wounds and embrace life courageously.",
+      "name": "Sunshine Girls",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt44230388.jpg",
+      "description": "A sudden move from NYC to California lands go-getter Olivia at Valley High, where influencer Riley and horse-loving Taylor shake up her freshman year.",
       "releaseInfo": "2026",
-      "imdbRating": "9.2",
-      "background": "https://image.tmdb.org/t/p/w500/vq4bNiDaWt4ikusrEBi4wWJwzFy.jpg"
-    },
-    {
-      "id": "tt39443954",
-      "type": "series",
-      "name": "The Grim Lover",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39443954.jpg",
-      "description": "Framed for murder following his partner's untimely death, a man finds an unlikely ally in the Grim Reaper, who looks eerily familiar to the man he lost.",
-      "releaseInfo": "2026",
-      "imdbRating": "10.0",
-      "background": "https://image.tmdb.org/t/p/w500/5ARBcafMlo1UKBRxuKpJxLbkIEb.jpg"
+      "imdbRating": "7.0",
+      "background": "https://image.tmdb.org/t/p/w500/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg"
     },
     {
       "id": "tt51314202",
@@ -219,6 +209,16 @@
       "releaseInfo": "2026",
       "imdbRating": "7.8",
       "background": "https://image.tmdb.org/t/p/w500/vhH8lY3BTCt8r4QhsfIZSmGIct2.jpg"
+    },
+    {
+      "id": "tt39443954",
+      "type": "series",
+      "name": "The Grim Lover",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39443954.jpg",
+      "description": "Framed for murder following his partner's untimely death, a man finds an unlikely ally in the Grim Reaper, who looks eerily familiar to the man he lost.",
+      "releaseInfo": "2026",
+      "imdbRating": "10.0",
+      "background": "https://image.tmdb.org/t/p/w500/5ARBcafMlo1UKBRxuKpJxLbkIEb.jpg"
     },
     {
       "id": "tt47596904",
@@ -251,16 +251,6 @@
       "background": "https://image.tmdb.org/t/p/w500/qYLNKdVT65MG2JGw6EFZxUBvu8t.jpg"
     },
     {
-      "id": "tt52456115",
-      "type": "series",
-      "name": "Picturelogue \uff5eEscape From Oogiri Labyrinth\uff5e",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52456115.jpg",
-      "description": "Contestants race to escape a mind-bending maze in 90 minutes, using their wit to caption photos and teaming up with partners for physical challenges.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "background": "https://image.tmdb.org/t/p/w500/1y5QobUcGzCZuaEk4iAf06C8wXW.jpg"
-    },
-    {
       "id": "tt40939600",
       "type": "series",
       "name": "Crime and Punishment in America",
@@ -269,6 +259,16 @@
       "releaseInfo": "2026",
       "imdbRating": "9.0",
       "background": "https://image.tmdb.org/t/p/w500/acfpMRRWRgVrsyA2Rb2gxV3BDgQ.jpg"
+    },
+    {
+      "id": "tt52456115",
+      "type": "series",
+      "name": "Picturelogue \uff5eEscape From Oogiri Labyrinth\uff5e",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52456115.jpg",
+      "description": "Contestants race to escape a mind-bending maze in 90 minutes, using their wit to caption photos and teaming up with partners for physical challenges.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "background": "https://image.tmdb.org/t/p/w500/1y5QobUcGzCZuaEk4iAf06C8wXW.jpg"
     }
   ],
   "cacheMaxAge": 3600

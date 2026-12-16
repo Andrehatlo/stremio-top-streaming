@@ -7,7 +7,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38973703.jpg",
       "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
       "releaseInfo": "2026",
-      "imdbRating": "8.0",
+      "imdbRating": "7.9",
       "background": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg"
     },
     {
@@ -51,16 +51,6 @@
       "background": "https://image.tmdb.org/t/p/w500/kdz0fHndmpFKb0iwJvauyPHRAh7.jpg"
     },
     {
-      "id": "tt39126701",
-      "type": "movie",
-      "name": "Holiday Ever After: A Disney World Wish Come True",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39126701.jpg",
-      "description": "After a bad blind date, Lindsey and Philip both end up at Walt Disney World Resort, where a Christmas wish takes them from never ever to ever after.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "background": "https://image.tmdb.org/t/p/w500/vqcyrYS72RVy4AVATbaiOvwR8G1.jpg"
-    },
-    {
       "id": "tt53142050",
       "type": "movie",
       "name": "Sing: Holiday Dance-Off",
@@ -71,13 +61,23 @@
       "background": "https://image.tmdb.org/t/p/w500/kDSK6gv47Z4WbZNqyZ5gSsM9lvb.jpg"
     },
     {
+      "id": "tt39126701",
+      "type": "movie",
+      "name": "Holiday Ever After: A Disney World Wish Come True",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39126701.jpg",
+      "description": "After a bad blind date, Lindsey and Philip both end up at Walt Disney World Resort, where a Christmas wish takes them from never ever to ever after.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "background": "https://image.tmdb.org/t/p/w500/vqcyrYS72RVy4AVATbaiOvwR8G1.jpg"
+    },
+    {
       "id": "tt50901529",
       "type": "movie",
       "name": "Fraggle Rock: A Holiday Gift",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50901529.jpg",
       "description": "It's the holiday season in Fraggle Rock, and Wembley can't wait to spread cheer as the Spirit Captain. But when the festive spirit starts fading, Wembley sets out to discover what truly makes the season special.",
       "releaseInfo": "2026",
-      "imdbRating": "7.1",
+      "imdbRating": "7.5",
       "background": "https://image.tmdb.org/t/p/w500/5u4JvPjA7Uv4ArGtVQ5XiOGBAoq.jpg"
     },
     {
@@ -111,16 +111,6 @@
       "background": "https://image.tmdb.org/t/p/w500/1EfhxWfgf5y1xEjzUcQYfpWLb0g.jpg"
     },
     {
-      "id": "tt43711668",
-      "type": "movie",
-      "name": "On the Fort Day of Christmas: A Bob's Burgers Holiday Short",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43711668.jpg",
-      "description": "A record-breaking Christmas snowstorm means one thing to the Belcher kids \u2014 a record-breaking Christmas snow fort.",
-      "releaseInfo": "2026",
-      "imdbRating": "9.0",
-      "background": "https://image.tmdb.org/t/p/w500/6BAqdf1uruwlLPm1uu2xkR608V4.jpg"
-    },
-    {
       "id": "tt50986427",
       "type": "movie",
       "name": "Marcos: Another World Is Possible",
@@ -129,6 +119,16 @@
       "releaseInfo": "2026",
       "imdbRating": "8.7",
       "background": "https://image.tmdb.org/t/p/w500/s0hU0nhbCKbTYZDDrhwzfbcrg1M.jpg"
+    },
+    {
+      "id": "tt43711668",
+      "type": "movie",
+      "name": "On the Fort Day of Christmas: A Bob's Burgers Holiday Short",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43711668.jpg",
+      "description": "A record-breaking Christmas snowstorm means one thing to the Belcher kids \u2014 a record-breaking Christmas snow fort.",
+      "releaseInfo": "2026",
+      "imdbRating": "9.0",
+      "background": "https://image.tmdb.org/t/p/w500/6BAqdf1uruwlLPm1uu2xkR608V4.jpg"
     },
     {
       "id": "tt43732472",
@@ -157,8 +157,18 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt42694116.jpg",
       "description": "In Ariana Grande's long-awaited return to the stage, she journeys through the collapse of her reality, a cosmic rebirth, a reconnection with her inner child, and the memories that shaped her. She transforms the Eternal Sunshine Tour into a cinematic celebration of healing, connection, and the music that has defined her life.",
       "releaseInfo": "2026",
-      "imdbRating": "8.5",
+      "imdbRating": "8.0",
       "background": "https://image.tmdb.org/t/p/w500/bAOTzlBHygp7pw2XyyT6rEtMe74.jpg"
+    },
+    {
+      "id": "tt17055444",
+      "type": "movie",
+      "name": "Hershey",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt17055444.jpg",
+      "description": "Based on the life of Milton Hershey, founder of the iconic Hershey chocolate company. Milton's grit and determination to conquer the world of candy-making propel him from bankruptcy to monumental success, and the love of his life, Kitty, helps him build a legacy sweeter than any candy bar. But when Kitty falls ill, Milton\u2019s wild optimism teeters on the edge of destruction, and she sparks an even bolder dream: to leave their fortune in the hands of America\u2019s children in need.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.9",
+      "background": "https://image.tmdb.org/t/p/w500/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg"
     },
     {
       "id": "tt52316149",
@@ -167,7 +177,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52316149.jpg",
       "description": "The documentary follows Ariana Grande during the 30 days before the opening of her sold-out tour, capturing the intense preparations as she and her team work to bring the ambitious production to life. Alongside the tour preparations, Ariana is completing her eighth studio album, offering an intimate glimpse into her creative process during an important chapter of her career.",
       "releaseInfo": "2026",
-      "imdbRating": "9.4",
+      "imdbRating": "8.0",
       "background": "https://image.tmdb.org/t/p/w500/1axfahrNnrMKjDRzhPFPFwPlorv.jpg"
     },
     {
