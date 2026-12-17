@@ -17,7 +17,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43613803.jpg",
       "description": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation \u2014 and unearths a deep-rooted conspiracy.",
       "releaseInfo": "2026",
-      "imdbRating": "8.4",
+      "imdbRating": "8.3",
       "background": "https://image.tmdb.org/t/p/w500/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg"
     },
     {
@@ -87,7 +87,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38336631.jpg",
       "description": "Two detectives join forces when brutal murders and cryptic messages surface across borders \u2014 but the deadly truth lurks dangerously close.",
       "releaseInfo": "2026",
-      "imdbRating": "7.9",
+      "imdbRating": "7.8",
       "background": "https://image.tmdb.org/t/p/w500/cVbilrgtgKi7gN74KK4voyV7iDR.jpg"
     },
     {
@@ -107,7 +107,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38681811.jpg",
       "description": "1982. When the matriarch of a Dutch hotel empire is kidnapped for ransom, her family launches a desperate effort to free her.",
       "releaseInfo": "2026",
-      "imdbRating": "7.4",
+      "imdbRating": "7.5",
       "background": "https://image.tmdb.org/t/p/w500/rewkMAsPWi7VzCKTWtadA0IidSY.jpg"
     },
     {
@@ -181,16 +181,6 @@
       "background": "https://image.tmdb.org/t/p/w500/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg"
     },
     {
-      "id": "tt44082819",
-      "type": "series",
-      "name": "Who the Hell Is Hamish?",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt44082819.jpg",
-      "description": "Inspired by an industrious fraudster, and the group of victims who eventually decided they had had enough of him, the charming and cultured Hamish sets his sights on Bec, a recently divorced single mother with three sons and access to a significant family trust. When Bec notices gaps in his story and some odd behaviour, what starts as private unease widens into something far larger: a pattern of deception spanning continents and suspected of leaving more than $70 million in its wake.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.2",
-      "background": "https://image.tmdb.org/t/p/w500/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg"
-    },
-    {
       "id": "tt44230388",
       "type": "series",
       "name": "Sunshine Girls",
@@ -199,6 +189,16 @@
       "releaseInfo": "2026",
       "imdbRating": "7.0",
       "background": "https://image.tmdb.org/t/p/w500/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg"
+    },
+    {
+      "id": "tt44082819",
+      "type": "series",
+      "name": "Who the Hell Is Hamish?",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt44082819.jpg",
+      "description": "Inspired by an industrious fraudster, and the group of victims who eventually decided they had had enough of him, the charming and cultured Hamish sets his sights on Bec, a recently divorced single mother with three sons and access to a significant family trust. When Bec notices gaps in his story and some odd behaviour, what starts as private unease widens into something far larger: a pattern of deception spanning continents and suspected of leaving more than $70 million in its wake.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2",
+      "background": "https://image.tmdb.org/t/p/w500/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg"
     },
     {
       "id": "tt51314202",
@@ -249,16 +249,6 @@
       "releaseInfo": "2026",
       "imdbRating": "7.0",
       "background": "https://image.tmdb.org/t/p/w500/qYLNKdVT65MG2JGw6EFZxUBvu8t.jpg"
-    },
-    {
-      "id": "tt40939600",
-      "type": "series",
-      "name": "Crime and Punishment in America",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt40939600.jpg",
-      "description": "The story of criminal justice in America from the colonial era to today, and how Americans have wrestled with the problem of crime, the purpose of punishment and the meaning of justice for more than 250 years.",
-      "releaseInfo": "2026",
-      "imdbRating": "9.0",
-      "background": "https://image.tmdb.org/t/p/w500/acfpMRRWRgVrsyA2Rb2gxV3BDgQ.jpg"
     },
     {
       "id": "tt52456115",

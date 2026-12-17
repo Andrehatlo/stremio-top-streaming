@@ -51,6 +51,16 @@
       "background": "https://image.tmdb.org/t/p/w500/kdz0fHndmpFKb0iwJvauyPHRAh7.jpg"
     },
     {
+      "id": "tt45862036",
+      "type": "movie",
+      "name": "Another Disaster Holiday",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt45862036.jpg",
+      "description": "When his ex's new beau wins over his kids, jinxed dad Joseph hatches a chaotic plan to crash their vacation using his wife's babymoon as perfect cover.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "background": "https://image.tmdb.org/t/p/w500/bEXZjPJn5jhxBbAAqkmm12gVVhj.jpg"
+    },
+    {
       "id": "tt53142050",
       "type": "movie",
       "name": "Sing: Holiday Dance-Off",
@@ -81,16 +91,6 @@
       "background": "https://image.tmdb.org/t/p/w500/5u4JvPjA7Uv4ArGtVQ5XiOGBAoq.jpg"
     },
     {
-      "id": "tt43589736",
-      "type": "movie",
-      "name": "Mickey's Home Alone",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43589736.jpg",
-      "description": "Looking forward to spending Christmas at home, Mickey's plans take a turn when Minnie surprises him and the gang with tickets to spend Christmas at a world-famous Ice Palace. In the morning rush to make it out the door, Mickey and Pluto are left behind and home alone. They find themselves protecting their home from two feisty villains, a raccoon and a weasel, who are after their Christmas dinner, while Minnie and the gang desperately try to make their way back home.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.4",
-      "background": "https://image.tmdb.org/t/p/w500/tqep7mO0VRatflWDmYLTh8iYawy.jpg"
-    },
-    {
       "id": "tt43677787",
       "type": "movie",
       "name": "Family Guy The Peter Clause",
@@ -99,6 +99,16 @@
       "releaseInfo": "2026",
       "imdbRating": "7.7",
       "background": "https://image.tmdb.org/t/p/w500/rlpYUS3wS75R05z3Mf1J6h3RJR1.jpg"
+    },
+    {
+      "id": "tt43589736",
+      "type": "movie",
+      "name": "Mickey's Home Alone",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43589736.jpg",
+      "description": "Looking forward to spending Christmas at home, Mickey's plans take a turn when Minnie surprises him and the gang with tickets to spend Christmas at a world-famous Ice Palace. In the morning rush to make it out the door, Mickey and Pluto are left behind and home alone. They find themselves protecting their home from two feisty villains, a raccoon and a weasel, who are after their Christmas dinner, while Minnie and the gang desperately try to make their way back home.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "background": "https://image.tmdb.org/t/p/w500/tqep7mO0VRatflWDmYLTh8iYawy.jpg"
     },
     {
       "id": "tt50307351",
@@ -137,7 +147,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43732472.jpg",
       "description": "Surrounded by his closest friends, family and pets, J\u00e3o prepares for his return to the stage after a long break and the loss of his father.",
       "releaseInfo": "2026",
-      "imdbRating": "10.0",
+      "imdbRating": "8.8",
       "background": "https://image.tmdb.org/t/p/w500/zlFKybFTTuQJVHClDfvX4BLbypi.jpg"
     },
     {
@@ -151,14 +161,14 @@
       "background": "https://image.tmdb.org/t/p/w500/aqm45GsPV9G2tKJJivOaNOPYxIi.jpg"
     },
     {
-      "id": "tt42694116",
+      "id": "tt39385923",
       "type": "movie",
-      "name": "the eternal sunshine tour",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt42694116.jpg",
-      "description": "In Ariana Grande's long-awaited return to the stage, she journeys through the collapse of her reality, a cosmic rebirth, a reconnection with her inner child, and the memories that shaped her. She transforms the Eternal Sunshine Tour into a cinematic celebration of healing, connection, and the music that has defined her life.",
+      "name": "The Champs",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39385923.jpg",
+      "description": "A stubborn and hotheaded minor league basketball coach is forced to train a Special Olympics team when he is sentenced to community service.",
       "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "background": "https://image.tmdb.org/t/p/w500/bAOTzlBHygp7pw2XyyT6rEtMe74.jpg"
+      "imdbRating": "7.5",
+      "background": "https://image.tmdb.org/t/p/w500/dD3xCuVLUOTF1vy1PvZK3AsgZIX.jpg"
     },
     {
       "id": "tt17055444",
@@ -167,8 +177,18 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt17055444.jpg",
       "description": "Based on the life of Milton Hershey, founder of the iconic Hershey chocolate company. Milton's grit and determination to conquer the world of candy-making propel him from bankruptcy to monumental success, and the love of his life, Kitty, helps him build a legacy sweeter than any candy bar. But when Kitty falls ill, Milton\u2019s wild optimism teeters on the edge of destruction, and she sparks an even bolder dream: to leave their fortune in the hands of America\u2019s children in need.",
       "releaseInfo": "2026",
-      "imdbRating": "8.9",
+      "imdbRating": "8.8",
       "background": "https://image.tmdb.org/t/p/w500/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg"
+    },
+    {
+      "id": "tt42694116",
+      "type": "movie",
+      "name": "the eternal sunshine tour",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt42694116.jpg",
+      "description": "In Ariana Grande's long-awaited return to the stage, she journeys through the collapse of her reality, a cosmic rebirth, a reconnection with her inner child, and the memories that shaped her. She transforms the Eternal Sunshine Tour into a cinematic celebration of healing, connection, and the music that has defined her life.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "background": "https://image.tmdb.org/t/p/w500/bAOTzlBHygp7pw2XyyT6rEtMe74.jpg"
     },
     {
       "id": "tt52316149",
@@ -191,6 +211,16 @@
       "background": "https://image.tmdb.org/t/p/w500/x0aKCcBg68QE7iPIarMT6916zel.jpg"
     },
     {
+      "id": "tt52219324",
+      "type": "movie",
+      "name": "Jagun Jagun 2 (War of Warriors)",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52219324.jpg",
+      "description": "In the aftermath of Ogundiji's death, the fragile balance of power begins to collapse. Long-standing rivalries resurface, rival factions seize the opportunity to advance their ambitions, and alliances once thought unbreakable are pushed to their limits. While some seek to resurrect the fallen warrior, believing his return could restore order, others are determined to ensure he remains gone, fearing the destruction his return could unleash. As revenge, loyalty, and ambition collide, warriors are forced to choose where they stand in a conflict that threatens to reshape their world. With old enemies emerging and new battles taking shape, the struggle for power becomes a fight for survival, and the war is far from over.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "background": "https://image.tmdb.org/t/p/w500/6UFLqNmlHZMYeYWq3dyGEBbJIUf.jpg"
+    },
+    {
       "id": "tt49997479",
       "type": "movie",
       "name": "NBC100: The Live Celebration",
@@ -199,6 +229,16 @@
       "releaseInfo": "2026",
       "imdbRating": "8.0",
       "background": "https://image.tmdb.org/t/p/w500/21c1eKzfZxtx5Q5Lp8M2L4fR9U8.jpg"
+    },
+    {
+      "id": "tt50289081",
+      "type": "movie",
+      "name": "True to the Game: Quadir's Redemption",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50289081.jpg",
+      "description": "Gena and Quadir continue to establish their life together amid Quadir's complicated ties to the drug world. Questions surrounding Gena's baby threaten to permanently change their relationship.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "background": "https://image.tmdb.org/t/p/w500/fKJcYjSWRZUgPhkgO5Tx5qwKJr2.jpg"
     },
     {
       "id": "tt8710116",
