@@ -1,6 +1,16 @@
 {
   "metas": [
     {
+      "id": "tt47723123",
+      "type": "series",
+      "name": "Eshref Tek",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt47723123.jpg",
+      "description": "Fleeing a bloody incident in Cyprus with his friend Kadir, E\u015fref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, R\u00fcya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, E\u015fref enters a major war against Istanbul's dark underworld.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.7",
+      "background": "https://image.tmdb.org/t/p/w500/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg"
+    },
+    {
       "id": "tt35685457",
       "type": "series",
       "name": "Tantara",
@@ -31,16 +41,6 @@
       "background": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg"
     },
     {
-      "id": "tt38681839",
-      "type": "series",
-      "name": "The Riot",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38681839.jpg",
-      "description": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.5",
-      "background": "https://image.tmdb.org/t/p/w500/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg"
-    },
-    {
       "id": "tt47963072",
       "type": "series",
       "name": "Gift",
@@ -49,6 +49,16 @@
       "releaseInfo": "2026",
       "imdbRating": "7.0",
       "background": "https://image.tmdb.org/t/p/w500/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg"
+    },
+    {
+      "id": "tt38681839",
+      "type": "series",
+      "name": "The Riot",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38681839.jpg",
+      "description": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "background": "https://image.tmdb.org/t/p/w500/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg"
     },
     {
       "id": "tt28756872",
@@ -61,6 +71,16 @@
       "background": "https://image.tmdb.org/t/p/w500/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg"
     },
     {
+      "id": "tt44230388",
+      "type": "series",
+      "name": "Sunshine Girls",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt44230388.jpg",
+      "description": "A sudden move from NYC to California lands go-getter Olivia at Valley High, where influencer Riley and horse-loving Taylor shake up her freshman year.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "background": "https://image.tmdb.org/t/p/w500/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg"
+    },
+    {
       "id": "tt39444596",
       "type": "series",
       "name": "The December Breeze",
@@ -71,16 +91,6 @@
       "background": "https://image.tmdb.org/t/p/w500/tczZnjpluajsheBCBdRNkk4akk2.jpg"
     },
     {
-      "id": "tt36951910",
-      "type": "series",
-      "name": "Always on Call",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt36951910.jpg",
-      "description": "A devoted team of medical professionals navigate personal struggles, political pressure and a risky new hire at an overwhelmed emergency room in Oslo.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.6",
-      "background": "https://image.tmdb.org/t/p/w500/oQUJId55qF6YZ3bhPZ12WP1c5m4.jpg"
-    },
-    {
       "id": "tt38336631",
       "type": "series",
       "name": "The Blue Road",
@@ -89,6 +99,16 @@
       "releaseInfo": "2026",
       "imdbRating": "7.8",
       "background": "https://image.tmdb.org/t/p/w500/cVbilrgtgKi7gN74KK4voyV7iDR.jpg"
+    },
+    {
+      "id": "tt36951910",
+      "type": "series",
+      "name": "Always on Call",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt36951910.jpg",
+      "description": "A devoted team of medical professionals navigate personal struggles, political pressure and a risky new hire at an overwhelmed emergency room in Oslo.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "background": "https://image.tmdb.org/t/p/w500/oQUJId55qF6YZ3bhPZ12WP1c5m4.jpg"
     },
     {
       "id": "tt41559886",
@@ -107,18 +127,8 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38681811.jpg",
       "description": "1982. When the matriarch of a Dutch hotel empire is kidnapped for ransom, her family launches a desperate effort to free her.",
       "releaseInfo": "2026",
-      "imdbRating": "7.5",
+      "imdbRating": "7.7",
       "background": "https://image.tmdb.org/t/p/w500/rewkMAsPWi7VzCKTWtadA0IidSY.jpg"
-    },
-    {
-      "id": "tt43728785",
-      "type": "series",
-      "name": "Collect & Praise",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43728785.jpg",
-      "description": "Faith comes second to fortune as a money-hungry pastor and his unpredictable deacon scheme their way through scandal, chaos and controversy.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "background": "https://image.tmdb.org/t/p/w500/sv6XxYblK99shoVkPI3uMa3bA4.jpg"
     },
     {
       "id": "tt53139752",
@@ -131,24 +141,24 @@
       "background": "https://image.tmdb.org/t/p/w500/z2xdFVVu1ispNt1xGpCOBA7Il04.jpg"
     },
     {
-      "id": "tt50963428",
+      "id": "tt43728785",
+      "type": "series",
+      "name": "Collect & Praise",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43728785.jpg",
+      "description": "Faith comes second to fortune as a money-hungry pastor and his unpredictable deacon scheme their way through scandal, chaos and controversy.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "background": "https://image.tmdb.org/t/p/w500/sv6XxYblK99shoVkPI3uMa3bA4.jpg"
+    },
+    {
+      "id": "tt53366933",
       "type": "series",
       "name": "The Tupac Tapes with Angie Martinez",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50963428.jpg",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt53366933.jpg",
       "description": "For 30 years, Angie Martinez kept an unreleased Tupac Shakur interview she recorded months before his death. Now she's finally sharing it with the world.",
       "releaseInfo": "2026",
       "imdbRating": "10.0",
       "background": "https://image.tmdb.org/t/p/w500/sCwts8VoLeFRJgTWFh7ByqGP05m.jpg"
-    },
-    {
-      "id": "tt50366235",
-      "type": "series",
-      "name": "Salish's 12 Games of Christmas",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50366235.jpg",
-      "description": "Salish Matter and seven of her closest friends compete in 12 epic holiday challenges for a mountain of Christmas presents, hosted by her dad, Jordan. But there's a twist: a Christmas imposter is hiding among them, out to sabotage the games and swipe the gifts. Can they unwrap the culprit before it\u2019s too late?",
-      "releaseInfo": "2026",
-      "imdbRating": "7.8",
-      "background": "https://image.tmdb.org/t/p/w500/qDasTvECXJIDtfTG45s7caEKYGG.jpg"
     },
     {
       "id": "tt52573030",
@@ -159,6 +169,16 @@
       "releaseInfo": "2026",
       "imdbRating": "7.0",
       "background": "https://image.tmdb.org/t/p/w500/i3lBw0349jo5TDkYnbJjSG1HW6e.jpg"
+    },
+    {
+      "id": "tt50366235",
+      "type": "series",
+      "name": "Salish's 12 Games of Christmas",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50366235.jpg",
+      "description": "Salish Matter and seven of her closest friends compete in 12 epic holiday challenges for a mountain of Christmas presents, hosted by her dad, Jordan. But there's a twist: a Christmas imposter is hiding among them, out to sabotage the games and swipe the gifts. Can they unwrap the culprit before it\u2019s too late?",
+      "releaseInfo": "2026",
+      "imdbRating": "7.8",
+      "background": "https://image.tmdb.org/t/p/w500/qDasTvECXJIDtfTG45s7caEKYGG.jpg"
     },
     {
       "id": "tt39741417",
@@ -179,16 +199,6 @@
       "releaseInfo": "2026",
       "imdbRating": "8.8",
       "background": "https://image.tmdb.org/t/p/w500/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg"
-    },
-    {
-      "id": "tt44230388",
-      "type": "series",
-      "name": "Sunshine Girls",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt44230388.jpg",
-      "description": "A sudden move from NYC to California lands go-getter Olivia at Valley High, where influencer Riley and horse-loving Taylor shake up her freshman year.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0",
-      "background": "https://image.tmdb.org/t/p/w500/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg"
     },
     {
       "id": "tt44082819",
@@ -241,16 +251,6 @@
       "background": "https://image.tmdb.org/t/p/w500/vZ7UAWBmSxSaBtk8weABX0oqC01.jpg"
     },
     {
-      "id": "tt50614077",
-      "type": "series",
-      "name": "Lucy Worsley's Keys to the Castle",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50614077.jpg",
-      "description": "From Blenheim to Versaille, Lucy opens up hidden rooms, sealed archives and private spaces, to uncover the untold stories of incredible palaces and the people who lived there.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0",
-      "background": "https://image.tmdb.org/t/p/w500/qYLNKdVT65MG2JGw6EFZxUBvu8t.jpg"
-    },
-    {
       "id": "tt52456115",
       "type": "series",
       "name": "Picturelogue \uff5eEscape From Oogiri Labyrinth\uff5e",
@@ -259,6 +259,16 @@
       "releaseInfo": "2026",
       "imdbRating": "8.0",
       "background": "https://image.tmdb.org/t/p/w500/1y5QobUcGzCZuaEk4iAf06C8wXW.jpg"
+    },
+    {
+      "id": "tt50614077",
+      "type": "series",
+      "name": "Lucy Worsley's Keys to the Castle",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50614077.jpg",
+      "description": "From Blenheim to Versaille, Lucy opens up hidden rooms, sealed archives and private spaces, to uncover the untold stories of incredible palaces and the people who lived there.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "background": "https://image.tmdb.org/t/p/w500/qYLNKdVT65MG2JGw6EFZxUBvu8t.jpg"
     }
   ],
   "cacheMaxAge": 3600

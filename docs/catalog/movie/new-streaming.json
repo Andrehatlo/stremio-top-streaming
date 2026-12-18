@@ -21,6 +21,26 @@
       "background": "https://image.tmdb.org/t/p/w500/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg"
     },
     {
+      "id": "tt38884617",
+      "type": "movie",
+      "name": "Give Me Some Sugah",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38884617.jpg",
+      "description": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "background": "https://image.tmdb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg"
+    },
+    {
+      "id": "tt39385923",
+      "type": "movie",
+      "name": "The Champs",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39385923.jpg",
+      "description": "A stubborn and hotheaded minor league basketball coach is forced to train a Special Olympics team when he is sentenced to community service.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "background": "https://image.tmdb.org/t/p/w500/dD3xCuVLUOTF1vy1PvZK3AsgZIX.jpg"
+    },
+    {
       "id": "tt32213169",
       "type": "movie",
       "name": "Way of the Warrior Kid",
@@ -67,8 +87,8 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt53142050.jpg",
       "description": "Teenage Buster Moon directs a spectacular high school holiday concert, then works tirelessly to take the girl of his dreams and the star of his show to an exclusive dance-off. But an evening he imagined as a perfect first date turns into a painful public humiliation.",
       "releaseInfo": "2026",
-      "imdbRating": "7.6",
-      "background": "https://image.tmdb.org/t/p/w500/kDSK6gv47Z4WbZNqyZ5gSsM9lvb.jpg"
+      "imdbRating": "7.8",
+      "background": "https://image.tmdb.org/t/p/w500/xGGzqJosYVNP9wNwaz5j4J61OPc.jpg"
     },
     {
       "id": "tt39126701",
@@ -77,7 +97,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39126701.jpg",
       "description": "After a bad blind date, Lindsey and Philip both end up at Walt Disney World Resort, where a Christmas wish takes them from never ever to ever after.",
       "releaseInfo": "2026",
-      "imdbRating": "7.4",
+      "imdbRating": "7.3",
       "background": "https://image.tmdb.org/t/p/w500/vqcyrYS72RVy4AVATbaiOvwR8G1.jpg"
     },
     {
@@ -121,16 +141,6 @@
       "background": "https://image.tmdb.org/t/p/w500/1EfhxWfgf5y1xEjzUcQYfpWLb0g.jpg"
     },
     {
-      "id": "tt50986427",
-      "type": "movie",
-      "name": "Marcos: Another World Is Possible",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50986427.jpg",
-      "description": "For centuries, Indigenous peoples were sidelined. When the Zapatistas rose up for justice and democracy, they stunned the world and changed Mexico.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.7",
-      "background": "https://image.tmdb.org/t/p/w500/s0hU0nhbCKbTYZDDrhwzfbcrg1M.jpg"
-    },
-    {
       "id": "tt43711668",
       "type": "movie",
       "name": "On the Fort Day of Christmas: A Bob's Burgers Holiday Short",
@@ -139,6 +149,16 @@
       "releaseInfo": "2026",
       "imdbRating": "9.0",
       "background": "https://image.tmdb.org/t/p/w500/6BAqdf1uruwlLPm1uu2xkR608V4.jpg"
+    },
+    {
+      "id": "tt50986427",
+      "type": "movie",
+      "name": "Marcos: Another World Is Possible",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50986427.jpg",
+      "description": "For centuries, Indigenous peoples were sidelined. When the Zapatistas rose up for justice and democracy, they stunned the world and changed Mexico.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.7",
+      "background": "https://image.tmdb.org/t/p/w500/s0hU0nhbCKbTYZDDrhwzfbcrg1M.jpg"
     },
     {
       "id": "tt43732472",
@@ -159,16 +179,6 @@
       "releaseInfo": "2026",
       "imdbRating": "8.1",
       "background": "https://image.tmdb.org/t/p/w500/aqm45GsPV9G2tKJJivOaNOPYxIi.jpg"
-    },
-    {
-      "id": "tt39385923",
-      "type": "movie",
-      "name": "The Champs",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39385923.jpg",
-      "description": "A stubborn and hotheaded minor league basketball coach is forced to train a Special Olympics team when he is sentenced to community service.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.5",
-      "background": "https://image.tmdb.org/t/p/w500/dD3xCuVLUOTF1vy1PvZK3AsgZIX.jpg"
     },
     {
       "id": "tt17055444",
@@ -221,6 +231,16 @@
       "background": "https://image.tmdb.org/t/p/w500/6UFLqNmlHZMYeYWq3dyGEBbJIUf.jpg"
     },
     {
+      "id": "tt50289081",
+      "type": "movie",
+      "name": "True to the Game: Quadir's Redemption",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50289081.jpg",
+      "description": "Gena and Quadir continue to establish their life together amid Quadir's complicated ties to the drug world. Questions surrounding Gena's baby threaten to permanently change their relationship.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2",
+      "background": "https://image.tmdb.org/t/p/w500/fKJcYjSWRZUgPhkgO5Tx5qwKJr2.jpg"
+    },
+    {
       "id": "tt49997479",
       "type": "movie",
       "name": "NBC100: The Live Celebration",
@@ -229,16 +249,6 @@
       "releaseInfo": "2026",
       "imdbRating": "8.0",
       "background": "https://image.tmdb.org/t/p/w500/21c1eKzfZxtx5Q5Lp8M2L4fR9U8.jpg"
-    },
-    {
-      "id": "tt50289081",
-      "type": "movie",
-      "name": "True to the Game: Quadir's Redemption",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50289081.jpg",
-      "description": "Gena and Quadir continue to establish their life together amid Quadir's complicated ties to the drug world. Questions surrounding Gena's baby threaten to permanently change their relationship.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "background": "https://image.tmdb.org/t/p/w500/fKJcYjSWRZUgPhkgO5Tx5qwKJr2.jpg"
     },
     {
       "id": "tt8710116",
@@ -259,16 +269,6 @@
       "releaseInfo": "2026",
       "imdbRating": "9.0",
       "background": "https://image.tmdb.org/t/p/w500/wdcyncF2A9GZZXQ3wv4RVt7ZmaC.jpg"
-    },
-    {
-      "id": "tt40887169",
-      "type": "movie",
-      "name": "Jupiter: A Dreamy Summers Christmas",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt40887169.jpg",
-      "description": "When her carefully ordered holiday routine is disrupted by her free-spirited sister's sudden return and wedding plans, a guarded woman must navigate tangled emotions, family chaos, and unexpected connection in the lead-up to Christmas Eve.",
-      "releaseInfo": "2026",
-      "imdbRating": "10.0",
-      "background": "https://image.tmdb.org/t/p/w500/5kjurRm0vnuuNSS89wcmayxEbXr.jpg"
     },
     {
       "id": "tt51875522",
