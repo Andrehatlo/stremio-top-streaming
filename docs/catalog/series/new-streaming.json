@@ -37,7 +37,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt31614143.jpg",
       "description": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder \u2014 while a flawed investigation unravels amid conflict and media frenzy.",
       "releaseInfo": "2026",
-      "imdbRating": "7.2",
+      "imdbRating": "7.3",
       "background": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg"
     },
     {
@@ -71,16 +71,6 @@
       "background": "https://image.tmdb.org/t/p/w500/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg"
     },
     {
-      "id": "tt44230388",
-      "type": "series",
-      "name": "Sunshine Girls",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt44230388.jpg",
-      "description": "A sudden move from NYC to California lands go-getter Olivia at Valley High, where influencer Riley and horse-loving Taylor shake up her freshman year.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0",
-      "background": "https://image.tmdb.org/t/p/w500/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg"
-    },
-    {
       "id": "tt39444596",
       "type": "series",
       "name": "The December Breeze",
@@ -89,6 +79,16 @@
       "releaseInfo": "2026",
       "imdbRating": "9.0",
       "background": "https://image.tmdb.org/t/p/w500/tczZnjpluajsheBCBdRNkk4akk2.jpg"
+    },
+    {
+      "id": "tt44230388",
+      "type": "series",
+      "name": "Sunshine Girls",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt44230388.jpg",
+      "description": "A sudden move from NYC to California lands go-getter Olivia at Valley High, where influencer Riley and horse-loving Taylor shake up her freshman year.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "background": "https://image.tmdb.org/t/p/w500/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg"
     },
     {
       "id": "tt38336631",
@@ -109,16 +109,6 @@
       "releaseInfo": "2026",
       "imdbRating": "7.6",
       "background": "https://image.tmdb.org/t/p/w500/oQUJId55qF6YZ3bhPZ12WP1c5m4.jpg"
-    },
-    {
-      "id": "tt41559886",
-      "type": "series",
-      "name": "Gordon",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt41559886.jpg",
-      "description": "An\u00edbal Gordon rises from a small-time thief to a convicted murderer in Argentina during the '70s.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.2",
-      "background": "https://image.tmdb.org/t/p/w500/dEykwTpRHnjr8pmIznShs2YIBTC.jpg"
     },
     {
       "id": "tt38681811",
@@ -161,16 +151,6 @@
       "background": "https://image.tmdb.org/t/p/w500/sCwts8VoLeFRJgTWFh7ByqGP05m.jpg"
     },
     {
-      "id": "tt52573030",
-      "type": "series",
-      "name": "The Art of Deception",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52573030.jpg",
-      "description": "The series tells the extraordinary story of Joanna Segelstr\u00f6m, a key figure in one of the biggest art market scandals. The influential art dealer is accused of orchestrating one of Europe\u2019s most extensive art-related Ponzi schemes and causing massive financial losses for hundreds of people.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0",
-      "background": "https://image.tmdb.org/t/p/w500/i3lBw0349jo5TDkYnbJjSG1HW6e.jpg"
-    },
-    {
       "id": "tt50366235",
       "type": "series",
       "name": "Salish's 12 Games of Christmas",
@@ -191,13 +171,33 @@
       "background": "https://image.tmdb.org/t/p/w500/zYUsYASG6gLiSnddKEj2fNRS4R3.jpg"
     },
     {
+      "id": "tt52573030",
+      "type": "series",
+      "name": "The Art of Deception",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52573030.jpg",
+      "description": "The series tells the extraordinary story of Joanna Segelstr\u00f6m, a key figure in one of the biggest art market scandals. The influential art dealer is accused of orchestrating one of Europe\u2019s most extensive art-related Ponzi schemes and causing massive financial losses for hundreds of people.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "background": "https://image.tmdb.org/t/p/w500/i3lBw0349jo5TDkYnbJjSG1HW6e.jpg"
+    },
+    {
+      "id": "tt36881756",
+      "type": "series",
+      "name": "ted: the animated series",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt36881756.jpg",
+      "description": "Now with families of their own, lovable stoners John and Ted continue enabling each other's bad ideas about marriage, parenting and adulthood.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "background": "https://image.tmdb.org/t/p/w500/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg"
+    },
+    {
       "id": "tt40476444",
       "type": "series",
       "name": "Garfield",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt40476444.jpg",
       "description": "Follows Garfield, the lasagna-loving orange cat, along with his owner Jon Arbuckle and Odie the dog, as they navigate daily life and various adventures.",
       "releaseInfo": "2026",
-      "imdbRating": "8.8",
+      "imdbRating": "8.7",
       "background": "https://image.tmdb.org/t/p/w500/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg"
     },
     {
@@ -207,18 +207,8 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt44082819.jpg",
       "description": "Inspired by an industrious fraudster, and the group of victims who eventually decided they had had enough of him, the charming and cultured Hamish sets his sights on Bec, a recently divorced single mother with three sons and access to a significant family trust. When Bec notices gaps in his story and some odd behaviour, what starts as private unease widens into something far larger: a pattern of deception spanning continents and suspected of leaving more than $70 million in its wake.",
       "releaseInfo": "2026",
-      "imdbRating": "8.2",
+      "imdbRating": "7.9",
       "background": "https://image.tmdb.org/t/p/w500/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg"
-    },
-    {
-      "id": "tt51314202",
-      "type": "series",
-      "name": "HONEY TRAP",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt51314202.jpg",
-      "description": "A group of friends simultaneously stage romantic 'honey traps' on people close to them while hidden cameras roll. In the studio, a panel of comedians reacts as the separate pranks collide.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.8",
-      "background": "https://image.tmdb.org/t/p/w500/vhH8lY3BTCt8r4QhsfIZSmGIct2.jpg"
     },
     {
       "id": "tt39443954",
@@ -231,6 +221,16 @@
       "background": "https://image.tmdb.org/t/p/w500/5ARBcafMlo1UKBRxuKpJxLbkIEb.jpg"
     },
     {
+      "id": "tt51314202",
+      "type": "series",
+      "name": "HONEY TRAP",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt51314202.jpg",
+      "description": "A group of friends simultaneously stage romantic 'honey traps' on people close to them while hidden cameras roll. In the studio, a panel of comedians reacts as the separate pranks collide.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.8",
+      "background": "https://image.tmdb.org/t/p/w500/vhH8lY3BTCt8r4QhsfIZSmGIct2.jpg"
+    },
+    {
       "id": "tt47596904",
       "type": "series",
       "name": "Quiz from God",
@@ -239,16 +239,6 @@
       "releaseInfo": "2026",
       "imdbRating": "7.0",
       "background": "https://image.tmdb.org/t/p/w500/2AOFnbXFzqOFhf9Hi8WPSEeRgym.jpg"
-    },
-    {
-      "id": "tt49909449",
-      "type": "series",
-      "name": "Small Town Trouble: Texas",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt49909449.jpg",
-      "description": "Set in Boerne, Texas, the series follows a charming yet unconventional group of mothers and social insiders and their husbands as conservative small-town values collide with forbidden attraction, messy friendships, and shocking secrets. Here, perception is everything, temptation is everywhere, and the truth is never as buttoned-up as it looks.",
-      "releaseInfo": "2026",
-      "imdbRating": "9.0",
-      "background": "https://image.tmdb.org/t/p/w500/vZ7UAWBmSxSaBtk8weABX0oqC01.jpg"
     },
     {
       "id": "tt52456115",
