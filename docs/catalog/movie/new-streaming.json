@@ -27,18 +27,18 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38884617.jpg",
       "description": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
       "releaseInfo": "2026",
-      "imdbRating": "7.7",
+      "imdbRating": "7.8",
       "background": "https://image.tmdb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg"
     },
     {
-      "id": "tt51325377",
+      "id": "tt39385923",
       "type": "movie",
-      "name": "Gary Gulman: Grandiloquent",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt51325377.jpg",
-      "description": "In his third HBO comedy special, Gary Gulman explores why he feels most comfortable in a room with thousands of strangers laughing at him.",
+      "name": "The Champs",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39385923.jpg",
+      "description": "A stubborn and hotheaded minor league basketball coach is forced to train a Special Olympics team when he is sentenced to community service.",
       "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "background": "https://image.tmdb.org/t/p/w500/4TWZGrwEQJggoeIPMOpBG70TniD.jpg"
+      "imdbRating": "7.0",
+      "background": "https://image.tmdb.org/t/p/w500/dD3xCuVLUOTF1vy1PvZK3AsgZIX.jpg"
     },
     {
       "id": "tt32213169",
@@ -51,16 +51,6 @@
       "background": "https://image.tmdb.org/t/p/w500/atI81xXKNVah7PJFBo3aXqQKtnG.jpg"
     },
     {
-      "id": "tt51000136",
-      "type": "movie",
-      "name": "The Chosen: The Three Kings",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt51000136.jpg",
-      "description": "An impossible bright light over the tiny town of Bethlehem astonishes even distant lands. But for three kings, it fulfills a prophecy signaling the birth of a new ruler. Terrified of regime change or even death, they set out on a high-stakes journey to pay tribute to the newborn king. But when they arrive, their shocking discovery changes their lives, and the entire world, forever.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.1",
-      "background": "https://image.tmdb.org/t/p/w500/b8IsqOqVdN5PpaiyCL3cQuxNgaf.jpg"
-    },
-    {
       "id": "tt45862036",
       "type": "movie",
       "name": "Another Disaster Holiday",
@@ -68,7 +58,27 @@
       "description": "When his ex's new beau wins over his kids, jinxed dad Joseph hatches a chaotic plan to crash their vacation using his wife's babymoon as perfect cover.",
       "releaseInfo": "2026",
       "imdbRating": "7.7",
-      "background": "https://image.tmdb.org/t/p/w500/bEXZjPJn5jhxBbAAqkmm12gVVhj.jpg"
+      "background": "https://image.tmdb.org/t/p/w500/y0kQOCIydocmtlJTNns83zEKPjv.jpg"
+    },
+    {
+      "id": "tt51325377",
+      "type": "movie",
+      "name": "Gary Gulman: Grandiloquent",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt51325377.jpg",
+      "description": "In his third HBO comedy special, Gary Gulman explores why he feels most comfortable in a room with thousands of strangers laughing at him.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "background": "https://image.tmdb.org/t/p/w500/4TWZGrwEQJggoeIPMOpBG70TniD.jpg"
+    },
+    {
+      "id": "tt53142050",
+      "type": "movie",
+      "name": "Sing: Holiday Dance-Off",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt53142050.jpg",
+      "description": "Teenage Buster Moon directs a spectacular high school holiday concert, then works tirelessly to take the girl of his dreams and the star of his show to an exclusive dance-off. But an evening he imagined as a perfect first date turns into a painful public humiliation.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7",
+      "background": "https://image.tmdb.org/t/p/w500/xGGzqJosYVNP9wNwaz5j4J61OPc.jpg"
     },
     {
       "id": "tt39370903",
@@ -81,23 +91,13 @@
       "background": "https://image.tmdb.org/t/p/w500/pyfRUmKa0m74Te86Cem5tJk1GM6.jpg"
     },
     {
-      "id": "tt53142050",
-      "type": "movie",
-      "name": "Sing: Holiday Dance-Off",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt53142050.jpg",
-      "description": "Teenage Buster Moon directs a spectacular high school holiday concert, then works tirelessly to take the girl of his dreams and the star of his show to an exclusive dance-off. But an evening he imagined as a perfect first date turns into a painful public humiliation.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.8",
-      "background": "https://image.tmdb.org/t/p/w500/xGGzqJosYVNP9wNwaz5j4J61OPc.jpg"
-    },
-    {
       "id": "tt39126701",
       "type": "movie",
       "name": "Holiday Ever After: A Disney World Wish Come True",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39126701.jpg",
       "description": "After a bad blind date, Lindsey and Philip both end up at Walt Disney World Resort, where a Christmas wish takes them from never ever to ever after.",
       "releaseInfo": "2026",
-      "imdbRating": "7.3",
+      "imdbRating": "7.2",
       "background": "https://image.tmdb.org/t/p/w500/vqcyrYS72RVy4AVATbaiOvwR8G1.jpg"
     },
     {
@@ -111,16 +111,6 @@
       "background": "https://image.tmdb.org/t/p/w500/5u4JvPjA7Uv4ArGtVQ5XiOGBAoq.jpg"
     },
     {
-      "id": "tt51547785",
-      "type": "movie",
-      "name": "The Faithful Gathering",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt51547785.jpg",
-      "description": "On their first night in a new apartment, Rebeca plans a romantic dinner for two while waiting for important medical test results, unaware that her husband Beto accidentally scheduled their church small group's first meeting for the exact same evening.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.2",
-      "background": "https://image.tmdb.org/t/p/w500/2CBuuC4fjo29RoOzW3yZLQ3hmZP.jpg"
-    },
-    {
       "id": "tt43677787",
       "type": "movie",
       "name": "Family Guy The Peter Clause",
@@ -129,6 +119,16 @@
       "releaseInfo": "2026",
       "imdbRating": "7.7",
       "background": "https://image.tmdb.org/t/p/w500/rlpYUS3wS75R05z3Mf1J6h3RJR1.jpg"
+    },
+    {
+      "id": "tt51547785",
+      "type": "movie",
+      "name": "The Faithful Gathering",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt51547785.jpg",
+      "description": "On their first night in a new apartment, Rebeca plans a romantic dinner for two while waiting for important medical test results, unaware that her husband Beto accidentally scheduled their church small group's first meeting for the exact same evening.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2",
+      "background": "https://image.tmdb.org/t/p/w500/2CBuuC4fjo29RoOzW3yZLQ3hmZP.jpg"
     },
     {
       "id": "tt43589736",
@@ -197,7 +197,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt17055444.jpg",
       "description": "Based on the life of Milton Hershey, founder of the iconic Hershey chocolate company. Milton's grit and determination to conquer the world of candy-making propel him from bankruptcy to monumental success, and the love of his life, Kitty, helps him build a legacy sweeter than any candy bar. But when Kitty falls ill, Milton\u2019s wild optimism teeters on the edge of destruction, and she sparks an even bolder dream: to leave their fortune in the hands of America\u2019s children in need.",
       "releaseInfo": "2026",
-      "imdbRating": "8.3",
+      "imdbRating": "8.2",
       "background": "https://image.tmdb.org/t/p/w500/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg"
     },
     {
@@ -207,7 +207,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt42694116.jpg",
       "description": "In Ariana Grande's long-awaited return to the stage, she journeys through the collapse of her reality, a cosmic rebirth, a reconnection with her inner child, and the memories that shaped her. She transforms the Eternal Sunshine Tour into a cinematic celebration of healing, connection, and the music that has defined her life.",
       "releaseInfo": "2026",
-      "imdbRating": "7.9",
+      "imdbRating": "7.7",
       "background": "https://image.tmdb.org/t/p/w500/bAOTzlBHygp7pw2XyyT6rEtMe74.jpg"
     },
     {
@@ -227,7 +227,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50289081.jpg",
       "description": "Gena and Quadir continue to establish their life together amid Quadir's complicated ties to the drug world. Questions surrounding Gena's baby threaten to permanently change their relationship.",
       "releaseInfo": "2026",
-      "imdbRating": "9.1",
+      "imdbRating": "8.7",
       "background": "https://image.tmdb.org/t/p/w500/fKJcYjSWRZUgPhkgO5Tx5qwKJr2.jpg"
     },
     {
@@ -241,16 +241,6 @@
       "background": "https://image.tmdb.org/t/p/w500/1axfahrNnrMKjDRzhPFPFwPlorv.jpg"
     },
     {
-      "id": "tt52219324",
-      "type": "movie",
-      "name": "Jagun Jagun 2 (War of Warriors)",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52219324.jpg",
-      "description": "In the aftermath of Ogundiji's death, the fragile balance of power begins to collapse. Long-standing rivalries resurface, rival factions seize the opportunity to advance their ambitions, and alliances once thought unbreakable are pushed to their limits. While some seek to resurrect the fallen warrior, believing his return could restore order, others are determined to ensure he remains gone, fearing the destruction his return could unleash. As revenge, loyalty, and ambition collide, warriors are forced to choose where they stand in a conflict that threatens to reshape their world. With old enemies emerging and new battles taking shape, the struggle for power becomes a fight for survival, and the war is far from over.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0",
-      "background": "https://image.tmdb.org/t/p/w500/6UFLqNmlHZMYeYWq3dyGEBbJIUf.jpg"
-    },
-    {
       "id": "tt49997479",
       "type": "movie",
       "name": "NBC100: The Live Celebration",
@@ -261,14 +251,14 @@
       "background": "https://image.tmdb.org/t/p/w500/21c1eKzfZxtx5Q5Lp8M2L4fR9U8.jpg"
     },
     {
-      "id": "tt8710116",
+      "id": "tt52219324",
       "type": "movie",
-      "name": "Art of Murder",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt8710116.jpg",
-      "description": "Having done some of the most shocking art the public has ever seen, Sasha is the most sought-after artist in the world. In search of inspiration, she moves to Hong Kong where she meets her most unexpected muse yet, a serial killer.",
+      "name": "Jagun Jagun 2 (War of Warriors)",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52219324.jpg",
+      "description": "In the aftermath of Ogundiji's death, the fragile balance of power begins to collapse. Long-standing rivalries resurface, rival factions seize the opportunity to advance their ambitions, and alliances once thought unbreakable are pushed to their limits. While some seek to resurrect the fallen warrior, believing his return could restore order, others are determined to ensure he remains gone, fearing the destruction his return could unleash. As revenge, loyalty, and ambition collide, warriors are forced to choose where they stand in a conflict that threatens to reshape their world. With old enemies emerging and new battles taking shape, the struggle for power becomes a fight for survival, and the war is far from over.",
       "releaseInfo": "2026",
-      "imdbRating": "10.0",
-      "background": "https://image.tmdb.org/t/p/w500/ysRgGnsEhzCLjV9bBNtDxQU1lze.jpg"
+      "imdbRating": "7.0",
+      "background": "https://image.tmdb.org/t/p/w500/6UFLqNmlHZMYeYWq3dyGEBbJIUf.jpg"
     },
     {
       "id": "tt49042398",
@@ -277,8 +267,18 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt49042398.jpg",
       "description": "After her New York theater career stalls, Jeni Walker returns home to Memphis for the holidays, only to discover that Heritage House\u2014the beloved community theater where she grew up dancing\u2014is on the verge of closing. Determined to keep its legacy alive, Jeni teams up with her sisters, Cora and Mable, to organize a dazzling holiday tap showcase. Along the way, she finds unexpected inspiration, reconnects with her roots, and sparks a romance with a soulful local musician.",
       "releaseInfo": "2026",
-      "imdbRating": "9.0",
+      "imdbRating": "7.5",
       "background": "https://image.tmdb.org/t/p/w500/wdcyncF2A9GZZXQ3wv4RVt7ZmaC.jpg"
+    },
+    {
+      "id": "tt8710116",
+      "type": "movie",
+      "name": "Art of Murder",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt8710116.jpg",
+      "description": "Having done some of the most shocking art the public has ever seen, Sasha is the most sought-after artist in the world. In search of inspiration, she moves to Hong Kong where she meets her most unexpected muse yet, a serial killer.",
+      "releaseInfo": "2026",
+      "imdbRating": "10.0",
+      "background": "https://image.tmdb.org/t/p/w500/ysRgGnsEhzCLjV9bBNtDxQU1lze.jpg"
     },
     {
       "id": "tt51875522",
