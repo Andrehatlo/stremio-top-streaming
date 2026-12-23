@@ -27,7 +27,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38884617.jpg",
       "description": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
       "releaseInfo": "2026",
-      "imdbRating": "7.8",
+      "imdbRating": "7.7",
       "background": "https://image.tmdb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg"
     },
     {
@@ -57,7 +57,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt45862036.jpg",
       "description": "When his ex's new beau wins over his kids, jinxed dad Joseph hatches a chaotic plan to crash their vacation using his wife's babymoon as perfect cover.",
       "releaseInfo": "2026",
-      "imdbRating": "7.7",
+      "imdbRating": "7.6",
       "background": "https://image.tmdb.org/t/p/w500/y0kQOCIydocmtlJTNns83zEKPjv.jpg"
     },
     {
@@ -77,7 +77,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt53142050.jpg",
       "description": "Teenage Buster Moon directs a spectacular high school holiday concert, then works tirelessly to take the girl of his dreams and the star of his show to an exclusive dance-off. But an evening he imagined as a perfect first date turns into a painful public humiliation.",
       "releaseInfo": "2026",
-      "imdbRating": "7.7",
+      "imdbRating": "7.6",
       "background": "https://image.tmdb.org/t/p/w500/xGGzqJosYVNP9wNwaz5j4J61OPc.jpg"
     },
     {
@@ -207,7 +207,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt42694116.jpg",
       "description": "In Ariana Grande's long-awaited return to the stage, she journeys through the collapse of her reality, a cosmic rebirth, a reconnection with her inner child, and the memories that shaped her. She transforms the Eternal Sunshine Tour into a cinematic celebration of healing, connection, and the music that has defined her life.",
       "releaseInfo": "2026",
-      "imdbRating": "7.7",
+      "imdbRating": "7.9",
       "background": "https://image.tmdb.org/t/p/w500/bAOTzlBHygp7pw2XyyT6rEtMe74.jpg"
     },
     {
@@ -221,14 +221,14 @@
       "background": "https://image.tmdb.org/t/p/w500/x0aKCcBg68QE7iPIarMT6916zel.jpg"
     },
     {
-      "id": "tt50289081",
+      "id": "tt49997479",
       "type": "movie",
-      "name": "True to the Game: Quadir's Redemption",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50289081.jpg",
-      "description": "Gena and Quadir continue to establish their life together amid Quadir's complicated ties to the drug world. Questions surrounding Gena's baby threaten to permanently change their relationship.",
+      "name": "NBC100: The Live Celebration",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt49997479.jpg",
+      "description": "Spanning generations of entertainment, news and sports, it brings together the stars and casts that have helped make NBC a part of American culture for the past century.",
       "releaseInfo": "2026",
-      "imdbRating": "8.7",
-      "background": "https://image.tmdb.org/t/p/w500/fKJcYjSWRZUgPhkgO5Tx5qwKJr2.jpg"
+      "imdbRating": "8.0",
+      "background": "https://image.tmdb.org/t/p/w500/21c1eKzfZxtx5Q5Lp8M2L4fR9U8.jpg"
     },
     {
       "id": "tt52316149",
@@ -241,14 +241,14 @@
       "background": "https://image.tmdb.org/t/p/w500/1axfahrNnrMKjDRzhPFPFwPlorv.jpg"
     },
     {
-      "id": "tt49997479",
+      "id": "tt50289081",
       "type": "movie",
-      "name": "NBC100: The Live Celebration",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt49997479.jpg",
-      "description": "Spanning generations of entertainment, news and sports, it brings together the stars and casts that have helped make NBC a part of American culture for the past century.",
+      "name": "True to the Game: Quadir's Redemption",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50289081.jpg",
+      "description": "Gena and Quadir continue to establish their life together amid Quadir's complicated ties to the drug world. Questions surrounding Gena's baby threaten to permanently change their relationship.",
       "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "background": "https://image.tmdb.org/t/p/w500/21c1eKzfZxtx5Q5Lp8M2L4fR9U8.jpg"
+      "imdbRating": "8.7",
+      "background": "https://image.tmdb.org/t/p/w500/fKJcYjSWRZUgPhkgO5Tx5qwKJr2.jpg"
     },
     {
       "id": "tt52219324",
