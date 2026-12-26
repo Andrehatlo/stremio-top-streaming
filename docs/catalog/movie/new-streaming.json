@@ -31,6 +31,16 @@
       "background": "https://image.tmdb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg"
     },
     {
+      "id": "tt38866383",
+      "type": "movie",
+      "name": "Adhure Hum Adhure Tum",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38866383.jpg",
+      "description": "Former cricket star Raghav Dhawan scrambles to reclaim his life and estranged wife, only to find her dating the captain of the team he coaches.",
+      "releaseInfo": "2026",
+      "imdbRating": "10.0",
+      "background": "https://image.tmdb.org/t/p/w500/5pjw3oUhvXzcAxeDPkWz7q84Kgi.jpg"
+    },
+    {
       "id": "tt39385923",
       "type": "movie",
       "name": "The Champs",
@@ -39,6 +49,26 @@
       "releaseInfo": "2026",
       "imdbRating": "7.0",
       "background": "https://image.tmdb.org/t/p/w500/dD3xCuVLUOTF1vy1PvZK3AsgZIX.jpg"
+    },
+    {
+      "id": "tt44090225",
+      "type": "movie",
+      "name": "Hail Mary",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt44090225.jpg",
+      "description": "Madhu, a school bus driver in Kochi, whose peaceful life takes an unexpected turn when the Kerala Police reopen a 23-year-old cold case involving a missing girl.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "background": "https://image.tmdb.org/t/p/w500/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg"
+    },
+    {
+      "id": "tt53142050",
+      "type": "movie",
+      "name": "Sing: Holiday Dance-Off",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt53142050.jpg",
+      "description": "Teenage Buster Moon directs a spectacular high school holiday concert, then works tirelessly to take the girl of his dreams and the star of his show to an exclusive dance-off. But an evening he imagined as a perfect first date turns into a painful public humiliation.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "background": "https://image.tmdb.org/t/p/w500/xGGzqJosYVNP9wNwaz5j4J61OPc.jpg"
     },
     {
       "id": "tt45862036",
@@ -61,16 +91,6 @@
       "background": "https://image.tmdb.org/t/p/w500/4TWZGrwEQJggoeIPMOpBG70TniD.jpg"
     },
     {
-      "id": "tt53142050",
-      "type": "movie",
-      "name": "Sing: Holiday Dance-Off",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt53142050.jpg",
-      "description": "Teenage Buster Moon directs a spectacular high school holiday concert, then works tirelessly to take the girl of his dreams and the star of his show to an exclusive dance-off. But an evening he imagined as a perfect first date turns into a painful public humiliation.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.6",
-      "background": "https://image.tmdb.org/t/p/w500/xGGzqJosYVNP9wNwaz5j4J61OPc.jpg"
-    },
-    {
       "id": "tt39370903",
       "type": "movie",
       "name": "Secrets",
@@ -79,6 +99,16 @@
       "releaseInfo": "2026",
       "imdbRating": "7.6",
       "background": "https://image.tmdb.org/t/p/w500/pyfRUmKa0m74Te86Cem5tJk1GM6.jpg"
+    },
+    {
+      "id": "tt51227859",
+      "type": "movie",
+      "name": "Untold: One Giant Upset",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt51227859.jpg",
+      "description": "The story of the greatest upset in Super Bowl history as the New York Giants defeated the undefeated New England Patriots in Super Bowl XLII.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "background": "https://image.tmdb.org/t/p/w500/3R0iPW2KjkkIP4YGA1ELO9Df5T2.jpg"
     },
     {
       "id": "tt39126701",
@@ -109,16 +139,6 @@
       "releaseInfo": "2026",
       "imdbRating": "8.0",
       "background": "https://image.tmdb.org/t/p/w500/rlpYUS3wS75R05z3Mf1J6h3RJR1.jpg"
-    },
-    {
-      "id": "tt43589736",
-      "type": "movie",
-      "name": "Mickey's Home Alone",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43589736.jpg",
-      "description": "Looking forward to spending Christmas at home, Mickey's plans take a turn when Minnie surprises him and the gang with tickets to spend Christmas at a world-famous Ice Palace. In the morning rush to make it out the door, Mickey and Pluto are left behind and home alone. They find themselves protecting their home from two feisty villains, a raccoon and a weasel, who are after their Christmas dinner, while Minnie and the gang desperately try to make their way back home.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "background": "https://image.tmdb.org/t/p/w500/tqep7mO0VRatflWDmYLTh8iYawy.jpg"
     },
     {
       "id": "tt51547785",
@@ -157,7 +177,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50986427.jpg",
       "description": "For centuries, Indigenous peoples were sidelined. When the Zapatistas rose up for justice and democracy, they stunned the world and changed Mexico.",
       "releaseInfo": "2026",
-      "imdbRating": "8.9",
+      "imdbRating": "8.7",
       "background": "https://image.tmdb.org/t/p/w500/s0hU0nhbCKbTYZDDrhwzfbcrg1M.jpg"
     },
     {
@@ -171,14 +191,14 @@
       "background": "https://image.tmdb.org/t/p/w500/zlFKybFTTuQJVHClDfvX4BLbypi.jpg"
     },
     {
-      "id": "tt17055444",
+      "id": "tt52219324",
       "type": "movie",
-      "name": "Hershey",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt17055444.jpg",
-      "description": "Based on the life of Milton Hershey, founder of the iconic Hershey chocolate company. Milton's grit and determination to conquer the world of candy-making propel him from bankruptcy to monumental success, and the love of his life, Kitty, helps him build a legacy sweeter than any candy bar. But when Kitty falls ill, Milton\u2019s wild optimism teeters on the edge of destruction, and she sparks an even bolder dream: to leave their fortune in the hands of America\u2019s children in need.",
+      "name": "Jagun Jagun 2 (War of Warriors)",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52219324.jpg",
+      "description": "In the aftermath of Ogundiji's death, the fragile balance of power begins to collapse. Long-standing rivalries resurface, rival factions seize the opportunity to advance their ambitions, and alliances once thought unbreakable are pushed to their limits. While some seek to resurrect the fallen warrior, believing his return could restore order, others are determined to ensure he remains gone, fearing the destruction his return could unleash. As revenge, loyalty, and ambition collide, warriors are forced to choose where they stand in a conflict that threatens to reshape their world. With old enemies emerging and new battles taking shape, the struggle for power becomes a fight for survival, and the war is far from over.",
       "releaseInfo": "2026",
-      "imdbRating": "8.2",
-      "background": "https://image.tmdb.org/t/p/w500/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg"
+      "imdbRating": "7.0",
+      "background": "https://image.tmdb.org/t/p/w500/6UFLqNmlHZMYeYWq3dyGEBbJIUf.jpg"
     },
     {
       "id": "tt42694116",
@@ -191,16 +211,6 @@
       "background": "https://image.tmdb.org/t/p/w500/bAOTzlBHygp7pw2XyyT6rEtMe74.jpg"
     },
     {
-      "id": "tt49997479",
-      "type": "movie",
-      "name": "NBC100: The Live Celebration",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt49997479.jpg",
-      "description": "Spanning generations of entertainment, news and sports, it brings together the stars and casts that have helped make NBC a part of American culture for the past century.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "background": "https://image.tmdb.org/t/p/w500/21c1eKzfZxtx5Q5Lp8M2L4fR9U8.jpg"
-    },
-    {
       "id": "tt44866108",
       "type": "movie",
       "name": "SpongeBob SquarePants: Merry Christmas, Mr. Plankton",
@@ -209,6 +219,16 @@
       "releaseInfo": "2026",
       "imdbRating": "9.6",
       "background": "https://image.tmdb.org/t/p/w500/x0aKCcBg68QE7iPIarMT6916zel.jpg"
+    },
+    {
+      "id": "tt49997479",
+      "type": "movie",
+      "name": "NBC100: The Live Celebration",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt49997479.jpg",
+      "description": "Spanning generations of entertainment, news and sports, it brings together the stars and casts that have helped make NBC a part of American culture for the past century.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "background": "https://image.tmdb.org/t/p/w500/21c1eKzfZxtx5Q5Lp8M2L4fR9U8.jpg"
     },
     {
       "id": "tt52316149",
@@ -229,16 +249,6 @@
       "releaseInfo": "2026",
       "imdbRating": "8.9",
       "background": "https://image.tmdb.org/t/p/w500/fKJcYjSWRZUgPhkgO5Tx5qwKJr2.jpg"
-    },
-    {
-      "id": "tt52219324",
-      "type": "movie",
-      "name": "Jagun Jagun 2 (War of Warriors)",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52219324.jpg",
-      "description": "In the aftermath of Ogundiji's death, the fragile balance of power begins to collapse. Long-standing rivalries resurface, rival factions seize the opportunity to advance their ambitions, and alliances once thought unbreakable are pushed to their limits. While some seek to resurrect the fallen warrior, believing his return could restore order, others are determined to ensure he remains gone, fearing the destruction his return could unleash. As revenge, loyalty, and ambition collide, warriors are forced to choose where they stand in a conflict that threatens to reshape their world. With old enemies emerging and new battles taking shape, the struggle for power becomes a fight for survival, and the war is far from over.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0",
-      "background": "https://image.tmdb.org/t/p/w500/6UFLqNmlHZMYeYWq3dyGEBbJIUf.jpg"
     },
     {
       "id": "tt49042398",

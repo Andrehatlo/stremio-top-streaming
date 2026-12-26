@@ -11,16 +11,6 @@
       "background": "https://image.tmdb.org/t/p/w500/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg"
     },
     {
-      "id": "tt37196475",
-      "type": "series",
-      "name": "Frisco King",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37196475.jpg",
-      "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious prot\u00e9g\u00e9, a loyal driver, and a growing network of eccentric partners.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.6",
-      "background": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg"
-    },
-    {
       "id": "tt35685457",
       "type": "series",
       "name": "Tantara",
@@ -31,14 +21,24 @@
       "background": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg"
     },
     {
-      "id": "tt47963072",
+      "id": "tt37196475",
       "type": "series",
-      "name": "Gift",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt47963072.jpg",
-      "description": "When a struggling coach becomes strangely gifted at predicting baseball talent, he takes on the task of guiding a failing high school team to victory.",
+      "name": "Frisco King",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37196475.jpg",
+      "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious prot\u00e9g\u00e9, a loyal driver, and a growing network of eccentric partners.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.4",
+      "background": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg"
+    },
+    {
+      "id": "tt52075430",
+      "type": "series",
+      "name": "Grifters",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52075430.jpg",
+      "description": "Tired of being broke and buried in family debt, Gabriel is tempted to fall in with his grifter friends, who commit online scams and live the high life.",
       "releaseInfo": "2026",
       "imdbRating": "7.0",
-      "background": "https://image.tmdb.org/t/p/w500/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg"
+      "background": "https://image.tmdb.org/t/p/w500/dAO64bg4b45GArNWUwQn9NtEQ41.jpg"
     },
     {
       "id": "tt43613803",
@@ -49,6 +49,16 @@
       "releaseInfo": "2026",
       "imdbRating": "8.2",
       "background": "https://image.tmdb.org/t/p/w500/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg"
+    },
+    {
+      "id": "tt47963072",
+      "type": "series",
+      "name": "Gift",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt47963072.jpg",
+      "description": "When a struggling coach becomes strangely gifted at predicting baseball talent, he takes on the task of guiding a failing high school team to victory.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "background": "https://image.tmdb.org/t/p/w500/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg"
     },
     {
       "id": "tt31614143",
@@ -71,6 +81,16 @@
       "background": "https://image.tmdb.org/t/p/w500/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg"
     },
     {
+      "id": "tt51593681",
+      "type": "series",
+      "name": "Million Dollar Secret: Mexico",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt51593681.jpg",
+      "description": "In this fierce competition series, 12 guests must find the secret millionaire hiding among them and avoid elimination to keep the money and win the game.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "background": "https://image.tmdb.org/t/p/w500/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg"
+    },
+    {
       "id": "tt28756872",
       "type": "series",
       "name": "All the Love Our Hearts Carry",
@@ -79,36 +99,6 @@
       "releaseInfo": "2026",
       "imdbRating": "8.8",
       "background": "https://image.tmdb.org/t/p/w500/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg"
-    },
-    {
-      "id": "tt43659288",
-      "type": "series",
-      "name": "Beyond Society",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43659288.jpg",
-      "description": "The story of Flight 571 did not end on the day the survivors were rescued from the Andes. For them, and for the families of those who did not return, the hardest part was about to begin. Whilst silence reigned amongst those directly involved, the rest of the world continued to try to understand what had happened through books, films and documentaries. But how does one rebuild a life after such a tragedy?",
-      "releaseInfo": "2026",
-      "imdbRating": "8.2",
-      "background": "https://image.tmdb.org/t/p/w500/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg"
-    },
-    {
-      "id": "tt51593681",
-      "type": "series",
-      "name": "Million Dollar Secret: Mexico",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt51593681.jpg",
-      "description": "In this fierce competition series, 12 guests must find the secret millionaire hiding among them and avoid elimination to keep the money and win the game.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0",
-      "background": "https://image.tmdb.org/t/p/w500/cN26jthgkprVTUOtoQsafuhnQQ7.jpg"
-    },
-    {
-      "id": "tt39444596",
-      "type": "series",
-      "name": "The December Breeze",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39444596.jpg",
-      "description": "This is a love story: the love between friends. Four women from Colombian high society defy norms and discover that to desire is to shape their destiny.",
-      "releaseInfo": "2026",
-      "imdbRating": "9.0",
-      "background": "https://image.tmdb.org/t/p/w500/tczZnjpluajsheBCBdRNkk4akk2.jpg"
     },
     {
       "id": "tt36951910",
@@ -121,14 +111,24 @@
       "background": "https://image.tmdb.org/t/p/w500/oQUJId55qF6YZ3bhPZ12WP1c5m4.jpg"
     },
     {
-      "id": "tt38681811",
+      "id": "tt43659288",
       "type": "series",
-      "name": "Toos: The Van der Valk Kidnapping",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38681811.jpg",
-      "description": "1982. When the matriarch of a Dutch hotel empire is kidnapped for ransom, her family launches a desperate effort to free her.",
+      "name": "Beyond Society",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43659288.jpg",
+      "description": "The story of Flight 571 did not end on the day the survivors were rescued from the Andes. For them, and for the families of those who did not return, the hardest part was about to begin. Whilst silence reigned amongst those directly involved, the rest of the world continued to try to understand what had happened through books, films and documentaries. But how does one rebuild a life after such a tragedy?",
       "releaseInfo": "2026",
-      "imdbRating": "7.7",
-      "background": "https://image.tmdb.org/t/p/w500/rewkMAsPWi7VzCKTWtadA0IidSY.jpg"
+      "imdbRating": "8.2",
+      "background": "https://image.tmdb.org/t/p/w500/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg"
+    },
+    {
+      "id": "tt39444596",
+      "type": "series",
+      "name": "The December Breeze",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39444596.jpg",
+      "description": "This is a love story: the love between friends. Four women from Colombian high society defy norms and discover that to desire is to shape their destiny.",
+      "releaseInfo": "2026",
+      "imdbRating": "9.0",
+      "background": "https://image.tmdb.org/t/p/w500/tczZnjpluajsheBCBdRNkk4akk2.jpg"
     },
     {
       "id": "tt53139752",
@@ -137,8 +137,18 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt53139752.jpg",
       "description": "Spain arrive at the 2026 World Cup with one goal: to win their second star. For more than a month, we follow Luis de la Fuente and his 26 players behind the scenes, with unprecedented access to the dressing room and the unseen moments that will define their tournament. A journey filled with tension, pressure and crucial decisions, leading towards a dream final against Argentina.",
       "releaseInfo": "2026",
-      "imdbRating": "10.0",
+      "imdbRating": "7.3",
       "background": "https://image.tmdb.org/t/p/w500/z2xdFVVu1ispNt1xGpCOBA7Il04.jpg"
+    },
+    {
+      "id": "tt38681811",
+      "type": "series",
+      "name": "Toos: The Van der Valk Kidnapping",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38681811.jpg",
+      "description": "1982. When the matriarch of a Dutch hotel empire is kidnapped for ransom, her family launches a desperate effort to free her.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7",
+      "background": "https://image.tmdb.org/t/p/w500/rewkMAsPWi7VzCKTWtadA0IidSY.jpg"
     },
     {
       "id": "tt43728785",
@@ -161,16 +171,6 @@
       "background": "https://image.tmdb.org/t/p/w500/zYUsYASG6gLiSnddKEj2fNRS4R3.jpg"
     },
     {
-      "id": "tt53366933",
-      "type": "series",
-      "name": "The Tupac Tapes with Angie Martinez",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt53366933.jpg",
-      "description": "For 30 years, Angie Martinez kept an unreleased Tupac Shakur interview she recorded months before his death. Now she's finally sharing it with the world.",
-      "releaseInfo": "2026",
-      "imdbRating": "10.0",
-      "background": "https://image.tmdb.org/t/p/w500/sCwts8VoLeFRJgTWFh7ByqGP05m.jpg"
-    },
-    {
       "id": "tt50366235",
       "type": "series",
       "name": "Salish's 12 Games of Christmas",
@@ -179,6 +179,16 @@
       "releaseInfo": "2026",
       "imdbRating": "7.8",
       "background": "https://image.tmdb.org/t/p/w500/qDasTvECXJIDtfTG45s7caEKYGG.jpg"
+    },
+    {
+      "id": "tt53366933",
+      "type": "series",
+      "name": "The Tupac Tapes with Angie Martinez",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt53366933.jpg",
+      "description": "For 30 years, Angie Martinez kept an unreleased Tupac Shakur interview she recorded months before his death. Now she's finally sharing it with the world.",
+      "releaseInfo": "2026",
+      "imdbRating": "10.0",
+      "background": "https://image.tmdb.org/t/p/w500/sCwts8VoLeFRJgTWFh7ByqGP05m.jpg"
     },
     {
       "id": "tt52573030",
@@ -249,16 +259,6 @@
       "releaseInfo": "2026",
       "imdbRating": "7.0",
       "background": "https://image.tmdb.org/t/p/w500/2AOFnbXFzqOFhf9Hi8WPSEeRgym.jpg"
-    },
-    {
-      "id": "tt52456115",
-      "type": "series",
-      "name": "Picturelogue \uff5eEscape From Oogiri Labyrinth\uff5e",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52456115.jpg",
-      "description": "Contestants race to escape a mind-bending maze in 90 minutes, using their wit to caption photos and teaming up with partners for physical challenges.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "background": "https://image.tmdb.org/t/p/w500/1y5QobUcGzCZuaEk4iAf06C8wXW.jpg"
     }
   ],
   "cacheMaxAge": 3600
