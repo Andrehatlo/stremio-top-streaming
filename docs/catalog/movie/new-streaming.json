@@ -21,6 +21,16 @@
       "background": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg"
     },
     {
+      "id": "tt38958590",
+      "type": "movie",
+      "name": "Mission: Cross 2",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38958590.jpg",
+      "description": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "background": "https://image.tmdb.org/t/p/w500/hENLQClvW3STH0OFD4ZnnDnHaiy.jpg"
+    },
+    {
       "id": "tt38884617",
       "type": "movie",
       "name": "Give Me Some Sugah",
@@ -51,16 +61,6 @@
       "background": "https://image.tmdb.org/t/p/w500/dD3xCuVLUOTF1vy1PvZK3AsgZIX.jpg"
     },
     {
-      "id": "tt44090225",
-      "type": "movie",
-      "name": "Hail Mary",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt44090225.jpg",
-      "description": "Madhu, a school bus driver in Kochi, whose peaceful life takes an unexpected turn when the Kerala Police reopen a 23-year-old cold case involving a missing girl.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0",
-      "background": "https://image.tmdb.org/t/p/w500/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg"
-    },
-    {
       "id": "tt53142050",
       "type": "movie",
       "name": "Sing: Holiday Dance-Off",
@@ -69,26 +69,6 @@
       "releaseInfo": "2026",
       "imdbRating": "7.6",
       "background": "https://image.tmdb.org/t/p/w500/xGGzqJosYVNP9wNwaz5j4J61OPc.jpg"
-    },
-    {
-      "id": "tt45862036",
-      "type": "movie",
-      "name": "Another Disaster Holiday",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt45862036.jpg",
-      "description": "When his ex's new beau wins over his kids, jinxed dad Joseph hatches a chaotic plan to crash their vacation using his wife's babymoon as perfect cover.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.5",
-      "background": "https://image.tmdb.org/t/p/w500/y0kQOCIydocmtlJTNns83zEKPjv.jpg"
-    },
-    {
-      "id": "tt51325377",
-      "type": "movie",
-      "name": "Gary Gulman: Grandiloquent",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt51325377.jpg",
-      "description": "In his third HBO comedy special, Gary Gulman explores why he feels most comfortable in a room with thousands of strangers laughing at him.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "background": "https://image.tmdb.org/t/p/w500/4TWZGrwEQJggoeIPMOpBG70TniD.jpg"
     },
     {
       "id": "tt39370903",
@@ -101,14 +81,24 @@
       "background": "https://image.tmdb.org/t/p/w500/pyfRUmKa0m74Te86Cem5tJk1GM6.jpg"
     },
     {
-      "id": "tt51227859",
+      "id": "tt50901529",
       "type": "movie",
-      "name": "Untold: One Giant Upset",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt51227859.jpg",
-      "description": "The story of the greatest upset in Super Bowl history as the New York Giants defeated the undefeated New England Patriots in Super Bowl XLII.",
+      "name": "Fraggle Rock: A Holiday Gift",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50901529.jpg",
+      "description": "It's the holiday season in Fraggle Rock, and Wembley can't wait to spread cheer as the Spirit Captain. But when the festive spirit starts fading, Wembley sets out to discover what truly makes the season special.",
       "releaseInfo": "2026",
       "imdbRating": "7.0",
-      "background": "https://image.tmdb.org/t/p/w500/3R0iPW2KjkkIP4YGA1ELO9Df5T2.jpg"
+      "background": "https://image.tmdb.org/t/p/w500/5u4JvPjA7Uv4ArGtVQ5XiOGBAoq.jpg"
+    },
+    {
+      "id": "tt51325377",
+      "type": "movie",
+      "name": "Gary Gulman: Grandiloquent",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt51325377.jpg",
+      "description": "In his third HBO comedy special, Gary Gulman explores why he feels most comfortable in a room with thousands of strangers laughing at him.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "background": "https://image.tmdb.org/t/p/w500/4TWZGrwEQJggoeIPMOpBG70TniD.jpg"
     },
     {
       "id": "tt39126701",
@@ -121,16 +111,6 @@
       "background": "https://image.tmdb.org/t/p/w500/vqcyrYS72RVy4AVATbaiOvwR8G1.jpg"
     },
     {
-      "id": "tt50901529",
-      "type": "movie",
-      "name": "Fraggle Rock: A Holiday Gift",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50901529.jpg",
-      "description": "It's the holiday season in Fraggle Rock, and Wembley can't wait to spread cheer as the Spirit Captain. But when the festive spirit starts fading, Wembley sets out to discover what truly makes the season special.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0",
-      "background": "https://image.tmdb.org/t/p/w500/5u4JvPjA7Uv4ArGtVQ5XiOGBAoq.jpg"
-    },
-    {
       "id": "tt43677787",
       "type": "movie",
       "name": "Family Guy The Peter Clause",
@@ -141,16 +121,6 @@
       "background": "https://image.tmdb.org/t/p/w500/rlpYUS3wS75R05z3Mf1J6h3RJR1.jpg"
     },
     {
-      "id": "tt51547785",
-      "type": "movie",
-      "name": "The Faithful Gathering",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt51547785.jpg",
-      "description": "On their first night in a new apartment, Rebeca plans a romantic dinner for two while waiting for important medical test results, unaware that her husband Beto accidentally scheduled their church small group's first meeting for the exact same evening.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.2",
-      "background": "https://image.tmdb.org/t/p/w500/2CBuuC4fjo29RoOzW3yZLQ3hmZP.jpg"
-    },
-    {
       "id": "tt43711668",
       "type": "movie",
       "name": "On the Fort Day of Christmas: A Bob's Burgers Holiday Short",
@@ -159,6 +129,16 @@
       "releaseInfo": "2026",
       "imdbRating": "8.0",
       "background": "https://image.tmdb.org/t/p/w500/6BAqdf1uruwlLPm1uu2xkR608V4.jpg"
+    },
+    {
+      "id": "tt51547785",
+      "type": "movie",
+      "name": "The Faithful Gathering",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt51547785.jpg",
+      "description": "On their first night in a new apartment, Rebeca plans a romantic dinner for two while waiting for important medical test results, unaware that her husband Beto accidentally scheduled their church small group's first meeting for the exact same evening.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.6",
+      "background": "https://image.tmdb.org/t/p/w500/9ju3rSTWVlZFmRkTzsAjY2oJ4JC.jpg"
     },
     {
       "id": "tt50307351",
@@ -211,16 +191,6 @@
       "background": "https://image.tmdb.org/t/p/w500/bAOTzlBHygp7pw2XyyT6rEtMe74.jpg"
     },
     {
-      "id": "tt44866108",
-      "type": "movie",
-      "name": "SpongeBob SquarePants: Merry Christmas, Mr. Plankton",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt44866108.jpg",
-      "description": "When Plankton takes over the North Pole, SpongeBob, Mr. Krabs, and a group of misfits team up to save Christmas.",
-      "releaseInfo": "2026",
-      "imdbRating": "9.6",
-      "background": "https://image.tmdb.org/t/p/w500/x0aKCcBg68QE7iPIarMT6916zel.jpg"
-    },
-    {
       "id": "tt49997479",
       "type": "movie",
       "name": "NBC100: The Live Celebration",
@@ -259,6 +229,16 @@
       "releaseInfo": "2026",
       "imdbRating": "7.5",
       "background": "https://image.tmdb.org/t/p/w500/wdcyncF2A9GZZXQ3wv4RVt7ZmaC.jpg"
+    },
+    {
+      "id": "tt41593519",
+      "type": "movie",
+      "name": "Cantona",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt41593519.jpg",
+      "description": "Told largely in his own words, the remarkable story of Eric Cantona's journey from volatile French prodigy to Manchester United legend.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "background": "https://image.tmdb.org/t/p/w500/cKAMMOqso5FGGNsugh5mLPjBsxM.jpg"
     },
     {
       "id": "tt8710116",
