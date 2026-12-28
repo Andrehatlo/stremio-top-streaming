@@ -11,13 +11,23 @@
       "background": "https://image.tmdb.org/t/p/w500/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg"
     },
     {
+      "id": "tt13918446",
+      "type": "series",
+      "name": "Harry Potter",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt13918446.jpg",
+      "description": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.9",
+      "background": "https://image.tmdb.org/t/p/w500/zqhAvZvEQ51ocWegraztkwAEucN.jpg"
+    },
+    {
       "id": "tt35685457",
       "type": "series",
       "name": "Tantara",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt35685457.jpg",
       "description": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive \u2014 fighting for a stage where grit could turn to glory.",
       "releaseInfo": "2026",
-      "imdbRating": "8.0",
+      "imdbRating": "8.1",
       "background": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg"
     },
     {
@@ -31,16 +41,6 @@
       "background": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg"
     },
     {
-      "id": "tt52075430",
-      "type": "series",
-      "name": "Grifters",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52075430.jpg",
-      "description": "Tired of being broke and buried in family debt, Gabriel is tempted to fall in with his grifter friends, who commit online scams and live the high life.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.2",
-      "background": "https://image.tmdb.org/t/p/w500/dAO64bg4b45GArNWUwQn9NtEQ41.jpg"
-    },
-    {
       "id": "tt47963072",
       "type": "series",
       "name": "Gift",
@@ -51,24 +51,24 @@
       "background": "https://image.tmdb.org/t/p/w500/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg"
     },
     {
+      "id": "tt52075430",
+      "type": "series",
+      "name": "Grifters",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52075430.jpg",
+      "description": "Tired of being broke and buried in family debt, Gabriel is tempted to fall in with his grifter friends, who commit online scams and live the high life.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "background": "https://image.tmdb.org/t/p/w500/dAO64bg4b45GArNWUwQn9NtEQ41.jpg"
+    },
+    {
       "id": "tt31614143",
       "type": "series",
       "name": "The Murder of JonBen\u00e9t Ramsey",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt31614143.jpg",
       "description": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder \u2014 while a flawed investigation unravels amid conflict and media frenzy.",
       "releaseInfo": "2026",
-      "imdbRating": "7.2",
+      "imdbRating": "7.1",
       "background": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg"
-    },
-    {
-      "id": "tt38681839",
-      "type": "series",
-      "name": "The Riot",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38681839.jpg",
-      "description": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "background": "https://image.tmdb.org/t/p/w500/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg"
     },
     {
       "id": "tt51593681",
@@ -81,6 +81,16 @@
       "background": "https://image.tmdb.org/t/p/w500/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg"
     },
     {
+      "id": "tt38681839",
+      "type": "series",
+      "name": "The Riot",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38681839.jpg",
+      "description": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "background": "https://image.tmdb.org/t/p/w500/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg"
+    },
+    {
       "id": "tt28756872",
       "type": "series",
       "name": "All the Love Our Hearts Carry",
@@ -89,16 +99,6 @@
       "releaseInfo": "2026",
       "imdbRating": "8.8",
       "background": "https://image.tmdb.org/t/p/w500/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg"
-    },
-    {
-      "id": "tt43659288",
-      "type": "series",
-      "name": "Beyond Society",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43659288.jpg",
-      "description": "The story of Flight 571 did not end on the day the survivors were rescued from the Andes. For them, and for the families of those who did not return, the hardest part was about to begin. Whilst silence reigned amongst those directly involved, the rest of the world continued to try to understand what had happened through books, films and documentaries. But how does one rebuild a life after such a tragedy?",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "background": "https://image.tmdb.org/t/p/w500/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg"
     },
     {
       "id": "tt39444596",
@@ -111,14 +111,14 @@
       "background": "https://image.tmdb.org/t/p/w500/tczZnjpluajsheBCBdRNkk4akk2.jpg"
     },
     {
-      "id": "tt53139752",
+      "id": "tt43659288",
       "type": "series",
-      "name": "A Team Called Spain: World Champions 2026",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt53139752.jpg",
-      "description": "Spain arrive at the 2026 World Cup with one goal: to win their second star. For more than a month, we follow Luis de la Fuente and his 26 players behind the scenes, with unprecedented access to the dressing room and the unseen moments that will define their tournament. A journey filled with tension, pressure and crucial decisions, leading towards a dream final against Argentina.",
+      "name": "Beyond Society",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43659288.jpg",
+      "description": "The story of Flight 571 did not end on the day the survivors were rescued from the Andes. For them, and for the families of those who did not return, the hardest part was about to begin. Whilst silence reigned amongst those directly involved, the rest of the world continued to try to understand what had happened through books, films and documentaries. But how does one rebuild a life after such a tragedy?",
       "releaseInfo": "2026",
-      "imdbRating": "7.1",
-      "background": "https://image.tmdb.org/t/p/w500/z2xdFVVu1ispNt1xGpCOBA7Il04.jpg"
+      "imdbRating": "8.0",
+      "background": "https://image.tmdb.org/t/p/w500/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg"
     },
     {
       "id": "tt43728785",
@@ -139,26 +139,6 @@
       "releaseInfo": "2026",
       "imdbRating": "7.9",
       "background": "https://image.tmdb.org/t/p/w500/qDasTvECXJIDtfTG45s7caEKYGG.jpg"
-    },
-    {
-      "id": "tt53366933",
-      "type": "series",
-      "name": "The Tupac Tapes with Angie Martinez",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt53366933.jpg",
-      "description": "For 30 years, Angie Martinez kept an unreleased Tupac Shakur interview she recorded months before his death. Now she's finally sharing it with the world.",
-      "releaseInfo": "2026",
-      "imdbRating": "10.0",
-      "background": "https://image.tmdb.org/t/p/w500/sCwts8VoLeFRJgTWFh7ByqGP05m.jpg"
-    },
-    {
-      "id": "tt52573030",
-      "type": "series",
-      "name": "The Art of Deception",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52573030.jpg",
-      "description": "The series tells the extraordinary story of Joanna Segelstr\u00f6m, a key figure in one of the biggest art market scandals. The influential art dealer is accused of orchestrating one of Europe\u2019s most extensive art-related Ponzi schemes and causing massive financial losses for hundreds of people.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0",
-      "background": "https://image.tmdb.org/t/p/w500/i3lBw0349jo5TDkYnbJjSG1HW6e.jpg"
     },
     {
       "id": "tt40476444",
