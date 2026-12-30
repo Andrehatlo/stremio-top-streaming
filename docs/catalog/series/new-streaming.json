@@ -37,7 +37,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37196475.jpg",
       "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious prot\u00e9g\u00e9, a loyal driver, and a growing network of eccentric partners.",
       "releaseInfo": "2026",
-      "imdbRating": "8.2",
+      "imdbRating": "8.3",
       "background": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg"
     },
     {
@@ -57,7 +57,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52075430.jpg",
       "description": "Tired of being broke and buried in family debt, Gabriel is tempted to fall in with his grifter friends, who commit online scams and live the high life.",
       "releaseInfo": "2026",
-      "imdbRating": "7.3",
+      "imdbRating": "7.5",
       "background": "https://image.tmdb.org/t/p/w500/dAO64bg4b45GArNWUwQn9NtEQ41.jpg"
     },
     {
@@ -97,7 +97,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt28756872.jpg",
       "description": "Story follows a group of interconnected people whose lives are shaped by love, friendship, family ties, and past wounds. As their stories come together, they face emotional struggles, difficult choices, and unexpected challenges\u2014without revealing what lies ahead.",
       "releaseInfo": "2026",
-      "imdbRating": "8.8",
+      "imdbRating": "8.9",
       "background": "https://image.tmdb.org/t/p/w500/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg"
     },
     {
@@ -161,16 +161,6 @@
       "background": "https://image.tmdb.org/t/p/w500/vhH8lY3BTCt8r4QhsfIZSmGIct2.jpg"
     },
     {
-      "id": "tt47596904",
-      "type": "series",
-      "name": "Quiz from God",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt47596904.jpg",
-      "description": "Having left surgery behind for deeply personal reasons, genius forensic pathologist and former neurosurgeon Haruto Hatsushima has dedicated himself to reading the silent cries of the dead, taking a position at the National Forensic Autopsy Center. Each day, the center receives the bodies of those who have met mysterious deaths, behind which lies a rare disease undetectable by conventional means - a riddle concealed within death itself, a \"Quiz from God\" that Haruto is determined to solve.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0",
-      "background": "https://image.tmdb.org/t/p/w500/2AOFnbXFzqOFhf9Hi8WPSEeRgym.jpg"
-    },
-    {
       "id": "tt53848155",
       "type": "series",
       "name": "Breaking Alcatraz: New Evidence",
@@ -179,6 +169,16 @@
       "releaseInfo": "2026",
       "imdbRating": "9.0",
       "background": "https://image.tmdb.org/t/p/w500/pFJNWOb4IsdSkAJfMejtI3BtVwF.jpg"
+    },
+    {
+      "id": "tt47596904",
+      "type": "series",
+      "name": "Quiz from God",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt47596904.jpg",
+      "description": "Having left surgery behind for deeply personal reasons, genius forensic pathologist and former neurosurgeon Haruto Hatsushima has dedicated himself to reading the silent cries of the dead, taking a position at the National Forensic Autopsy Center. Each day, the center receives the bodies of those who have met mysterious deaths, behind which lies a rare disease undetectable by conventional means - a riddle concealed within death itself, a \"Quiz from God\" that Haruto is determined to solve.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "background": "https://image.tmdb.org/t/p/w500/2AOFnbXFzqOFhf9Hi8WPSEeRgym.jpg"
     }
   ],
   "cacheMaxAge": 3600
