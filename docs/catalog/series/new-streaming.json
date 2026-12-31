@@ -77,18 +77,8 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt51593681.jpg",
       "description": "In this fierce competition series, 12 guests must find the secret millionaire hiding among them and avoid elimination to keep the money and win the game.",
       "releaseInfo": "2026",
-      "imdbRating": "7.0",
+      "imdbRating": "8.0",
       "background": "https://image.tmdb.org/t/p/w500/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg"
-    },
-    {
-      "id": "tt38681839",
-      "type": "series",
-      "name": "The Riot",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38681839.jpg",
-      "description": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "background": "https://image.tmdb.org/t/p/w500/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg"
     },
     {
       "id": "tt28756872",
@@ -101,14 +91,34 @@
       "background": "https://image.tmdb.org/t/p/w500/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg"
     },
     {
+      "id": "tt38681839",
+      "type": "series",
+      "name": "The Riot",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38681839.jpg",
+      "description": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "background": "https://image.tmdb.org/t/p/w500/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg"
+    },
+    {
       "id": "tt39444596",
       "type": "series",
       "name": "The December Breeze",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39444596.jpg",
       "description": "This is a love story: the love between friends. Four women from Colombian high society defy norms and discover that to desire is to shape their destiny.",
       "releaseInfo": "2026",
-      "imdbRating": "8.9",
+      "imdbRating": "9.1",
       "background": "https://image.tmdb.org/t/p/w500/tczZnjpluajsheBCBdRNkk4akk2.jpg"
+    },
+    {
+      "id": "tt38935871",
+      "type": "series",
+      "name": "Living the Dream",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38935871.jpg",
+      "description": "Best friends Des and Ray are a couple of guys from London who feel they should have made it big by now. Instead they\u2019re stuck at a we\u2019re-gonna-save-the-planet type company called Ecofood, working on its social media team for hardly any money. Now they must navigate awkward workplace romance, HR blunders, directives from the Los Angeles office and Ray\u2019s dad\u2019s disapproval.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "background": "https://image.tmdb.org/t/p/w500/jNwICmrNVU0jaeOvKmMELcbYHle.jpg"
     },
     {
       "id": "tt43659288",
@@ -129,6 +139,16 @@
       "releaseInfo": "2026",
       "imdbRating": "7.3",
       "background": "https://image.tmdb.org/t/p/w500/sv6XxYblK99shoVkPI3uMa3bA4.jpg"
+    },
+    {
+      "id": "tt52775411",
+      "type": "series",
+      "name": "High Korea: Under the Influence",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52775411.jpg",
+      "description": "Drugs delivered on demand \u2014 and in just 30 minutes. Discover the stark reality behind South Korea's alarming drug crisis in this chilling docuseries.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "background": "https://image.tmdb.org/t/p/w500/7U0oJPyDN4kyhm8zN9JCrWVERmT.jpg"
     },
     {
       "id": "tt40476444",
@@ -161,16 +181,6 @@
       "background": "https://image.tmdb.org/t/p/w500/vhH8lY3BTCt8r4QhsfIZSmGIct2.jpg"
     },
     {
-      "id": "tt53848155",
-      "type": "series",
-      "name": "Breaking Alcatraz: New Evidence",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt53848155.jpg",
-      "description": "Breaking Alcatraz: New Evidence is a three-part documentary miniseries that premiered on December 18, 2026, on Discovery Channel (and streams on HBO Max and discovery+). It reopens the 1962 Alcatraz breakout to investigate new family records, photos, and DNA clues tied to John and Clarence Anglin.",
-      "releaseInfo": "2026",
-      "imdbRating": "9.0",
-      "background": "https://image.tmdb.org/t/p/w500/pFJNWOb4IsdSkAJfMejtI3BtVwF.jpg"
-    },
-    {
       "id": "tt47596904",
       "type": "series",
       "name": "Quiz from God",
@@ -179,6 +189,16 @@
       "releaseInfo": "2026",
       "imdbRating": "7.0",
       "background": "https://image.tmdb.org/t/p/w500/2AOFnbXFzqOFhf9Hi8WPSEeRgym.jpg"
+    },
+    {
+      "id": "tt53848155",
+      "type": "series",
+      "name": "Breaking Alcatraz: New Evidence",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt53848155.jpg",
+      "description": "Breaking Alcatraz: New Evidence is a three-part documentary miniseries that premiered on December 18, 2026, on Discovery Channel (and streams on HBO Max and discovery+). It reopens the 1962 Alcatraz breakout to investigate new family records, photos, and DNA clues tied to John and Clarence Anglin.",
+      "releaseInfo": "2026",
+      "imdbRating": "9.0",
+      "background": "https://image.tmdb.org/t/p/w500/pFJNWOb4IsdSkAJfMejtI3BtVwF.jpg"
     }
   ],
   "cacheMaxAge": 3600
