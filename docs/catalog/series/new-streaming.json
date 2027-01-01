@@ -27,7 +27,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt35685457.jpg",
       "description": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive \u2014 fighting for a stage where grit could turn to glory.",
       "releaseInfo": "2026",
-      "imdbRating": "8.1",
+      "imdbRating": "8.0",
       "background": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg"
     },
     {
@@ -47,8 +47,18 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt47963072.jpg",
       "description": "When a struggling coach becomes strangely gifted at predicting baseball talent, he takes on the task of guiding a failing high school team to victory.",
       "releaseInfo": "2026",
-      "imdbRating": "7.5",
+      "imdbRating": "8.0",
       "background": "https://image.tmdb.org/t/p/w500/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg"
+    },
+    {
+      "id": "tt41939482",
+      "type": "series",
+      "name": "Sacred Jewel",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt41939482.jpg",
+      "description": "In 1258, with defeat looming after nearly three decades of war against the Mongols, Goryeo's emperor orders the Sacred Jewel of Avalokitesvara retrieved. An elite Yabyeolcho unit leaves Gangdo to find this last hope, crossing ravaged lands and the Baekdu-daegan while evading Mongol forces. Reaching the mainland, they find Goryeo devastated and are soon pursued by the Mongols' deadliest unit.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "background": "https://image.tmdb.org/t/p/w500/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg"
     },
     {
       "id": "tt52075430",
@@ -61,16 +71,6 @@
       "background": "https://image.tmdb.org/t/p/w500/dAO64bg4b45GArNWUwQn9NtEQ41.jpg"
     },
     {
-      "id": "tt31614143",
-      "type": "series",
-      "name": "The Murder of JonBen\u00e9t Ramsey",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt31614143.jpg",
-      "description": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder \u2014 while a flawed investigation unravels amid conflict and media frenzy.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0",
-      "background": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg"
-    },
-    {
       "id": "tt51593681",
       "type": "series",
       "name": "Million Dollar Secret: Mexico",
@@ -79,6 +79,16 @@
       "releaseInfo": "2026",
       "imdbRating": "8.0",
       "background": "https://image.tmdb.org/t/p/w500/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg"
+    },
+    {
+      "id": "tt52775411",
+      "type": "series",
+      "name": "High Korea: Under the Influence",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52775411.jpg",
+      "description": "Drugs delivered on demand \u2014 and in just 30 minutes. Discover the stark reality behind South Korea's alarming drug crisis in this chilling docuseries.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "background": "https://image.tmdb.org/t/p/w500/7U0oJPyDN4kyhm8zN9JCrWVERmT.jpg"
     },
     {
       "id": "tt28756872",
@@ -91,16 +101,6 @@
       "background": "https://image.tmdb.org/t/p/w500/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg"
     },
     {
-      "id": "tt38681839",
-      "type": "series",
-      "name": "The Riot",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38681839.jpg",
-      "description": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "background": "https://image.tmdb.org/t/p/w500/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg"
-    },
-    {
       "id": "tt39444596",
       "type": "series",
       "name": "The December Breeze",
@@ -109,6 +109,16 @@
       "releaseInfo": "2026",
       "imdbRating": "9.1",
       "background": "https://image.tmdb.org/t/p/w500/tczZnjpluajsheBCBdRNkk4akk2.jpg"
+    },
+    {
+      "id": "tt38681839",
+      "type": "series",
+      "name": "The Riot",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38681839.jpg",
+      "description": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "background": "https://image.tmdb.org/t/p/w500/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg"
     },
     {
       "id": "tt38935871",
@@ -131,26 +141,6 @@
       "background": "https://image.tmdb.org/t/p/w500/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg"
     },
     {
-      "id": "tt43728785",
-      "type": "series",
-      "name": "Collect & Praise",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43728785.jpg",
-      "description": "Faith comes second to fortune as a money-hungry pastor and his unpredictable deacon scheme their way through scandal, chaos and controversy.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "background": "https://image.tmdb.org/t/p/w500/sv6XxYblK99shoVkPI3uMa3bA4.jpg"
-    },
-    {
-      "id": "tt52775411",
-      "type": "series",
-      "name": "High Korea: Under the Influence",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52775411.jpg",
-      "description": "Drugs delivered on demand \u2014 and in just 30 minutes. Discover the stark reality behind South Korea's alarming drug crisis in this chilling docuseries.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.6",
-      "background": "https://image.tmdb.org/t/p/w500/7U0oJPyDN4kyhm8zN9JCrWVERmT.jpg"
-    },
-    {
       "id": "tt40476444",
       "type": "series",
       "name": "Garfield",
@@ -171,14 +161,14 @@
       "background": "https://image.tmdb.org/t/p/w500/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg"
     },
     {
-      "id": "tt51314202",
+      "id": "tt53848155",
       "type": "series",
-      "name": "HONEY TRAP",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt51314202.jpg",
-      "description": "A group of friends simultaneously stage romantic 'honey traps' on people close to them while hidden cameras roll. In the studio, a panel of comedians reacts as the separate pranks collide.",
+      "name": "Breaking Alcatraz: New Evidence",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt53848155.jpg",
+      "description": "Breaking Alcatraz: New Evidence is a three-part documentary miniseries that premiered on December 18, 2026, on Discovery Channel (and streams on HBO Max and discovery+). It reopens the 1962 Alcatraz breakout to investigate new family records, photos, and DNA clues tied to John and Clarence Anglin.",
       "releaseInfo": "2026",
-      "imdbRating": "7.6",
-      "background": "https://image.tmdb.org/t/p/w500/vhH8lY3BTCt8r4QhsfIZSmGIct2.jpg"
+      "imdbRating": "9.0",
+      "background": "https://image.tmdb.org/t/p/w500/pFJNWOb4IsdSkAJfMejtI3BtVwF.jpg"
     },
     {
       "id": "tt47596904",
@@ -189,16 +179,6 @@
       "releaseInfo": "2026",
       "imdbRating": "7.0",
       "background": "https://image.tmdb.org/t/p/w500/2AOFnbXFzqOFhf9Hi8WPSEeRgym.jpg"
-    },
-    {
-      "id": "tt53848155",
-      "type": "series",
-      "name": "Breaking Alcatraz: New Evidence",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt53848155.jpg",
-      "description": "Breaking Alcatraz: New Evidence is a three-part documentary miniseries that premiered on December 18, 2026, on Discovery Channel (and streams on HBO Max and discovery+). It reopens the 1962 Alcatraz breakout to investigate new family records, photos, and DNA clues tied to John and Clarence Anglin.",
-      "releaseInfo": "2026",
-      "imdbRating": "9.0",
-      "background": "https://image.tmdb.org/t/p/w500/pFJNWOb4IsdSkAJfMejtI3BtVwF.jpg"
     }
   ],
   "cacheMaxAge": 3600

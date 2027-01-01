@@ -27,7 +27,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38884617.jpg",
       "description": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
       "releaseInfo": "2026",
-      "imdbRating": "7.6",
+      "imdbRating": "7.7",
       "background": "https://image.tmdb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg"
     },
     {
@@ -43,7 +43,7 @@
     {
       "id": "tt37379455",
       "type": "movie",
-      "name": "The King's Trust",
+      "name": "The Trust",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37379455.jpg",
       "description": "Sir Idris Elba joins forces with His Majesty King Charles III to mark 50 years of The King\u2019s Trust and reflect on how the charity is changing young lives in the United Kingdom and beyond, just as it once transformed his.",
       "releaseInfo": "2026",
@@ -151,6 +151,16 @@
       "background": "https://image.tmdb.org/t/p/w500/bAOTzlBHygp7pw2XyyT6rEtMe74.jpg"
     },
     {
+      "id": "tt43731538",
+      "type": "movie",
+      "name": "Alias Rukmini",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43731538.jpg",
+      "description": "Krishna writes edgy and raunchy books under his wife Rukmini's name as a pseudonym, concealing his identity as the true author behind the provocative novels.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "background": "https://image.tmdb.org/t/p/w500/eFTRw95lgDGbf5nUvcCUamXhkRI.jpg"
+    },
+    {
       "id": "tt49997479",
       "type": "movie",
       "name": "NBC100: The Live Celebration",
@@ -159,6 +169,26 @@
       "releaseInfo": "2026",
       "imdbRating": "8.0",
       "background": "https://image.tmdb.org/t/p/w500/21c1eKzfZxtx5Q5Lp8M2L4fR9U8.jpg"
+    },
+    {
+      "id": "tt54206557",
+      "type": "movie",
+      "name": "Disney Parks Magical Christmas Day Parade",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt54206557.jpg",
+      "description": "Disney's annual celebration returns with magical star-studded performances from Walt Disney World Resort in Florida and Disneyland Resort in California.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "background": "https://image.tmdb.org/t/p/w500/w87kV1LS2sSRA793FSFlnEjVeGz.jpg"
+    },
+    {
+      "id": "tt41593519",
+      "type": "movie",
+      "name": "Cantona",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt41593519.jpg",
+      "description": "Told largely in his own words, the remarkable story of Eric Cantona's journey from volatile French prodigy to Manchester United legend.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "background": "https://image.tmdb.org/t/p/w500/A8fJfaE3TM5zxOSuZihqXovGS0Y.jpg"
     },
     {
       "id": "tt8710116",
@@ -189,16 +219,6 @@
       "releaseInfo": "2026",
       "imdbRating": "8.8",
       "background": "https://image.tmdb.org/t/p/w500/fKJcYjSWRZUgPhkgO5Tx5qwKJr2.jpg"
-    },
-    {
-      "id": "tt41593519",
-      "type": "movie",
-      "name": "Cantona",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt41593519.jpg",
-      "description": "Told largely in his own words, the remarkable story of Eric Cantona's journey from volatile French prodigy to Manchester United legend.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0",
-      "background": "https://image.tmdb.org/t/p/w500/A8fJfaE3TM5zxOSuZihqXovGS0Y.jpg"
     },
     {
       "id": "tt49042398",
