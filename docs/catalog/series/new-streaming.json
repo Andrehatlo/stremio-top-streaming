@@ -7,7 +7,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt47723123.jpg",
       "description": "Fleeing a bloody incident in Cyprus with his friend Kadir, E\u015fref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, R\u00fcya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, E\u015fref enters a major war against Istanbul's dark underworld.",
       "releaseInfo": "2026",
-      "imdbRating": "9.0",
+      "imdbRating": "8.8",
       "background": "https://image.tmdb.org/t/p/w500/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg"
     },
     {
@@ -27,7 +27,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt35685457.jpg",
       "description": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive \u2014 fighting for a stage where grit could turn to glory.",
       "releaseInfo": "2026",
-      "imdbRating": "8.0",
+      "imdbRating": "7.8",
       "background": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg"
     },
     {
@@ -37,7 +37,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37196475.jpg",
       "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious prot\u00e9g\u00e9, a loyal driver, and a growing network of eccentric partners.",
       "releaseInfo": "2026",
-      "imdbRating": "8.3",
+      "imdbRating": "8.0",
       "background": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg"
     },
     {
@@ -67,7 +67,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52075430.jpg",
       "description": "Tired of being broke and buried in family debt, Gabriel is tempted to fall in with his grifter friends, who commit online scams and live the high life.",
       "releaseInfo": "2026",
-      "imdbRating": "7.5",
+      "imdbRating": "7.7",
       "background": "https://image.tmdb.org/t/p/w500/dAO64bg4b45GArNWUwQn9NtEQ41.jpg"
     },
     {
@@ -79,6 +79,16 @@
       "releaseInfo": "2026",
       "imdbRating": "8.0",
       "background": "https://image.tmdb.org/t/p/w500/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg"
+    },
+    {
+      "id": "tt31614143",
+      "type": "series",
+      "name": "The Murder of JonBen\u00e9t Ramsey",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt31614143.jpg",
+      "description": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder \u2014 while a flawed investigation unravels amid conflict and media frenzy.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "background": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg"
     },
     {
       "id": "tt52775411",

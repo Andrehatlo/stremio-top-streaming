@@ -11,16 +11,6 @@
       "background": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg"
     },
     {
-      "id": "tt18270542",
-      "type": "movie",
-      "name": "Ray Gunn",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt18270542.jpg",
-      "description": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.8",
-      "background": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg"
-    },
-    {
       "id": "tt38884617",
       "type": "movie",
       "name": "Give Me Some Sugah",
@@ -31,14 +21,14 @@
       "background": "https://image.tmdb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg"
     },
     {
-      "id": "tt38866383",
+      "id": "tt43731538",
       "type": "movie",
-      "name": "Adhure Hum Adhure Tum",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38866383.jpg",
-      "description": "Former cricket star Raghav Dhawan scrambles to reclaim his life and estranged wife, only to find her dating the captain of the team he coaches.",
+      "name": "Alias Rukmini",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43731538.jpg",
+      "description": "Krishna writes edgy and raunchy books under his wife Rukmini's name as a pseudonym, concealing his identity as the true author behind the provocative novels.",
       "releaseInfo": "2026",
-      "imdbRating": "8.7",
-      "background": "https://image.tmdb.org/t/p/w500/5pjw3oUhvXzcAxeDPkWz7q84Kgi.jpg"
+      "imdbRating": "7.3",
+      "background": "https://image.tmdb.org/t/p/w500/eFTRw95lgDGbf5nUvcCUamXhkRI.jpg"
     },
     {
       "id": "tt37379455",
@@ -49,6 +39,16 @@
       "releaseInfo": "2026",
       "imdbRating": "7.0",
       "background": "https://image.tmdb.org/t/p/w500/bBRNwSaXHGV52oL0JmRvF7HIAQ8.jpg"
+    },
+    {
+      "id": "tt38866383",
+      "type": "movie",
+      "name": "Adhure Hum Adhure Tum",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38866383.jpg",
+      "description": "Former cricket star Raghav Dhawan scrambles to reclaim his life and estranged wife, only to find her dating the captain of the team he coaches.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.7",
+      "background": "https://image.tmdb.org/t/p/w500/5pjw3oUhvXzcAxeDPkWz7q84Kgi.jpg"
     },
     {
       "id": "tt39385923",
@@ -91,16 +91,6 @@
       "background": "https://image.tmdb.org/t/p/w500/xb4Qjfet96epOyYMhmzrkuCMuBH.jpg"
     },
     {
-      "id": "tt51547785",
-      "type": "movie",
-      "name": "The Faithful Gathering",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt51547785.jpg",
-      "description": "On their first night in a new apartment, Rebeca plans a romantic dinner for two while waiting for important medical test results, unaware that her husband Beto accidentally scheduled their church small group's first meeting for the exact same evening.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.6",
-      "background": "https://image.tmdb.org/t/p/w500/9ju3rSTWVlZFmRkTzsAjY2oJ4JC.jpg"
-    },
-    {
       "id": "tt51325377",
       "type": "movie",
       "name": "Gary Gulman: Grandiloquent",
@@ -109,6 +99,16 @@
       "releaseInfo": "2026",
       "imdbRating": "8.0",
       "background": "https://image.tmdb.org/t/p/w500/4TWZGrwEQJggoeIPMOpBG70TniD.jpg"
+    },
+    {
+      "id": "tt51547785",
+      "type": "movie",
+      "name": "The Faithful Gathering",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt51547785.jpg",
+      "description": "On their first night in a new apartment, Rebeca plans a romantic dinner for two while waiting for important medical test results, unaware that her husband Beto accidentally scheduled their church small group's first meeting for the exact same evening.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.6",
+      "background": "https://image.tmdb.org/t/p/w500/9ju3rSTWVlZFmRkTzsAjY2oJ4JC.jpg"
     },
     {
       "id": "tt43711668",
@@ -151,16 +151,6 @@
       "background": "https://image.tmdb.org/t/p/w500/bAOTzlBHygp7pw2XyyT6rEtMe74.jpg"
     },
     {
-      "id": "tt43731538",
-      "type": "movie",
-      "name": "Alias Rukmini",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43731538.jpg",
-      "description": "Krishna writes edgy and raunchy books under his wife Rukmini's name as a pseudonym, concealing his identity as the true author behind the provocative novels.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "background": "https://image.tmdb.org/t/p/w500/eFTRw95lgDGbf5nUvcCUamXhkRI.jpg"
-    },
-    {
       "id": "tt49997479",
       "type": "movie",
       "name": "NBC100: The Live Celebration",
@@ -183,22 +173,12 @@
     {
       "id": "tt41593519",
       "type": "movie",
-      "name": "Cantona",
+      "name": "Cantona: Flower of Evil",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt41593519.jpg",
       "description": "Told largely in his own words, the remarkable story of Eric Cantona's journey from volatile French prodigy to Manchester United legend.",
       "releaseInfo": "2026",
       "imdbRating": "7.0",
       "background": "https://image.tmdb.org/t/p/w500/A8fJfaE3TM5zxOSuZihqXovGS0Y.jpg"
-    },
-    {
-      "id": "tt8710116",
-      "type": "movie",
-      "name": "Art of Murder",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt8710116.jpg",
-      "description": "Having done some of the most shocking art the public has ever seen, Sasha is the most sought-after artist in the world. In search of inspiration, she moves to Hong Kong where she meets her most unexpected muse yet, a serial killer.",
-      "releaseInfo": "2026",
-      "imdbRating": "10.0",
-      "background": "https://image.tmdb.org/t/p/w500/ysRgGnsEhzCLjV9bBNtDxQU1lze.jpg"
     },
     {
       "id": "tt52316149",
@@ -209,6 +189,16 @@
       "releaseInfo": "2026",
       "imdbRating": "8.4",
       "background": "https://image.tmdb.org/t/p/w500/1axfahrNnrMKjDRzhPFPFwPlorv.jpg"
+    },
+    {
+      "id": "tt8710116",
+      "type": "movie",
+      "name": "Art of Murder",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt8710116.jpg",
+      "description": "Having done some of the most shocking art the public has ever seen, Sasha is the most sought-after artist in the world. In search of inspiration, she moves to Hong Kong where she meets her most unexpected muse yet, a serial killer.",
+      "releaseInfo": "2026",
+      "imdbRating": "10.0",
+      "background": "https://image.tmdb.org/t/p/w500/ysRgGnsEhzCLjV9bBNtDxQU1lze.jpg"
     },
     {
       "id": "tt50289081",
